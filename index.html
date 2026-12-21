@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="zh-Hans"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#f5f6f8">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="ANT 盯盘">
+<meta name="referrer" content="no-referrer"><title>ANT 盯盘 · Anthropic</title>
+<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-180.png"><link rel="icon" href="icon-192.png">
+<link rel="stylesheet" href="app.css"><script defer src="config.js"></script><script defer src="app.js"></script>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" class="defs" aria-hidden="true"><defs>
+<symbol viewBox="0 0 24 24" id="bell"><path d="M18 9a6 6 0 1 0-12 0c0 5-2 5-2 8h16c0-3-2-3-2-8M10 20a2.5 2.5 0 0 0 4 0"/></symbol>
+<symbol viewBox="0 0 24 24" id="refresh"><path d="M20 12a8 8 0 1 1-2.3-5.7L20 9m0-6v6h-6"/></symbol>
+<symbol viewBox="0 0 24 24" id="clock"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+<symbol viewBox="0 0 24 24" id="close"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+</defs></svg>
+<header><div class="wrap head"><div class="brand"><img src="icon-192.png" width="35" height="35" alt="">ANT 盯盘</div><div class="tools"><button id="refreshBtn" class="icon" aria-label="刷新行情"><svg><use href="#refresh"/></svg></button><button id="notify"><svg><use href="#bell"/></svg><span id="notifyText">开启提醒</span></button></div></div></header>
+<main class="wrap">
+<div class="meta"><div><b id="session">连接中</b><span id="date">美东交易日</span></div><span id="updated">正在获取行情…</span></div>
+<div hidden id="banner" role="status"></div>
+<div class="grid">
+<section class="hero">
+  <div class="row"><h1>ANT <span>Anthropic</span></h1><span class="currency">NASDAQ · USD</span></div>
+  <div class="priceRow"><strong id="price">—</strong><span id="move">—</span></div>
+  <div class="stats"><div>昨收<b id="prev">—</b></div><div>时段高<b id="hi">—</b></div><div>时段低<b id="lo">—</b></div><div>VWAP<b id="vwap">—</b></div></div>
+  <div class="row stage"><div id="modes"><button data-mode="line" aria-pressed="true">分时</button><button data-mode="five" aria-pressed="false">5 分钟</button><button data-mode="compare" aria-pressed="false">对比 QQQ</button></div><small>美东时间</small></div>
+  <div id="chartWrap"><canvas id="chart" role="img" aria-label="ANT 分时走势图，可触摸查询时点"></canvas><span id="tip" hidden></span></div>
+  <div class="legend"><span><i></i>ANT</span><span id="second"><i></i>150 观察线</span><span id="guide">长按查看价格</span></div>
+</section>
+<section class="panel signals">
+  <div class="row"><h2>回调监测</h2><button class="link" id="rules">判定规则 <span>›</span></button></div>
+  <div class="result" id="result"><div id="signalName">读取中</div><p id="signalDesc">正在同步两只标的的分钟行情。</p></div>
+  <div class="checks"><div class="check labels"><span>5 分钟收盘 · 美东</span><span id="t0">—</span><span id="t1">—</span></div>
+    <div class="check"><b>低于 $150</b><span id="p0">—</span><span id="p1">—</span></div>
+    <div class="check"><b>弱于 QQQ <small>百分点</small></b><span id="g0">—</span><span id="g1">—</span></div>
+    <div class="check"><b>低于 VWAP</b><span id="v0">—</span><span id="v1">—</span></div>
+  </div>
+  <div class="bench"><div class="row"><span>QQQ <small id="qprice">—</small></span><strong id="qmove">—</strong></div><div class="row"><span>ANT 相对涨跌幅</span><strong id="gap">—</strong></div></div>
+</section>
+</div>
+<div class="bottom">
+<section class="panel levels"><div class="row"><h2>关键价位</h2><small>距现价</small></div>
+<div class="level"><span class="dot violet"></span><b>155.99</b><span>信号失效线</span><em id="up">—</em></div>
+<div class="level"><span class="dot amber"></span><b>150.00</b><span>回调观察线</span><em id="mid">—</em></div>
+<div class="level"><span class="dot mint"></span><b>146.08</b><span>前期尾盘低点</span><em id="down">—</em></div>
+</section>
+<section class="panel history"><div class="row"><h2>信号记录</h2><small>香港时间</small></div><div id="events"><div class="empty"><svg><use href="#clock"/></svg>暂无触发记录</div></div></section>
+</div>
+<footer>Yahoo Finance 分钟行情 · 每 15 秒检查，报价可能延迟。<br>仅监测价格条件，不执行交易。<button class="link" id="help">如何在手机上使用？</button></footer>
+</main>
+<dialog id="sheet"><div class="row"><h2 id="sheetTitle">提醒设置</h2><button id="exit" class="icon" aria-label="关闭"><svg><use href="#close"/></svg></button></div>
+<div id="settings">
+<p id="pushInfo">允许通知后，浏览器会接收盘前预警、正盘回调确认和失效提醒。</p>
+<div id="install" hidden><b>iPhone 或 iPad</b><p>使用 iOS / iPadOS 16.4 或更高版本，在 Safari 点「分享」→「添加到主屏幕」，然后从桌面图标打开并允许通知。</p></div>
+<div id="pairArea"><label for="pin">设备配对码</label><input type="password" id="pin" inputmode="numeric" autocomplete="off" maxlength="8" placeholder="输入 8 位数字"></div>
+<button class="primary" id="enable">允许通知并发送测试</button>
+<div id="registered" hidden><button class="primary" id="test">发送测试通知</button><button class="secondary" id="remove">关闭此设备推送</button></div>
+<div class="divider"></div><label class="row" for="sound"><b>页面提示音</b><input type="checkbox" id="sound"></label>
+<p>保持网页在前台时，信号触发会弹出横幅。提示音受手机静音和浏览器限制。</p>
+<span id="feedback" role="status"></span>
+</div>
+<div id="explain" hidden>
+<h3>盘前预警</h3><p>按美东 04:00 起的已收盘 5 分钟线判断。连续两根收在 150 美元以下，且两次相对昨收的涨跌幅都低于 QQQ。预警不等于正盘确认。</p>
+<h3>正盘确认</h3><p>09:30 重新计数。两根收盘价还须分别低于当时的正盘 VWAP，最新价也须在 150 和 VWAP 下方。VWAP 以每分钟的高、低、收均价按成交量加权。</p>
+<h3>信号失效</h3><p>已有预警或确认后，正盘连续两根收回 155.99 美元上方，最新价也在其上。146.08 美元仅作价格参考。</p>
+<h3>数据与提醒</h3><p>每类信号每个美东交易日最多一次。报价过期、数据不齐或收盘时暂停判断。市场时间为美东，更新和记录时间为香港。固定价位沿用 12 月 21 日预案。</p></div>
+</dialog><div hidden role="status" id="toast"></div></body></html>
