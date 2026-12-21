@@ -16,15 +16,23 @@ function beep(){if(!$('sound').checked||!sound)return;for(const [i,f] of [580,79
 $('sound').onchange=async()=>{try{if($('sound').checked){sound=sound||new (window.AudioContext||window.webkitAudioContext)();await sound.resume();beep()}}catch{$('sound').checked=false;feedback('当前环境不支持提示音',true)}};
 function render(){
  const q=state.quote;if(!q?.line?.length)throw Error('暂无分钟数据');
- const closed=q.stage==='closed'||now()>q.end+45;
- const delayed=!closed&&(!q.live||now()-Math.min(q.asof,q.benchTime)>120);
- $('banner').hidden=!delayed;set('banner','行情延迟，暂停信号判断。保留最近一次有效报价。');
- set('session',closed?'已收盘':delayed?'延迟':q.stage==='pre'?'盘前':'盘中',closed||delayed?'off':'');
- set('date',q.day.slice(5).replace('-','/')+' 美东');set('updated',local(q.asof)+' 港时 · 15秒刷新');
+ const clock=Number(state.server)||now(),closed=q.stage==='closed'||clock>q.end+45;
+ const stale=new Set(q.delayed||[]);
+ if(clock-q.asof>115)stale.add('ANT');
+ if(clock-q.benchTime>115)stale.add('QQQ');
+ if(Math.abs(q.asof-q.benchTime)>95)stale.add(q.asof<q.benchTime?'ANT':'QQQ');
+ const delayed=!closed&&(!q.live||stale.size>0);
+ const which=[...stale].join('、')||'两路行情';
+ const fresh=stale.size===1?(stale.has('QQQ')?'ANT':'QQQ'):'';
+ const issue=which+' 报价滞后'+(fresh?'，'+fresh+' 仍在更新':'')+'。暂停判断，数据同步后自动恢复。';
+ $('banner').hidden=!delayed;set('banner',issue);
+ set('session',closed?'已收盘':q.stage==='pre'?'盘前':'盘中',closed?'off':'');
+ set('date',q.day.slice(5).replace('-','/')+' 美东');set('updated','ANT '+local(q.asof)+' 港时');
+ set('feedTimes','报价时间（港时）　ANT '+local(q.asof)+'　·　QQQ '+local(q.benchTime));
  set('price',num(q.price));set('move',num(q.price-q.prev,true)+'  ('+pct(q.pct)+')',direction(q.pct));
  document.title=num(q.price)+'  ANT · 盯盘';
  for(const [id,k] of [['hi','high'],['lo','low'],['prev','prev'],['qprice','qqq'],['vwap','vwap']])set(id,num(q[k]));
- set('qmove',pct(q.qpct),direction(q.qpct));set('gap',num(q.pct-q.qpct,true)+' 个百分点',direction(q.pct-q.qpct));
+ set('qmove',pct(q.qpct),direction(q.qpct));set('gap',delayed?'等待同步':num(q.pct-q.qpct,true)+' 个百分点',delayed?'':direction(q.pct-q.qpct));
  for(const [id,price] of [['up',155.99],['mid',150],['down',146.08]])set(id,pct((price/q.price-1)*100));
  const pre=q.stage==='pre',bars=q.bars.slice(-2);
  while(bars.length<2)bars.unshift(null);
@@ -47,7 +55,10 @@ function render(){
  if(current==='confirm'){name='已触发回调确认';style='confirm';desc=et(today[0].t)+' 美东触发。'+(q.trigger==='confirm'?'当前条件仍满足。':'当前条件已变化，查看下方记录。')}
  if(current==='cancel'){name='此前信号已失效';style='cancel';desc='已连续两根收复 $155.99，本交易日停止重复提醒。'}
  if(!q.valid&&!current){name='等待完整数据';desc='等待两根同步收盘的 5 分钟线与所需成交量。'}
- if(delayed||closed){name=closed?'本时段已结束':'监测暂停';desc=closed?'显示最近交易时段的行情和信号。':'正在恢复报价，不会使用过期价格触发提醒。';style=''}
+ if(!q.valid&&q.missing?.length){name='等待补齐收盘价';desc=q.missing.join('、')+' 缺少已收盘的 5 分钟数据。继续获取新报价，暂不触发提醒。'}
+ if(delayed||closed){name=closed?'本时段已结束':'等待行情同步';desc=closed?'显示最近交易时段的行情和信号。':which+' 延迟，保留上次有效的收盘记录。';style=''}
+ const native=[...new Set(bars.flatMap(b=>b?.via||[]))];
+ $('via').hidden=!native.length;set('via',native.join('、')+' 缺失的分钟收盘价已用同一时段的 5 分钟收盘价核对。');
  set('signalName',name);set('signalDesc',desc);$('result').className='result '+style;
  const events=$('events');
  if(state.events.length){
@@ -116,7 +127,7 @@ async function request(path,body){
 async function refresh(manual=false){
  if(fetching)return;fetching=true;$('refreshBtn').disabled=true;
  try{const v=await request('state');if(!v.quote?.line?.length)throw Error('行情未就绪');state=v;render();if(manual)toast('已刷新 · '+local(v.quote.asof)+' 港时')}
- catch{set('session','连接中断','off');set('banner','连接暂时中断，自动重试中。请勿依据旧报价判断。');$('banner').hidden=false;set('signalName','监测数据不可用');set('signalDesc','无法获取最新信号，请稍后重试。');set('updated','等待连接')}
+ catch{set('session','连接中断','off');set('gap','等待同步','');set('banner','连接暂时中断，自动重试中。请勿依据旧报价判断。');$('banner').hidden=false;set('signalName','监测数据不可用');set('signalDesc','无法获取最新信号，请稍后重试。');set('updated','等待连接')}
  finally{fetching=false;$('refreshBtn').disabled=false}
 }
 $('refreshBtn').onclick=()=>refresh(true);

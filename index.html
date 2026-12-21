@@ -4,7 +4,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="ANT 盯盘">
 <meta name="referrer" content="no-referrer"><title>ANT 盯盘 · Anthropic</title>
 <link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-180.png"><link rel="icon" href="icon-192.png">
-<link rel="stylesheet" href="app.css"><script defer src="config.js"></script><script defer src="app.js"></script>
+<link rel="stylesheet" href="app.css?v=2"><script defer src="config.js"></script><script defer src="app.js?v=2"></script>
 </head>
 <body>
 <svg xmlns="http://www.w3.org/2000/svg" class="defs" aria-hidden="true"><defs>
@@ -34,7 +34,7 @@
     <div class="check"><b>弱于 QQQ <small>百分点</small></b><span id="g0">—</span><span id="g1">—</span></div>
     <div class="check"><b>低于 VWAP</b><span id="v0">—</span><span id="v1">—</span></div>
   </div>
-  <div class="bench"><div class="row"><span>QQQ <small id="qprice">—</small></span><strong id="qmove">—</strong></div><div class="row"><span>ANT 相对涨跌幅</span><strong id="gap">—</strong></div></div>
+  <small id="via" hidden></small><div class="bench"><div class="row"><span>QQQ <small id="qprice">—</small></span><strong id="qmove">—</strong></div><div class="row"><span>ANT 相对涨跌幅</span><strong id="gap">—</strong></div><small id="feedTimes"></small></div>
 </section>
 </div>
 <div class="bottom">
