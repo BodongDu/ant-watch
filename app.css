@@ -137,3 +137,15 @@ body{padding-bottom:calc(84px + env(safe-area-inset-bottom))}
 #editDialog{overflow:auto}#editForm>p{font-size:12px;line-height:1.5;margin:9px 0 12px}.stopEvent b{color:#ae3342}
 @media(max-width:540px){.stopBox{padding:12px}.stopNumbers strong{font-size:16px}.stopRibbon{font-size:12px;padding:8px 10px;margin-bottom:10px}}
 @media(max-width:360px){.stopNumbers strong{font-size:14px}.stopNumbers small{font-size:11px}.stopBox{padding:10px}.stopInputs{grid-template-columns:1fr}.stopRibbon{padding:7px 8px}.stopFields{padding:10px}#position h2{font-size:16px}}
+
+/* ANT one-minute tape */
+#fastStrip{display:flex;justify-content:space-between;align-items:center;width:100%;border-radius:10px;padding:11px 12px;margin:0 0 13px;background:#ffffff0d;border:1px solid #ffffff1c;color:#eff5fe;font-size:13px;gap:8px;text-align:left}
+#fastStrip small{color:inherit;white-space:nowrap;font-size:11px}
+#fastStrip[data-tone=pre]{background:#ffa91a12;border-color:#ecc4774a;color:#ffda96}
+#fastStrip[data-tone=confirm]{background:#fa70671c;border-color:#fa88835e;color:#ffb4b0}
+#fastStrip[data-tone=cancel]{background:#02c99017;color:#60e5bf}
+#minuteLabel{color:#26735f;font-size:12px}
+#signalName{line-height:1.36}
+@media(max-width:860px){.signals{order:1}.flow{order:2}}
+@media(max-width:540px){#modes button{padding:7px 8px}.stage small{font-size:11px}#fastStrip{padding:10px;font-size:12px}}
+@media(max-width:380px){.stage small{display:none}#fastStrip{flex-wrap:wrap;gap:4px}#modes button{padding:7px}#fastStrip small{font-size:10px}.signals .check span{font-size:11.5px}.signals .check b{font-size:12px}}
