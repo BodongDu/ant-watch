@@ -50,3 +50,15 @@ dialog{border:0;border-radius:20px;padding:22px 24px 28px;color:var(--ink);width
 
 .watchTabs button{text-align:left}.watchTabs span{word-spacing:4px}
 @media(max-width:640px){.watchTabs span{white-space:pre;line-height:1.35;word-spacing:normal}.watchTabs button{gap:3px}}
+
+#marketSources{margin:-5px 0 15px;padding:11px 15px;background:#e9eff4;border-radius:12px;color:#38536b;font-size:13px}
+#marketSources summary{display:flex;align-items:center;justify-content:space-between;gap:7px;cursor:pointer;list-style:none}
+#marketSources summary::-webkit-details-marker{display:none}
+#marketSources summary:after{content:"";width:6px;height:6px;border-bottom:1.5px solid;border-right:1.5px solid;transform:rotate(45deg);margin:0 3px 3px 2px;flex:none}
+#marketSources[open] summary:after{transform:rotate(225deg);margin-bottom:-3px}
+#sourceLabel{font-weight:600}#checkedAt{margin-left:auto}#sourceRows{margin-top:12px}
+.providerRow{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:5px;padding:6px 0;border-top:1px solid #d6e0e9}
+.providerRow span+span{text-align:right}.providerHead,#marketSources p{color:#5c6f82;font-size:12px}
+#marketSources p{line-height:1.5;margin-top:7px}.chosenFeed{color:var(--green);font-weight:600}
+@media(max-width:600px){#marketSources{font-size:12px;margin:-2px 0 11px;padding:10px 12px}#marketSources p,.providerHead{font-size:11.5px}}
+@media(max-width:360px){#marketSources{font-size:11px;padding:9px 10px}#marketSources summary{gap:4px}#checkedAt{white-space:nowrap}}

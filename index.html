@@ -4,7 +4,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="美股盯盘">
 <meta name="referrer" content="no-referrer"><title>美股盯盘 · ANT / NBIS / LITE</title>
 <link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-180.png"><link rel="icon" href="icon-192.png">
-<link rel="stylesheet" href="app.css?v=4"><script defer src="config.js"></script><script defer src="app.js?v=4"></script>
+<link rel="stylesheet" href="app.css?v=5"><script defer src="config.js"></script><script defer src="app.js?v=5"></script>
 </head>
 <body>
 <svg xmlns="http://www.w3.org/2000/svg" class="defs" aria-hidden="true"><defs>
@@ -21,6 +21,11 @@
  <button id="tabLITE" aria-pressed="false"><b>LITE</b><span id="tabQuoteLITE">待更新</span></button>
 </nav>
 <div class="meta"><div><b id="session">连接中</b><span id="date">美东交易日</span></div><span id="updated">正在获取行情…</span></div>
+<details id="marketSources" hidden>
+ <summary><span id="sourceLabel"></span><span id="checkedAt"></span></summary>
+ <div id="sourceRows"></div>
+ <p>以上为香港时间。先核对交易时段、时间和昨收，再选用最新报价。分时图末点可来自备用源，5 分钟线和正盘提醒只用 Yahoo Finance 分钟数据。</p>
+</details>
 <div hidden id="banner" role="status"></div>
 <div class="grid">
 <section class="hero">
@@ -108,7 +113,7 @@
   <span role="status" id="editFeedback"></span><button class="primary" id="save" type="submit">保存到此设备的提醒设置</button>
  </form>
 </dialog>
-<footer>Yahoo Finance 分钟行情 · 每 15 秒检查，报价可能延迟。<br>仅监测价格条件，不执行交易。<button class="link" id="help">如何在手机上使用？</button></footer>
+<footer>每 15 秒检查报价，数据可能延迟。<br>分钟线来自 Yahoo Finance。NBIS 和 LITE 另核对 CNBC 与新浪财经。<br>仅监测价格条件，不执行交易。<button class="link" id="help">如何在手机上使用？</button></footer>
 </main>
 <dialog id="sheet"><div class="row"><h2 id="sheetTitle">提醒设置</h2><button id="exit" class="icon" aria-label="关闭"><svg><use href="#close"/></svg></button></div>
 <div id="settings">

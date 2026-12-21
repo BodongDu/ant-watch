@@ -66,16 +66,41 @@ let selected=chosen(),positions={},privateReady=false,profileRequest=0,editing='
 const currentQuote=(sym=selected)=>sym==='ANT'?state?.quote:state?.watch?.[sym];
 const isClosed=q=>q.stage==='closed'||state.server>q.end+45;
 const isBehind=q=>!isClosed(q)&&(!q.live||state.server-q.asof>115);
+const recentCheck=q=>q.checked&&state.server-q.checked<=50;
+const lagLabel=q=>q?.stage==='pre'&&recentCheck(q)?'待新报价':'行情延迟';
+function ageLabel(seconds){
+ const age=Math.max(0,Math.floor(seconds));
+ if(age<60)return age+' 秒前';
+ if(age<3600)return Math.floor(age/60)+' 分 '+age%60+' 秒前';
+ return Math.floor(age/3600)+' 小时前'
+}
+function showSources(q){
+ const closed=isClosed(q);
+ set('sourceLabel',(q.source||'Yahoo Finance')+' · '+(closed?'最近时段':ageLabel(state.server-q.asof)));
+ set('checkedAt',q.checked?'核对 '+local(q.checked):'等待核对');
+ const rows=$('sourceRows');rows.replaceChildren();
+ const providers=q.feeds||[{source:q.source||'Yahoo Finance',asof:q.asof,checked:q.checked}];
+ const cells=(strs,cls)=>{
+  const row=document.createElement('div');row.className='providerRow '+cls;
+  for(const str of strs){const span=document.createElement('span');span.textContent=str;row.append(span)}
+  rows.append(row)
+ };
+ cells(['来源','报价时间','核对成功'],'providerHead');
+ for(const f of [...providers].sort((a,b)=>b.asof-a.asof)){
+  cells([f.source,local(f.asof),f.checked?local(f.checked):'—'],f.source===q.source?'chosenFeed':'')
+ }
+}
 function tabs(){
  for(const sym of symbols){
   const q=currentQuote(sym);
   $('tab'+sym).setAttribute('aria-pressed',sym===selected);
-  set('tabQuote'+sym,!q?'待更新':isBehind(q)?num(q.price)+'\n延迟':num(q.price)+'\n'+pct(q.pct),q&&!isBehind(q)?direction(q.pct):'late')
+  set('tabQuote'+sym,!q?'待更新':isBehind(q)?num(q.price)+'\n'+lagLabel(q):num(q.price)+'\n'+pct(q.pct),q&&!isBehind(q)?direction(q.pct):'late')
  }
 }
 function switchStock(){
  selected=chosen();cursor=null;$('tip').hidden=true;
  const long=selected!=='ANT';
+ $('marketSources').hidden=!long;
  for(const el of document.querySelectorAll('.signals,.flow,#antDetails'))el.hidden=long;
  $('position').hidden=$('details').hidden=!long;
  $('symbolName').firstChild.textContent=selected+' ';set('company',names[selected]);
@@ -95,10 +120,13 @@ window.addEventListener('hashchange',switchStock);
 for(const sym of symbols)$('tab'+sym).onclick=()=>{location.hash=sym};
 function renderLong(q){
  const closed=isClosed(q),delayed=isBehind(q),pre=q.stage==='pre';
- $('banner').hidden=!delayed;
- set('banner',selected+' 最后报价为港时 '+local(q.asof)+'。报价已过期，暂停触发，数据恢复后自动重试。');
- set('session',closed?'已收盘':pre?'盘前':'盘中',closed||delayed?'off':'');
- set('date',q.day.slice(5).replace('-','/')+' 美东');set('updated',selected+' '+local(q.asof)+' 港时');
+ const missingBar=!closed&&!pre&&(q.minuteLive===false||state.server-(q.minuteAsOf??q.asof)>115);
+ showSources(q);
+ $('banner').hidden=!delayed&&!missingBar;
+ const wait=recentCheck(q)?'已核对行情源，暂未收到更新的报价。':'暂时无法核实新报价，后台继续重试。';
+ set('banner',delayed?wait+'上次报价为港时 '+local(q.asof)+'，已超过 115 秒。'+(pre?'盘前只观察价格。':'暂停正盘提醒。'):'最新报价已更新。分钟线数据滞后，正盘提醒暂停，恢复后自动继续。');
+ set('session',closed?'已收盘':pre?'盘前':'盘中',closed||delayed||missingBar?'off':'');
+ set('date',q.day.slice(5).replace('-','/')+' 美东');set('updated','报价 '+local(q.asof)+' 港时');
  set('price',num(q.price));set('move',num(q.price-q.prev,true)+'  ('+pct(q.pct)+')',direction(q.pct));
  for(const [id,k] of [['hi','high'],['lo','low'],['prev','prev'],['vwap','vwap']])set(id,num(q[k]));
  document.title=num(q.price)+'  '+selected+' · 盯盘';
@@ -110,7 +138,7 @@ function renderLong(q){
  const gap=good?100*(match[1]/q.prev-match[2]/q.qprev):null;
  set('relative',good?num(gap,true)+' 个百分点':'—',direction(gap));
  set('compareStatus',good?'对比双方在美东 '+et(match[0])+' 相对昨收的涨跌幅。':'暂无同一时点的 QQQ 报价，不影响个股提醒。');
- set('posStatus',closed?'本时段已结束。下一交易日继续跟踪。':delayed?'等待新报价，暂停确认。':pre?'盘前仅供观察。美东 09:35 起按正盘 5 分钟收盘价确认。':!bar?'等待首根正盘 5 分钟线收盘。':state.server-bar.t>415?'等待完整的 5 分钟收盘数据。':'最近确认时间为美东 '+et(bar.t)+'。盘中短暂触及不会触发。');
+ set('posStatus',closed?'本时段已结束。下一交易日继续跟踪。':pre?'盘前仅供观察。美东 09:35 起按正盘 5 分钟收盘价确认。':delayed||missingBar?'等待最新分钟线，暂停确认。':!bar?'等待首根正盘 5 分钟线收盘。':state.server-bar.t>415?'等待完整的 5 分钟收盘数据。':'最近确认时间为美东 '+et(bar.t)+'。盘中短暂触及不会触发。');
  renderPosition(q);draw()
 }
 function renderPosition(q){
@@ -271,7 +299,8 @@ function draw(){
  const ref=selected==='ANT'?150:q.prev,cmp=mode==='compare',w=canvas.clientWidth,h=canvas.clientHeight,ratio=window.devicePixelRatio||1;
  canvas.width=w*ratio;canvas.height=h*ratio;ctx.scale(ratio,ratio);
  let rows=q.line;
- if(mode==='five'){const grouped=new Map();for(const r of rows){const t=Math.floor(r[0]/300)*300;if(t+300<=(selected==='ANT'?Math.min(q.asof,q.benchTime):q.asof)&&r[0]===t+240)grouped.set(t,[t+300,...r.slice(1)])}rows=[...grouped.values()]}
+ if(mode!=='five'&&selected!=='ANT'&&rows.at(-1)[0]<q.asof)rows=[...rows,[q.asof,q.price,null,null]];
+ if(mode==='five'){const grouped=new Map();for(const r of rows){const t=Math.floor(r[0]/300)*300;if(t+300<=(selected==='ANT'?Math.min(q.asof,q.benchTime):('minuteAsOf' in q?q.minuteAsOf||0:q.asof))&&r[0]===t+240)grouped.set(t,[t+300,...r.slice(1)])}rows=[...grouped.values()]}
  const data=rows.map(([t,p,b,v])=>[t,cmp?(p/q.prev-1)*100:p,cmp?(b&&q.qprev?(b/q.qprev-1)*100:null):v]);
  if(!data.length){ctx.fillStyle='#c3ced7';ctx.fillText('等待首根 5 分钟线收盘',10,38);return}
  const curve=cmp||data.some(r=>r[2]!=null);
@@ -318,7 +347,7 @@ async function request(path,body){
 async function refresh(manual=false){
  if(fetching)return;fetching=true;$('refreshBtn').disabled=true;
  try{const v=await request('state');state=v;render();syncBook();if(manual)toast('已刷新 · '+local(currentQuote().asof)+' 港时')}
- catch{if(selected!=='ANT')set('posStatus','页面连接中断，当前显示上次获取的报价。');set('session','连接中断','off');set('gap','等待同步','');set('banner','连接暂时中断，自动重试中。请勿依据旧报价判断。');$('banner').hidden=false;set('signalName','监测数据不可用');set('signalDesc','无法获取最新信号，请稍后重试。');set('flowName','连接中断');set('flowDesc','暂停显示实时信号，正在重试。');set('updated','等待连接')}
+ catch{if(selected!=='ANT')set('posStatus','页面连接中断，当前显示上次获取的报价。');set('session','连接中断','off');set('gap','等待同步','');set('banner','连接暂时中断，自动重试中。请勿依据旧报价判断。');$('banner').hidden=false;set('signalName','监测数据不可用');set('signalDesc','无法获取最新信号，请稍后重试。');set('flowName','连接中断');set('flowDesc','暂停显示实时信号，正在重试。');set('updated','等待连接');set('checkedAt','连接中断');set('sourceLabel','显示上次报价')}
  finally{fetching=false;$('refreshBtn').disabled=false}
 }
 $('refreshBtn').onclick=()=>refresh(true);

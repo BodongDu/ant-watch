@@ -2,7 +2,7 @@
 
 [打开看板](https://bodongdu.github.io/ant-watch/)
 
-切换查看 [ANT](https://bodongdu.github.io/ant-watch/#ANT)、[NBIS](https://bodongdu.github.io/ant-watch/#NBIS) 和 [LITE](https://bodongdu.github.io/ant-watch/#LITE) 的盘前、正盘走势及 QQQ 对比。网页每 15 秒检查分钟行情，数据源可能延迟。失去连接或报价过期时会暂停信号判断。
+切换查看 [ANT](https://bodongdu.github.io/ant-watch/#ANT)、[NBIS](https://bodongdu.github.io/ant-watch/#NBIS) 和 [LITE](https://bodongdu.github.io/ant-watch/#LITE) 的盘前、正盘走势及 QQQ 对比。网页每 15 秒刷新，行情源可能延迟。报价或分钟线过期时暂停相应的信号判断。
 
 ## 手机使用
 
@@ -10,6 +10,12 @@
 - Android 请使用支持 Web Push 的浏览器。
 - 点击「开启提醒」，用设备配对码绑定并允许浏览器发送通知。确认收到测试通知后再依赖后台提醒。可在同一面板关闭该设备的推送。
 - 免配对可直接看行情。页面提示音需手动开启，受浏览器静音和后台策略限制。
+
+## NBIS 和 LITE 的报价时间
+
+展开价格上方的来源栏，可以分别查看 Yahoo Finance、CNBC 和新浪财经返回的报价时间及后台核对成功时间。网页优先展示通过标的、交易时段和昨收校验的最新报价。盘前缺少新报价时会保留原始时间，超过 115 秒就标记为旧报价。后台核对成功不会更新成交时间。
+
+分时图末点可以来自备用源。5 分钟图和正盘提醒仍由 Yahoo Finance 分钟数据独立确认。即使备用源有更新，分钟线滞后时也不会用一笔报价替代收盘价。
 
 ## NBIS 和 LITE 的分档提醒
 
