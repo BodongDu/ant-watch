@@ -1,10 +1,10 @@
 <!doctype html>
 <html lang="zh-Hans"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#f5f6f8">
-<meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="ANT 盯盘">
-<meta name="referrer" content="no-referrer"><title>ANT 盯盘 · Anthropic</title>
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="美股盯盘">
+<meta name="referrer" content="no-referrer"><title>美股盯盘 · ANT / NBIS / LITE</title>
 <link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-180.png"><link rel="icon" href="icon-192.png">
-<link rel="stylesheet" href="app.css?v=3"><script defer src="config.js"></script><script defer src="app.js?v=3"></script>
+<link rel="stylesheet" href="app.css?v=4"><script defer src="config.js"></script><script defer src="app.js?v=4"></script>
 </head>
 <body>
 <svg xmlns="http://www.w3.org/2000/svg" class="defs" aria-hidden="true"><defs>
@@ -13,18 +13,40 @@
 <symbol viewBox="0 0 24 24" id="clock"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
 <symbol viewBox="0 0 24 24" id="close"><path d="M6 6l12 12M18 6 6 18"/></symbol>
 </defs></svg>
-<header><div class="wrap head"><div class="brand"><img src="icon-192.png" width="35" height="35" alt="">ANT 盯盘</div><div class="tools"><button id="refreshBtn" class="icon" aria-label="刷新行情"><svg><use href="#refresh"/></svg></button><button id="notify"><svg><use href="#bell"/></svg><span id="notifyText">开启提醒</span></button></div></div></header>
+<header><div class="wrap head"><div class="brand"><img src="icon-192.png" width="35" height="35" alt="">美股盯盘</div><div class="tools"><button id="refreshBtn" class="icon" aria-label="刷新行情"><svg><use href="#refresh"/></svg></button><button id="notify"><svg><use href="#bell"/></svg><span id="notifyText">开启提醒</span></button></div></div></header>
 <main class="wrap">
+<nav aria-label="切换股票" class="watchTabs">
+ <button id="tabANT" aria-pressed="true"><b>ANT</b><span id="tabQuoteANT">待更新</span></button>
+ <button id="tabNBIS" aria-pressed="false"><b>NBIS</b><span id="tabQuoteNBIS">待更新</span></button>
+ <button id="tabLITE" aria-pressed="false"><b>LITE</b><span id="tabQuoteLITE">待更新</span></button>
+</nav>
 <div class="meta"><div><b id="session">连接中</b><span id="date">美东交易日</span></div><span id="updated">正在获取行情…</span></div>
 <div hidden id="banner" role="status"></div>
 <div class="grid">
 <section class="hero">
-  <div class="row"><h1>ANT <span>Anthropic</span></h1><span class="currency">NASDAQ · USD</span></div>
+  <div class="row"><h1 id="symbolName">ANT <span id="company">Anthropic</span></h1><span class="currency">NASDAQ · USD</span></div>
   <div class="priceRow"><strong id="price">—</strong><span id="move">—</span></div>
   <div class="stats"><div>昨收<b id="prev">—</b></div><div>时段高<b id="hi">—</b></div><div>时段低<b id="lo">—</b></div><div>VWAP<b id="vwap">—</b></div></div>
   <div class="row stage"><div id="modes"><button data-mode="line" aria-pressed="true">分时</button><button data-mode="five" aria-pressed="false">5 分钟</button><button data-mode="compare" aria-pressed="false">对比 QQQ</button></div><small>美东时间</small></div>
   <div id="chartWrap"><canvas id="chart" role="img" aria-label="ANT 分时走势图，可触摸查询时点"></canvas><span id="tip" hidden></span></div>
-  <div class="legend"><span><i></i>ANT</span><span id="second"><i></i>150 观察线</span><span id="guide">长按查看价格</span></div>
+  <div class="legend"><span id="legendStock"><i></i>ANT</span><span id="second"><i></i>150 观察线</span><span id="guide">长按查看价格</span></div>
+</section>
+<section id="position" class="panel position" hidden>
+ <div class="row"><h2>分档盈利与回撤</h2><button id="adjust" class="link" hidden>调整提醒 <span>›</span></button></div>
+ <div id="privateInfo" class="privacy"><b>持仓信息仅在配对设备显示</b><p>如已开启手机提醒，请从原来的主屏幕图标或浏览器打开。</p><button class="link" id="bindPhone">查看提醒设置 ›</button></div>
+ <div id="privateData" hidden>
+  <div id="plBox" class="result"><div class="row"><b id="plLabel">估算浮盈</b><strong id="plValue">—</strong></div><p id="plHint"></p></div>
+  <div class="ladder">
+   <div class="row"><small>参考成本 · 美元</small><b id="basis">—</b></div>
+   <div class="milestone" id="tier1"><span></span><b></b><small></small></div>
+   <div class="milestone" id="tier2"><span></span><b></b><small></small></div>
+   <div class="milestone" id="tier3"><span></span><b></b><small></small></div>
+  </div>
+  <div class="row trailHeader"><b id="trailName">高点回撤</b><small id="trailState"></small></div>
+  <div class="trailGrid"><div><small>确认高点</small><b id="peak">—</b></div><div><small>回撤提醒价</small><b id="threshold">—</b></div><div><small>距高点</small><b id="drawdown">—</b></div></div>
+  <p id="trailHelp" class="bodyNote"></p>
+ </div>
+ <div class="positionFoot" id="posStatus">盘前仅观察，正盘按 5 分钟收盘价确认。</div>
 </section>
 <section class="panel signals">
   <div class="row"><h2>价格监测</h2><button class="link" id="rules">判定规则 <span>›</span></button></div>
@@ -52,7 +74,7 @@
  <small>单位为万股。使用此前 10 个有有效成交量的同一时段，跳过 2026 年 12 月 18 日调仓日。</small></details>
 </section>
 </div>
-<div class="bottom">
+<div class="bottom" id="antDetails">
 <section class="panel levels"><div class="row"><h2>关键价位</h2><small>距现价</small></div>
 <div class="level"><span class="dot violet"></span><b>155.99</b><span>信号失效线</span><em id="up">—</em></div>
 <div class="level"><span class="dot amber"></span><b>150.00</b><span>回调观察线</span><em id="mid">—</em></div>
@@ -63,15 +85,38 @@
 </section>
 <section class="panel history"><div class="row"><h2>信号记录</h2><small>香港时间</small></div><div id="events"><div class="empty"><svg><use href="#clock"/></svg>暂无触发记录</div></div></section>
 </div>
+<div class="bottom" id="details" hidden>
+ <section class="panel">
+  <div class="row"><h2>正盘确认</h2><small id="lastChecked">美东时间</small></div>
+  <div class="row closeRow"><span>最近 5 分钟收盘价</span><b id="lastClose">—</b></div>
+  <div class="row closeRow"><span>相对 QQQ 涨跌幅</span><b id="relative">—</b></div>
+  <p class="bodyNote" id="compareStatus"></p>
+  <details class="method"><summary>提醒如何触发？</summary>
+  <p>按美东正盘已收完的 5 分钟线判断。盘前仅展示价格。股价曾低于参考成本后，首次收回成本线会提醒。每档盈利首次达到时提醒一次，跳过多档时合并显示最高档。</p>
+  <p>第一档确认后，跨日记录最高的 5 分钟收盘价。回撤线等于高点乘以（1 − 回撤比例）。收盘价触及或低于该线时提醒一次，确认新高后重新监测。若已跌回成本或更低，会提示浮盈消失。</p>
+  <p>分档和回撤只看该股价格。QQQ 和 VWAP 用于对照。盈亏估算未扣费用、税费和汇率影响。数据延迟时暂停推送，跳空时可能越过提醒价。</p></details>
+ </section>
+ <section class="panel history"><div class="row"><h2>我的提醒记录</h2><small>香港时间</small></div><div id="privateEvents" class="privateEvents"></div></section>
+</div>
+<dialog id="editDialog">
+ <form id="editForm">
+  <div class="row"><h2 id="editTitle">调整提醒</h2><button type="button" class="icon" id="editClose" aria-label="关闭"><svg><use href="#close"/></svg></button></div>
+  <p>修改后将从当前时点重新记录该股的档位和高点，原提醒记录会清空。</p>
+  <label>每股参考成本（美元）<input required id="cost" type="number" inputmode="decimal" min="0.01" max="1000000" step="0.01"></label>
+  <div class="tierInputs"><label>一档 %<input required id="goal1" type="number" inputmode="decimal" min="0.1" max="1000" step="0.01"></label><label>二档 %<input required id="goal2" type="number" inputmode="decimal" min="0.1" max="1000" step="0.01"></label><label>三档 %<input required id="goal3" type="number" inputmode="decimal" min="0.1" max="1000" step="0.01"></label></div>
+  <label>高点回撤比例 %<input required id="trail" type="number" inputmode="decimal" min="0.1" max="50" step="0.01"></label>
+  <span role="status" id="editFeedback"></span><button class="primary" id="save" type="submit">保存到此设备的提醒设置</button>
+ </form>
+</dialog>
 <footer>Yahoo Finance 分钟行情 · 每 15 秒检查，报价可能延迟。<br>仅监测价格条件，不执行交易。<button class="link" id="help">如何在手机上使用？</button></footer>
 </main>
 <dialog id="sheet"><div class="row"><h2 id="sheetTitle">提醒设置</h2><button id="exit" class="icon" aria-label="关闭"><svg><use href="#close"/></svg></button></div>
 <div id="settings">
-<p id="pushInfo">允许通知后，浏览器会接收盘前预警、正盘回调确认和失效提醒。</p>
+<p id="pushInfo">允许通知后，此设备可以接收 ANT 提醒及已配置的个股提醒。</p>
 <div id="install" hidden><b>iPhone 或 iPad</b><p>使用 iOS / iPadOS 16.4 或更高版本，在 Safari 点「分享」→「添加到主屏幕」，然后从桌面图标打开并允许通知。</p></div>
 <div id="pairArea"><label for="pin">设备配对码</label><input type="password" id="pin" inputmode="numeric" autocomplete="off" maxlength="8" placeholder="输入 8 位数字"></div>
 <button class="primary" id="enable">允许通知并发送测试</button>
-<div id="registered" hidden><button class="primary" id="test">发送测试通知</button><button class="secondary" id="remove">关闭此设备推送</button></div>
+<div id="registered" hidden><button class="primary" id="test">发送测试通知</button><button class="secondary" id="remove">关闭此设备推送并清除持仓设置</button></div>
 <div class="divider"></div><label class="row" for="sound"><b>页面提示音</b><input type="checkbox" id="sound"></label>
 <p>保持网页在前台时，信号触发会弹出横幅。提示音受手机静音和浏览器限制。</p>
 <span id="feedback" role="status"></span>

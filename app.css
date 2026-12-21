@@ -25,3 +25,28 @@ dialog{border:0;border-radius:20px;padding:22px 24px 28px;color:var(--ink);width
 @media(max-width:860px){.hero{order:0}.flow{order:1}.signals{order:2}}
 @media(max-width:540px){.steps{margin:17px -8px 14px}.steps>div{font-size:12px}.steps small{font-size:11px}.flowStatus{padding:11px 13px}.flowStatus b{display:block;margin:0}.flowHeader{margin:14px 0 9px}.flowHeader small{font-size:11px}.volStats{margin:0 -8px}.volStats b{font-size:16px}.volStats small{font-size:11px}.flow table{font-size:12px}}
 @media(max-width:360px){.volStats b{font-size:14px}.steps>div{font-size:11px}.flowHeader{align-items:flex-start;flex-direction:column;gap:4px}.steps small{font-size:10px}}
+
+/* Symbol switcher and paired-device alerts */
+.watchTabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:22px}
+.watchTabs button{border:1px solid var(--line);border-radius:15px;background:white;padding:14px 18px;display:flex;justify-content:space-between;font-size:15px}
+.watchTabs [aria-pressed=true]{border-color:#158673;background:#e9f8f3;box-shadow:inset 0 0 0 .5px #158673}
+.watchTabs b{letter-spacing:.3px}.watchTabs span{font-weight:550;font-size:14px}.watchTabs .late{color:#906118}
+.position{display:flex;flex-direction:column}.privacy{padding:20px 18px;margin:20px 0;background:#f1f5fa;border-radius:12px;font-size:15px}
+.privacy p,.bodyNote,.method p,.positionFoot{font-size:13px;line-height:1.65;color:#596b80;margin-top:10px}
+.privacy .link{margin-top:12px}.positionFoot{border-top:1px solid var(--line);padding-top:13px;margin-top:auto}
+#privateData{padding-bottom:15px}#plBox{margin:15px 0}#plBox b{font-size:14px;font-weight:550}#plBox strong{font-size:24px;letter-spacing:-.4px}#plBox p{margin-top:5px}
+.milestone,.ladder .row{font-size:14px;min-height:40px;border-bottom:1px solid #edf0f3}
+.milestone{display:grid;align-items:center;grid-template-columns:1.05fr 1fr 1.2fr}
+.milestone b,.milestone small{text-align:right}.milestone.reached,.milestone.reached small{color:var(--green)}
+.trailHeader{font-size:14px;margin:18px 0 12px}.trailGrid,.tierInputs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.trailGrid b{display:block;margin-top:5px;font-size:17px}.trailGrid>div:last-child{text-align:right}.trailGrid>div:nth-child(2){text-align:center}
+.closeRow{font-size:14px;border-bottom:1px solid var(--line);padding:17px 0}.method{margin-top:16px;font-size:13px}.method summary{color:var(--green);cursor:pointer}
+.privateEvents{max-height:290px;overflow:auto}.privateEvents .row{align-items:baseline;gap:12px}.privateEvents small{white-space:nowrap}
+#editForm input{display:block;min-width:0;width:100%;border:1px solid #bccbd7;padding:10px;border-radius:9px;font-size:16px;margin:7px 0 14px}
+#editFeedback{font-size:13px;color:var(--red)}#editForm label{font-size:13px}
+@media(max-width:640px){.watchTabs{gap:7px;margin-top:14px}.watchTabs button{border-radius:12px;align-items:flex-start;flex-direction:column;gap:5px;padding:10px 12px}.watchTabs span{font-size:12px}
+ .watchTabs b{font-size:14px}.positionFoot{font-size:12px}.privateEvents .row{flex-wrap:wrap;gap:4px}.privacy{padding:15px}.trailGrid b{font-size:16px}}
+@media(max-width:360px){.watchTabs button{padding:9px 8px}.watchTabs span{font-size:11px}.trailGrid small,.milestone small{font-size:11px}.trailGrid b{font-size:15px}.milestone{font-size:13px}}
+
+.watchTabs button{text-align:left}.watchTabs span{word-spacing:4px}
+@media(max-width:640px){.watchTabs span{white-space:pre;line-height:1.35;word-spacing:normal}.watchTabs button{gap:3px}}
