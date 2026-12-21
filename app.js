@@ -253,6 +253,7 @@ $('editForm').onsubmit=async e=>{
 };
 
 function render(){
+ window.dispatchEvent(new CustomEvent('market-data'));
  tabs();showGuard();
  if(selected!=='ANT'){
   const q=currentQuote();if(!q?.line?.length)throw Error('等待行情');
@@ -390,7 +391,7 @@ async function loadMarket(){
 async function refresh(manual=false){
  if(fetching)return;fetching=true;$('refreshBtn').disabled=true;
  try{const v=await loadMarket();state=v;render();syncBook();if(manual)toast('已刷新 · '+local(currentQuote().asof)+' 港时')}
- catch{$('book').hidden=true;set('guardLabel','连接异常');set('guardTime','自动重连中');if(selected!=='ANT')set('posStatus','页面连接中断，当前显示上次获取的报价。');set('session','连接中断','off');set('gap','等待同步','');set('banner','连接暂时中断，自动重试中。请勿依据旧报价判断。');$('banner').hidden=false;set('signalName','监测数据不可用');set('signalDesc','无法获取最新信号，请稍后重试。');set('flowName','连接中断');set('flowDesc','暂停显示实时信号，正在重试。');set('updated','等待连接');set('checkedAt','连接中断');set('sourceLabel','显示上次报价')}
+ catch{window.dispatchEvent(new CustomEvent('market-offline'));$('book').hidden=true;set('guardLabel','连接异常');set('guardTime','自动重连中');if(selected!=='ANT')set('posStatus','页面连接中断，当前显示上次获取的报价。');set('session','连接中断','off');set('gap','等待同步','');set('banner','连接暂时中断，自动重试中。请勿依据旧报价判断。');$('banner').hidden=false;set('signalName','监测数据不可用');set('signalDesc','无法获取最新信号，请稍后重试。');set('flowName','连接中断');set('flowDesc','暂停显示实时信号，正在重试。');set('updated','等待连接');set('checkedAt','连接中断');set('sourceLabel','显示上次报价')}
  finally{fetching=false;$('refreshBtn').disabled=false}
 }
 $('refreshBtn').onclick=()=>refresh(true);
@@ -403,7 +404,7 @@ function settings(){
  $('registered').hidden=!active;
  $('notify').classList.toggle('on',active);
  set('notifyText',active?'提醒已开启':'开启提醒');
- set('pushInfo',active?'已绑定此设备。ANT 的价格和量价信号按日监测。NBIS、LITE 按各自已设定的成本分档提醒，回撤高点跨日保留。关闭此设备推送会删除对应的个人设置和记录。':supported?'允许通知后，后台会在交易日发送预警、确认和失效提醒。关闭标签页后仍可接收，实际送达受系统设置影响。':'当前浏览器只能在页面打开时提示。请用支持 Web Push 的系统浏览器打开。')
+ set('pushInfo',active?'已绑定此设备。纳指100 正盘确认转灯时会推送。ANT 的价格和量价信号按日监测。NBIS、LITE 按各自已设定的成本分档提醒，回撤高点跨日保留。关闭此设备推送会删除对应的个人设置和记录。':supported?'允许通知后，后台会在交易日发送预警、确认和失效提醒。关闭标签页后仍可接收，实际送达受系统设置影响。':'当前浏览器只能在页面打开时提示。请用支持 Web Push 的系统浏览器打开。')
 }
 function openDialog(rules){
  $('sheet').scrollTop=0;$('explain').hidden=!rules;$('settings').hidden=rules;set('sheetTitle',rules?'判定规则':'提醒设置');feedback('');settings();$('sheet').showModal()
@@ -429,7 +430,7 @@ async function push(action){
   if(action==='remove'){await sub.unsubscribe();sub=null;active=false}else{active=true;$('pin').value=''}
   if(active)syncBook();
   else{++profileRequest;positions={};positionIDs={};privateReady=false;renderPosition(currentQuote())}
-  settings();feedback(r.message);
+  settings();window.dispatchEvent(new CustomEvent('pair-change'));feedback(r.message);
  }catch(e){feedback(e.name==='Error'?e.message:'暂时无法连接推送服务，请检查浏览器权限或稍后重试。',true)}
  finally{btns.forEach(b=>b.disabled=false)}
 }
@@ -438,6 +439,6 @@ if('serviceWorker' in navigator){
  navigator.serviceWorker.register('./sw.js',{scope:'./'}).then(()=>navigator.serviceWorker.ready).then(async reg=>{
   sw=reg;if(!supported)return;
   sub=await sw.pushManager.getSubscription();
-  if(sub){active=(await request('push',{action:'status',sub})).active;settings();syncBook()}
+  if(sub){active=(await request('push',{action:'status',sub})).active;settings();window.dispatchEvent(new CustomEvent('pair-change'));syncBook()}
  }).catch(()=>feedback('浏览器未能连接推送服务。',true))
 }

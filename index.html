@@ -2,9 +2,9 @@
 <html lang="zh-Hans"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#f5f6f8">
 <meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="美股盯盘">
-<meta name="referrer" content="no-referrer"><title>美股盯盘 · ANT / NBIS / LITE</title>
+<meta name="referrer" content="no-referrer"><title>美股盯盘 · NDX / ANT / NBIS / LITE</title>
 <link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-180.png"><link rel="icon" href="icon-192.png">
-<link rel="stylesheet" href="app.css?v=6"><script defer src="config.js"></script><script defer src="app.js?v=6"></script>
+<link rel="stylesheet" href="app.css?v=7"><script defer src="config.js"></script><script defer src="app.js?v=7"></script><script defer src="market-ui.js?v=7"></script>
 </head>
 <body>
 <svg xmlns="http://www.w3.org/2000/svg" class="defs" aria-hidden="true"><defs>
@@ -15,6 +15,27 @@
 </defs></svg>
 <header><div class="wrap head"><div class="brand"><img src="icon-192.png" width="35" height="35" alt="">美股盯盘</div><div class="tools"><button id="refreshBtn" class="icon" aria-label="刷新行情"><svg><use href="#refresh"/></svg></button><button id="notify"><svg><use href="#bell"/></svg><span id="notifyText">开启提醒</span></button></div></div></header>
 <main class="wrap">
+<details class="ndx" id="ndxPanel">
+ <summary id="ndxSummary">
+  <span class="ndxName"><b>纳指100</b> <small>NDX</small></span>
+  <span id="indexValue">—</span><small id="indexMove">等待数据</small>
+  <b id="light" data-tone="off">连接中</b>
+ </summary>
+ <div class="ndxInner">
+  <div class="row ndxStamp"><span id="indexClock"></span><span id="lightProgress"></span></div>
+  <p id="lightReason" role="status">正在核对行情</p>
+  <div id="confirmBar" hidden><i></i></div>
+  <div id="leaders"></div>
+  <div class="ndxLevels"><div>防守线<b>27,653</b></div><div>前高<b>27,839</b></div><div>突破位<b>28,000</b></div></div>
+  <div class="ndxRule"><b>绿灯</b><p>NDX 站上 28,000，英伟达和半导体 ETF（SOXX）同步上涨。</p></div>
+  <div class="ndxRule"><b>黄灯</b><p>方向未确认或多空条件不再成立。盘前只观察，等待现货开盘。</p></div>
+  <div class="ndxRule"><b>红灯</b><p>NDX 跌破 27,653，反抽至该线又失守，英伟达与美光同步下跌。</p></div>
+  <p class="ndxNote">按 12 月 21 日预案，正盘条件持续 60 秒、至少取得 4 个不同时间的指数报价后转灯。报价滞后时暂停。VIX ≥ 20 或十年期美债收益率 ≥ 5% 单独提示风险。</p>
+  <div class="row ndxLogHead"><b>今日转灯</b><small>CNBC · 香港时间</small></div>
+  <div id="ndxLog"></div>
+  <button class="link" type="button" id="askLight">问问当前灯色的原因 ›</button>
+ </div>
+</details>
 <nav aria-label="切换股票" class="watchTabs">
  <button id="tabANT" aria-pressed="true"><b>ANT</b><span id="tabQuoteANT">待更新</span></button>
  <button id="tabNBIS" aria-pressed="false"><b>NBIS</b><span id="tabQuoteNBIS">待更新</span></button>
@@ -120,6 +141,19 @@
 </dialog>
 <footer>后台每 10 秒巡检，页面每 15 秒更新。<br>成交报价来自 Yahoo Finance、CNBC 与新浪财经。买卖盘来自 Robinhood，时间取买卖两侧中较早的一侧。<br>盘口仅供参考，提醒使用已收盘的分钟数据。<br>仅监测价格条件，不执行交易。<button class="link" id="help">如何在手机上使用？</button></footer>
 </main>
+<aside class="chatDock" id="marketChat" aria-label="行情对话">
+ <div class="chatWidth">
+  <section id="chatBody" hidden>
+   <div class="row chatTitle"><h2>行情对话</h2><small id="chatStamp">读取最新行情</small><button id="resetChat" class="link" type="button">清空</button><button type="button" id="foldChat" aria-label="收起聊天" class="icon"><svg><use href="#close"/></svg></button></div>
+   <div id="chatLog" role="log" aria-live="polite"></div>
+   <div id="suggestions"><button type="button">纳指转灯了吗？</button><button type="button" id="askFocus">ANT 目前强弱如何？</button></div>
+   <form id="chatUnlock" hidden><label for="chatPin">用已有的 8 位设备配对码解锁聊天。此操作不会开启推送。</label><div class="row"><input type="password" id="chatPin" placeholder="设备配对码" inputmode="numeric" pattern="[0-9]{8}" autocomplete="off" maxlength="8" required><button type="submit">解锁</button></div></form>
+   <small id="chatState" role="status"></small>
+   <p class="chatPrivacy">提问时将问题、最近 6 轮对话和公开行情发给已配置的模型服务，可能产生费用。默认不发送持仓，请勿填写密钥。回答仅供参考。</p>
+  </section>
+  <form id="chatForm"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11a9 9 0 1 1 4 7.5L3 20l1-4.8A9 9 0 0 1 3 11Z"/><path d="M8 10h8M8 14h5"/></svg><input id="question" aria-label="向行情助手提问" placeholder="问行情、转灯原因或个股走势…" autocomplete="off" enterkeyhint="send" maxlength="600" required><button id="sendChat" type="submit" aria-label="发送问题">发送</button></form>
+ </div>
+</aside>
 <dialog id="sheet"><div class="row"><h2 id="sheetTitle">提醒设置</h2><button id="exit" class="icon" aria-label="关闭"><svg><use href="#close"/></svg></button></div>
 <div id="settings">
 <p id="pushInfo">允许通知后，此设备可以接收 ANT 提醒及已配置的个股提醒。</p>
