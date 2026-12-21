@@ -125,7 +125,7 @@ function tabs(){
 function switchStock(){
  selected=chosen();cursor=null;$('tip').hidden=true;
  const long=selected!=='ANT';
- $('book').hidden=$('guardInfo').hidden=true;
+ $('stopRibbon').hidden=$('book').hidden=$('guardInfo').hidden=true;
  $('marketSources').hidden=!long;
  for(const el of document.querySelectorAll('.signals,.flow,#antDetails'))el.hidden=long;
  $('position').hidden=$('details').hidden=!long;
@@ -167,7 +167,65 @@ function renderLong(q){
  set('posStatus',closed?'本时段已结束。下一交易日继续跟踪。':pre?'盘前仅供观察。美东 09:35 起按正盘 5 分钟收盘价确认。':delayed||missingBar?'等待最新分钟线，暂停确认。':!bar?'等待首根正盘 5 分钟线收盘。':state.server-bar.t>415?'等待完整的 5 分钟收盘数据。':'最近确认时间为美东 '+et(bar.t)+'。盘中短暂触及不会触发。');
  renderPosition(q);draw()
 }
+function currentStop(){
+ return selected!=='ANT'&&active&&privateReady?positions[selected]?.stop:null
+}
+const stopStamp=t=>new Date((t+28800)*1000).toISOString().slice(5,10)+' '+local(t).slice(0,5);
+function renderStop(q,s){
+ const enabled=s&&s.mode!=='off',line=s?.line;
+ const stale=q&&!isClosed(q)&&(isBehind(q)||q.minuteLive===false||state.server-(q.minuteAsOf??q.asof)>115);
+ const bar=q?.bars?.at(-1),pending=q?.stage==='regular'&&!isClosed(q)&&state.server-q.open>=415&&(!bar||state.server-bar.t>415);
+ const delta=line&&q?100*(q.price-line)/q.price:null;
+ let tone='idle',status='等待报价',note='',base='';
+ if(!enabled){status=s?'已关闭':'未设置';note='可在「调整提醒」中单独开启。'}
+ else if(!line){status='等待基准价';note='下一根有效的正盘 5 分钟收盘价将固定为基准，随后按下跌 '+s.value+'% 监测。'}
+ else {
+  base=s.mode==='fixed'?'固定美元价，跨日保留。':s.mode==='cost'?'参考成本 $'+num(s.base)+' 下方 '+s.value+'%。':'基准 $'+num(s.base)+' 下方 '+s.value+'% · '+stopStamp(s.baseTime)+' 港时固定';
+  if(!q){note='行情恢复后继续核对。'}
+  else if(isClosed(q)){status='已收盘';note='下一交易日继续监控。'}
+  else if(q.stage==='pre'){status='盘前观察';note='正盘开盘后按 5 分钟收盘价确认。'}
+  else if(stale||pending){status='暂停确认';note='等待有效的 5 分钟收盘数据。'}
+  else if(s.hit){status='已触发';tone='hit';note='收盘重新站上线后恢复提醒。'}
+  else if(q.price<=line){status='触线待确认';tone='warn';note='以正盘 5 分钟收盘为准，短暂触线不推送。'}
+  else{tone=delta<=1?'warn':'normal';status=delta<=1?'接近止损线':'监控中';note='现价再跌 $'+num(q.price-line)+' 触线，5 分钟收盘确认。'}
+  if(s.hit&&s.hitAt)note=stopStamp(s.hitAt)+' 港时触发。'+note
+ }
+ $('stopBox').dataset.tone=tone;
+ $('stopNumbers').hidden=!enabled||!line;
+ set('stopState',status);set('stopLine',line?'$'+num(line):'—');
+ set('stopGapName',delta==null||delta>0?'距止损线':delta===0?'触及止损线':'收复还需');
+ set('stopGap',delta==null||!q||isBehind(q)?'—':num(Math.abs(delta))+'%');
+ set('stopClose',bar?'$'+num(bar.p):'—');
+ set('stopBase',base);set('stopHint',note);
+ $('stopRibbon').hidden=!enabled||!line;
+ if(enabled&&line){
+  $('stopRibbon').dataset.tone=tone;set('stopQuick','止损 $'+num(line));set('stopQuickState',status+' ›')
+ }
+}
+$('stopRibbon').onclick=()=>$('stopBox').scrollIntoView({block:'center'});
+function previewStop(changeMode=false){
+ const m=$('stopMode').value,field=$('stopValue'),off=m==='off',fixed=m==='fixed';
+ const old=positions[editing]?.stop,q=currentQuote(editing);
+ const same=old?.mode===m;
+ field.disabled=off;field.required=!off;$('stopValueWrap').hidden=off;
+ field.min=fixed?'0.01':'0.1';field.max=fixed?'1000000':'99.99';
+ set('stopUnit',fixed?'止损价（美元）':'下跌幅度 %');
+ if(changeMode)field.value=off?'':same?old.value:fixed?old?.line??'':m==='cost'?8:4;
+ if(off){set('stopPreview','仅关闭此设备上该股的止损，保留其他提醒。');return}
+ const value=field.valueAsNumber,bar=q?.bars?.at(-1);
+ const recent=bar&&q.stage==='regular'&&q.live&&q.minuteLive!==false&&state.server-bar.t<=415;
+ const base=m==='cost'?$('cost').valueAsNumber:same&&old.base?old.base:recent?bar.p:null;
+ if(!field.validity.valid||!Number.isFinite(value)){set('stopPreview',fixed?'请输入有效的美元价格。':'跌幅范围为 0.1% 至 99.99%。');return}
+ if(!fixed&&!(base>0)){set('stopPreview',m==='cost'?'请先填写每股成本。':'下一根有效的正盘 5 分钟收盘价将固定为基准。');return}
+ const line=fixed?value:Math.round((base*(1-value/100)+1e-9)*100)/100;
+ const intro=m==='anchor'?'基准 $'+num(base)+(same&&old.base?' 已固定。':' 将按保存时最近一根正盘 5 分钟收盘价固定。'):'';
+ const warn=q&&q.live&&q.price<=line?' 当前报价已触线，下一根有效收盘仍触线或更低时提醒。':'';
+ set('stopPreview',intro+'止损线 $'+num(line)+'，只提醒，不下单。'+warn)
+}
+$('stopMode').onchange=()=>previewStop(true);
+for(const id of ['cost','stopValue'])$(id).addEventListener('input',()=>previewStop());
 function renderPosition(q){
+ $('stopRibbon').hidden=true;
  if(selected==='ANT')return;
  const p=active&&privateReady&&positions[selected];
  $('privateInfo').hidden=!!p;$('privateData').hidden=!p;$('adjust').hidden=!active||!privateReady;
@@ -175,7 +233,7 @@ function renderPosition(q){
  const log=$('privateEvents');log.replaceChildren();
  if(!p){
   $('privateInfo').querySelector('b').textContent=!active?'持仓信息仅在配对设备显示':!privateReady?'正在同步设备设置':'尚未设置该股提醒';
-  $('privateInfo').querySelector('p').textContent=!active?'如已开启手机提醒，请从原来的主屏幕图标或浏览器打开。':!privateReady?'连接恢复后自动重试。':'点击「设置提醒」填写参考成本和目标档位。';
+  $('privateInfo').querySelector('p').textContent=!active?'如已开启手机提醒，请从原来的主屏幕图标或浏览器打开。':!privateReady?'连接恢复后自动重试。':'点击「设置提醒」填写参考成本、止损线和目标档位。';
   $('bindPhone').hidden=active;
  }else{
   const pl=q?(q.price/p.cost-1)*100:null;
@@ -183,7 +241,7 @@ function renderPosition(q){
   set('plValue',q?pct(pl):'—');
   $('plBox').className='result '+(pl<0?'confirm':pl>0?'cancel':'');
   set('plHint',!q?'等待个股报价。':pl<0?'距回本还需上涨 '+num((p.cost/q.price-1)*100)+'% · 每股差 $'+num(p.cost-q.price):pl===0?'价格与参考成本持平。':'每股高于参考成本 $'+num(q.price-p.cost)+'，未扣费用。');
-  set('basis','$'+num(p.cost));
+  set('basis','$'+num(p.cost));renderStop(q,p.stop);
   p.targets.forEach((target,i)=>{
    const row=$('tier'+(i+1)),done=p.tier>i;
    row.classList.toggle('reached',done);
@@ -196,7 +254,7 @@ function renderPosition(q){
   set('drawdown',p.peak&&q?pct(100*(q.price/p.peak-1)):'—');
   set('trailHelp',p.peak?'以确认后的最高 5 分钟收盘价为基准。若再次创新高，回撤提醒价也会提高。':'首次收在 $'+num(p.targets[0])+' 或更高后，开始跟踪最高的正盘 5 分钟收盘价。');
   for(const e of p.history){
-   const box=document.createElement('div');box.className='event';
+   const box=document.createElement('div');box.className=e.kind==='stop'?'event stopEvent':'event';
    const row=document.createElement('div');row.className='row';
    const label=document.createElement('b');label.textContent=e.title.replace(selected+' · ','');
    const time=document.createElement('small');time.textContent=new Date((e.t+28800)*1000).toISOString().slice(5,10)+' '+local(e.t).slice(0,5);
@@ -216,7 +274,7 @@ function applyBook(book){
   }
   positionIDs[sym]=latest?.id||''
  }
- positions=book;privateReady=true;renderPosition(currentQuote())
+ positions=book;privateReady=true;renderPosition(currentQuote());if(selected!=='ANT')draw()
 }
 async function syncBook(){
  if(!active||!sub)return;
@@ -224,7 +282,7 @@ async function syncBook(){
  try{
   const v=await request('push',{action:'portfolio',sub});
   if(seq===profileRequest&&active)applyBook(v.positions)
- }catch{if(seq===profileRequest){privateReady=false;renderPosition(currentQuote())}}
+ }catch{if(seq===profileRequest){privateReady=false;renderPosition(currentQuote());if(selected!=='ANT')draw()}}
 }
 $('bindPhone').onclick=()=>openDialog(false);
 $('adjust').onclick=()=>{
@@ -234,7 +292,8 @@ $('adjust').onclick=()=>{
  set('editTitle',editing+' · 提醒设置');set('editFeedback','');
  $('cost').value=p?.cost||'';$('trail').value=p?.trail??4;
  (p?.tiers||[5,10,15]).forEach((x,i)=>$('goal'+(i+1)).value=x);
- $('editDialog').showModal()
+ $('stopMode').value=p?.stop?.mode??'anchor';previewStop(true);
+ $('editDialog').showModal();$('editDialog').scrollTop=0
 };
 $('editClose').onclick=()=>$('editDialog').close();
 $('editDialog').onclose=()=>{$('editForm').reset();editing=''};
@@ -244,11 +303,13 @@ $('editForm').onsubmit=async e=>{
  if(!(tiers[0]<tiers[1]&&tiers[1]<tiers[2]))return set('editFeedback','三档盈利比例需要依次递增。');
  $('save').disabled=true;++profileRequest;
  try{
-  const v=await request('push',{action:'configure',sub,symbol:editing,cost:$('cost').valueAsNumber,tiers,trail:$('trail').valueAsNumber});
+  const mode=$('stopMode').value;
+  const stop={mode,value:mode==='off'?null:$('stopValue').valueAsNumber};
+  const v=await request('push',{action:'configure',sub,symbol:editing,cost:$('cost').valueAsNumber,tiers,trail:$('trail').valueAsNumber,stop});
   ++profileRequest;
   if(active)applyBook(v.positions);
   $('editDialog').close();toast('已保存提醒设置。')
- }catch{set('editFeedback','未能确认保存结果，请检查数值与网络连接。')}
+ }catch(err){set('editFeedback',err.name==='Error'?err.message:'未能确认保存结果，请检查数值与网络连接。')}
  finally{$('save').disabled=false}
 };
 
@@ -333,6 +394,10 @@ function draw(){
  const curve=cmp||data.some(r=>r[2]!=null);
  const vals=data.flatMap(r=>r.slice(1).filter(x=>x!=null));let lo=Math.min(...vals),hi=Math.max(...vals);
  if(!cmp&&lo-ref<Math.max(hi-lo,1.2)&&ref-hi<Math.max(hi-lo,1.2)){lo=Math.min(lo,ref);hi=Math.max(hi,ref)}
+ const stopPrice=!cmp&&currentStop()?.line;
+ if(stopPrice>0&&lo-stopPrice<=Math.max(hi-lo,lo*.012)&&stopPrice-hi<=Math.max(hi-lo,hi*.012)){
+  lo=Math.min(lo,stopPrice);hi=Math.max(hi,stopPrice)
+ }
  if(cmp){lo=Math.min(lo,0);hi=Math.max(hi,0)}
  const pad=Math.max((hi-lo)*.105,.055);lo-=pad;hi+=pad;
  const end=w-(cmp?54:49),bottom=h-28,top=9,t0=data[0][0],t1=data.at(-1)[0];
@@ -351,6 +416,11 @@ function draw(){
   ctx.fillStyle=color;ctx.beginPath();ctx.arc(x,y,3,0,Math.PI*2);ctx.fill()
  }
  path(2,'#f0bd75',false);path(1,'#57dfba',true);
+ if(stopPrice>0&&lo<=stopPrice&&stopPrice<=hi){
+  const y=Y(stopPrice);stroke(0,y,end,y,'#ff998d',[5,4]);
+  const ty=Math.max(top+6,Math.min(bottom-6,y));ctx.textAlign='left';ctx.fillStyle='#492b36';ctx.fillRect(1,ty-8,83,16);
+  ctx.fillStyle='#ffc1bb';ctx.fillText('止损 '+num(stopPrice),6,ty)
+ }
  $('second').hidden=!curve&&(lo>ref||hi<ref);$('second').lastChild.textContent=cmp?'QQQ':curve?'VWAP':(selected==='ANT'?'150 观察线':'昨收');
  $('second').firstChild.style.borderBottomStyle=curve?'solid':'dashed';
  const tip=$('tip');tip.hidden=cursor==null;
@@ -391,7 +461,7 @@ async function loadMarket(){
 async function refresh(manual=false){
  if(fetching)return;fetching=true;$('refreshBtn').disabled=true;
  try{const v=await loadMarket();state=v;render();syncBook();if(manual)toast('已刷新 · '+local(currentQuote().asof)+' 港时')}
- catch{window.dispatchEvent(new CustomEvent('market-offline'));$('book').hidden=true;set('guardLabel','连接异常');set('guardTime','自动重连中');if(selected!=='ANT')set('posStatus','页面连接中断，当前显示上次获取的报价。');set('session','连接中断','off');set('gap','等待同步','');set('banner','连接暂时中断，自动重试中。请勿依据旧报价判断。');$('banner').hidden=false;set('signalName','监测数据不可用');set('signalDesc','无法获取最新信号，请稍后重试。');set('flowName','连接中断');set('flowDesc','暂停显示实时信号，正在重试。');set('updated','等待连接');set('checkedAt','连接中断');set('sourceLabel','显示上次报价')}
+ catch{window.dispatchEvent(new CustomEvent('market-offline'));if(currentStop()?.line){set('stopState','网页离线');set('stopQuickState','网页离线 ›');set('stopHint','等待重新连接，暂时无法核实最新状态。');set('stopGap','—');$('stopBox').dataset.tone=$('stopRibbon').dataset.tone='idle'}$('book').hidden=true;set('guardLabel','连接异常');set('guardTime','自动重连中');if(selected!=='ANT')set('posStatus','页面连接中断，当前显示上次获取的报价。');set('session','连接中断','off');set('gap','等待同步','');set('banner','连接暂时中断，自动重试中。请勿依据旧报价判断。');$('banner').hidden=false;set('signalName','监测数据不可用');set('signalDesc','无法获取最新信号，请稍后重试。');set('flowName','连接中断');set('flowDesc','暂停显示实时信号，正在重试。');set('updated','等待连接');set('checkedAt','连接中断');set('sourceLabel','显示上次报价')}
  finally{fetching=false;$('refreshBtn').disabled=false}
 }
 $('refreshBtn').onclick=()=>refresh(true);
@@ -404,7 +474,7 @@ function settings(){
  $('registered').hidden=!active;
  $('notify').classList.toggle('on',active);
  set('notifyText',active?'提醒已开启':'开启提醒');
- set('pushInfo',active?'已绑定此设备。纳指100 正盘确认转灯时会推送。ANT 的价格和量价信号按日监测。NBIS、LITE 按各自已设定的成本分档提醒，回撤高点跨日保留。关闭此设备推送会删除对应的个人设置和记录。':supported?'允许通知后，后台会在交易日发送预警、确认和失效提醒。关闭标签页后仍可接收，实际送达受系统设置影响。':'当前浏览器只能在页面打开时提示。请用支持 Web Push 的系统浏览器打开。')
+ set('pushInfo',active?'已绑定此设备。纳指100 正盘确认转灯时会推送。ANT 的价格和量价信号按日监测。NBIS、LITE 单独监控止损、盈利档位和高点回撤。关闭此设备推送会删除对应的个人设置和记录。':supported?'允许通知后，后台会在交易日发送预警、确认和失效提醒。关闭标签页后仍可接收，实际送达受系统设置影响。':'当前浏览器只能在页面打开时提示。请用支持 Web Push 的系统浏览器打开。')
 }
 function openDialog(rules){
  $('sheet').scrollTop=0;$('explain').hidden=!rules;$('settings').hidden=rules;set('sheetTitle',rules?'判定规则':'提醒设置');feedback('');settings();$('sheet').showModal()
@@ -429,7 +499,7 @@ async function push(action){
   const r=await request('push',{action,sub,pin});
   if(action==='remove'){await sub.unsubscribe();sub=null;active=false}else{active=true;$('pin').value=''}
   if(active)syncBook();
-  else{++profileRequest;positions={};positionIDs={};privateReady=false;renderPosition(currentQuote())}
+  else{++profileRequest;positions={};positionIDs={};privateReady=false;renderPosition(currentQuote());draw()}
   settings();window.dispatchEvent(new CustomEvent('pair-change'));feedback(r.message);
  }catch(e){feedback(e.name==='Error'?e.message:'暂时无法连接推送服务，请检查浏览器权限或稍后重试。',true)}
  finally{btns.forEach(b=>b.disabled=false)}

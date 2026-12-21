@@ -4,7 +4,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="美股盯盘">
 <meta name="referrer" content="no-referrer"><title>美股盯盘 · NDX / ANT / NBIS / LITE</title>
 <link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-180.png"><link rel="icon" href="icon-192.png">
-<link rel="stylesheet" href="app.css?v=7"><script defer src="config.js"></script><script defer src="app.js?v=7"></script><script defer src="market-ui.js?v=7"></script>
+<link rel="stylesheet" href="app.css?v=8"><script defer src="config.js"></script><script defer src="app.js?v=8"></script><script defer src="market-ui.js?v=8"></script>
 </head>
 <body>
 <svg xmlns="http://www.w3.org/2000/svg" class="defs" aria-hidden="true"><defs>
@@ -52,6 +52,7 @@
 <section class="hero">
   <div class="row"><h1 id="symbolName">ANT <span id="company">Anthropic</span></h1><span class="currency">NASDAQ · USD</span></div>
   <div class="priceRow"><strong id="price">—</strong><span id="move">—</span></div>
+  <button id="stopRibbon" type="button" class="stopRibbon" hidden aria-label="查看本股的止损监控"><span id="stopQuick"></span><span id="stopQuickState"></span></button>
   <div id="book" hidden aria-label="实时买卖盘">
     <div><small>买一</small><b id="bid">—</b></div><div><small>卖一</small><b id="ask">—</b></div>
     <div><small>盘口时间 · 港时</small><b id="bookTime">—</b></div>
@@ -63,10 +64,19 @@
   <div class="legend"><span id="legendStock"><i></i>ANT</span><span id="second"><i></i>150 观察线</span><span id="guide">长按查看价格</span></div>
 </section>
 <section id="position" class="panel position" hidden>
- <div class="row"><h2>分档盈利与回撤</h2><button id="adjust" class="link" hidden>调整提醒 <span>›</span></button></div>
+ <div class="row"><h2>止损与止盈</h2><button id="adjust" class="link" hidden>调整提醒 <span>›</span></button></div>
  <div id="privateInfo" class="privacy"><b>持仓信息仅在配对设备显示</b><p>如已开启手机提醒，请从原来的主屏幕图标或浏览器打开。</p><button class="link" id="bindPhone">查看提醒设置 ›</button></div>
  <div id="privateData" hidden>
   <div id="plBox" class="result"><div class="row"><b id="plLabel">估算浮盈</b><strong id="plValue">—</strong></div><p id="plHint"></p></div>
+  <div id="stopBox" class="stopBox" aria-label="止损监控">
+   <div class="row"><b>止损监控</b><span id="stopState" role="status"></span></div>
+   <div class="stopNumbers" id="stopNumbers">
+    <div><small>止损线</small><strong id="stopLine">—</strong></div>
+    <div><small id="stopGapName">距止损线</small><strong id="stopGap">—</strong></div>
+    <div><small>5 分钟收盘</small><strong id="stopClose">—</strong></div>
+   </div>
+   <p id="stopBase"></p><p id="stopHint"></p>
+  </div>
   <div class="ladder">
    <div class="row"><small>参考成本 · 美元</small><b id="basis">—</b></div>
    <div class="milestone" id="tier1"><span></span><b></b><small></small></div>
@@ -124,16 +134,30 @@
   <p class="bodyNote" id="compareStatus"></p>
   <details class="method"><summary>提醒如何触发？</summary>
   <p>按美东正盘已收完的 5 分钟线判断。盘前仅展示价格。股价曾低于参考成本后，首次收回成本线会提醒。每档盈利首次达到时提醒一次，跳过多档时合并显示最高档。</p>
+  <p>止损不需要先盈利。可以指定美元价格、按成本跌幅计算，或在启用时固定最近一根正盘 5 分钟收盘价作为基准。基准价不会跟随股价下移。默认跌幅 4%，可单独修改或关闭。</p>
+  <p>正盘 5 分钟收盘触及或低于止损线时提醒一次，持续在线下不重复推送。收盘重新站上线后恢复监控。距线 1% 以内只在页面提示。提醒不执行卖出。</p>
   <p>第一档确认后，跨日记录最高的 5 分钟收盘价。回撤线等于高点乘以（1 − 回撤比例）。收盘价触及或低于该线时提醒一次，确认新高后重新监测。若已跌回成本或更低，会提示浮盈消失。</p>
-  <p>分档和回撤只看该股价格。QQQ 和 VWAP 用于对照。盈亏估算未扣费用、税费和汇率影响。数据延迟时暂停推送，跳空时可能越过提醒价。</p></details>
+  <p>止损、分档和回撤只看该股价格。QQQ 和 VWAP 用于对照。盈亏估算未扣费用、税费和汇率影响。数据延迟时暂停推送，跳空时可能越过提醒价。</p></details>
  </section>
  <section class="panel history"><div class="row"><h2>我的提醒记录</h2><small>香港时间</small></div><div id="privateEvents" class="privateEvents"></div></section>
 </div>
 <dialog id="editDialog">
  <form id="editForm">
   <div class="row"><h2 id="editTitle">调整提醒</h2><button type="button" class="icon" id="editClose" aria-label="关闭"><svg><use href="#close"/></svg></button></div>
-  <p>修改后将从当前时点重新记录该股的档位和高点，原提醒记录会清空。</p>
+  <p>只调止损会保留原有记录。修改成本、盈利档位或高点回撤比例会重置该股档位、高点和提醒记录。</p>
   <label>每股参考成本（美元）<input required id="cost" type="number" inputmode="decimal" min="0.01" max="1000000" step="0.01"></label>
+  <div class="stopFields">
+   <div class="stopInputs">
+    <label>止损方式<select id="stopMode">
+     <option value="anchor">基准价跌幅</option>
+     <option value="fixed">指定美元价</option>
+     <option value="cost">成本跌幅</option>
+     <option value="off">关闭止损</option>
+    </select></label>
+    <label id="stopValueWrap"><span id="stopUnit">下跌幅度 %</span><input type="number" id="stopValue" step="0.01" inputmode="decimal" required></label>
+   </div>
+   <p id="stopPreview" role="status"></p>
+  </div>
   <div class="tierInputs"><label>一档 %<input required id="goal1" type="number" inputmode="decimal" min="0.1" max="1000" step="0.01"></label><label>二档 %<input required id="goal2" type="number" inputmode="decimal" min="0.1" max="1000" step="0.01"></label><label>三档 %<input required id="goal3" type="number" inputmode="decimal" min="0.1" max="1000" step="0.01"></label></div>
   <label>高点回撤比例 %<input required id="trail" type="number" inputmode="decimal" min="0.1" max="50" step="0.01"></label>
   <span role="status" id="editFeedback"></span><button class="primary" id="save" type="submit">保存到此设备的提醒设置</button>
@@ -156,7 +180,7 @@
 </aside>
 <dialog id="sheet"><div class="row"><h2 id="sheetTitle">提醒设置</h2><button id="exit" class="icon" aria-label="关闭"><svg><use href="#close"/></svg></button></div>
 <div id="settings">
-<p id="pushInfo">允许通知后，此设备可以接收 ANT 提醒及已配置的个股提醒。</p>
+<p id="pushInfo">允许通知后，此设备可以接收指数、个股及已配置的止损止盈提醒。</p>
 <div id="install" hidden><b>iPhone 或 iPad</b><p>使用 iOS / iPadOS 16.4 或更高版本，在 Safari 点「分享」→「添加到主屏幕」，然后从桌面图标打开并允许通知。</p></div>
 <div id="pairArea"><label for="pin">设备配对码</label><input type="password" id="pin" inputmode="numeric" autocomplete="off" maxlength="8" placeholder="输入 8 位数字"></div>
 <button class="primary" id="enable">允许通知并发送测试</button>
