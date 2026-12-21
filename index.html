@@ -4,7 +4,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="美股盯盘">
 <meta name="referrer" content="no-referrer"><title>美股盯盘 · ANT / NBIS / LITE</title>
 <link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-180.png"><link rel="icon" href="icon-192.png">
-<link rel="stylesheet" href="app.css?v=5"><script defer src="config.js"></script><script defer src="app.js?v=5"></script>
+<link rel="stylesheet" href="app.css?v=6"><script defer src="config.js"></script><script defer src="app.js?v=6"></script>
 </head>
 <body>
 <svg xmlns="http://www.w3.org/2000/svg" class="defs" aria-hidden="true"><defs>
@@ -31,7 +31,12 @@
 <section class="hero">
   <div class="row"><h1 id="symbolName">ANT <span id="company">Anthropic</span></h1><span class="currency">NASDAQ · USD</span></div>
   <div class="priceRow"><strong id="price">—</strong><span id="move">—</span></div>
+  <div id="book" hidden aria-label="实时买卖盘">
+    <div><small>买一</small><b id="bid">—</b></div><div><small>卖一</small><b id="ask">—</b></div>
+    <div><small>盘口时间 · 港时</small><b id="bookTime">—</b></div>
+  </div>
   <div class="stats"><div>昨收<b id="prev">—</b></div><div>时段高<b id="hi">—</b></div><div>时段低<b id="lo">—</b></div><div>VWAP<b id="vwap">—</b></div></div>
+  <div id="guardInfo" hidden><span id="guardLabel"></span><span id="guardTime"></span></div>
   <div class="row stage"><div id="modes"><button data-mode="line" aria-pressed="true">分时</button><button data-mode="five" aria-pressed="false">5 分钟</button><button data-mode="compare" aria-pressed="false">对比 QQQ</button></div><small>美东时间</small></div>
   <div id="chartWrap"><canvas id="chart" role="img" aria-label="ANT 分时走势图，可触摸查询时点"></canvas><span id="tip" hidden></span></div>
   <div class="legend"><span id="legendStock"><i></i>ANT</span><span id="second"><i></i>150 观察线</span><span id="guide">长按查看价格</span></div>
@@ -113,7 +118,7 @@
   <span role="status" id="editFeedback"></span><button class="primary" id="save" type="submit">保存到此设备的提醒设置</button>
  </form>
 </dialog>
-<footer>每 15 秒检查报价，数据可能延迟。<br>分钟线来自 Yahoo Finance。NBIS 和 LITE 另核对 CNBC 与新浪财经。<br>仅监测价格条件，不执行交易。<button class="link" id="help">如何在手机上使用？</button></footer>
+<footer>后台每 10 秒巡检，页面每 15 秒更新。<br>成交报价来自 Yahoo Finance、CNBC 与新浪财经。买卖盘来自 Robinhood，时间取买卖两侧中较早的一侧。<br>盘口仅供参考，提醒使用已收盘的分钟数据。<br>仅监测价格条件，不执行交易。<button class="link" id="help">如何在手机上使用？</button></footer>
 </main>
 <dialog id="sheet"><div class="row"><h2 id="sheetTitle">提醒设置</h2><button id="exit" class="icon" aria-label="关闭"><svg><use href="#close"/></svg></button></div>
 <div id="settings">

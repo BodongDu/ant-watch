@@ -11,7 +11,7 @@ self.addEventListener('notificationclick',e=>{
  e.waitUntil((async()=>{
   const root=self.registration.scope;
   const symbol=['NBIS','LITE'].includes(e.notification.data?.symbol)?e.notification.data.symbol:'ANT';
-  const url=root+'?v=5#'+symbol;
+  const url=root+'?v=6#'+symbol;
   for(const c of await self.clients.matchAll({type:'window',includeUncontrolled:true})){
    if(!c.url.startsWith(root))continue;
    try{const tab=await c.navigate(url);if(tab)return tab.focus()}catch{}

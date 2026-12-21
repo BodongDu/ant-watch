@@ -1,5 +1,6 @@
 'use strict';
-const $=s=>document.getElementById(s), api=window.MARKET_API, now=()=>Date.now()/1000;
+let api=window.MARKET_API;
+const $=s=>document.getElementById(s), now=()=>Date.now()/1000;
 const num=(n,sign=false)=>n==null||!Number.isFinite(n)?'—':(sign&&n>0?'+':'')+n.toFixed(2);
 const pct=x=>num(x,true)+'%';
 const hm=new Intl.DateTimeFormat('en-GB',{timeZone:'America/New_York',hour:'2-digit',minute:'2-digit',hourCycle:'h23'});
@@ -63,7 +64,31 @@ const names={ANT:'Anthropic',NBIS:'Nebius Group',LITE:'Lumentum'};
 const symbols=Object.keys(names);
 const chosen=()=>symbols.includes(location.hash.slice(1))?location.hash.slice(1):'ANT';
 let selected=chosen(),positions={},privateReady=false,profileRequest=0,editing='',positionIDs={};
-const currentQuote=(sym=selected)=>sym==='ANT'?state?.quote:state?.watch?.[sym];
+const monitored=(sym=selected)=>state?.monitor?.items?.[sym];
+function currentQuote(sym=selected){
+ if(sym!=='ANT')return state?.watch?.[sym];
+ const q=state?.quote,s=monitored('ANT');
+ if(!q||!s||s.status==='closed'||s.asof<=q.asof||!s.price||s.asof>=q.end)return q;
+ return {...q,price:s.price,source:s.source,asof:s.asof,pct:100*(s.price/q.prev-1),minuteAsOf:q.asof,live:state.server-s.asof<=115}
+}
+function showGuard(){
+ const m=state?.monitor,g=monitored(),b=g?.book;
+ const ok=!!m?.heartbeat&&Math.abs(state.server-m.heartbeat)<=40;
+ const fresh=ok&&b&&state.server-b.asof<=115;
+ $('book').hidden=!fresh;
+ if(fresh){
+  set('bid',num(b.bid));set('ask',num(b.ask));set('bookTime',local(b.asof))
+ }
+ $('guardInfo').hidden=!g;
+ if(!g)return;
+ const retry=g.lastAttempt&&state.server-g.lastAttempt<=150;
+ const back=g.recovered&&state.server-g.recovered<90;
+ const status={closed:'当前休市',disconnected:'行情源连接异常',book_only:'盘口更新 · 等待新成交',waiting:'等待新成交',minute_lag:'分钟线滞后',checking:'正在补查成交',ok:back?'成交已恢复':'自动巡检正常'};
+ set('guardLabel',ok?status[g.status]||'正在核对':'后台巡检待恢复');
+ $('guardInfo').classList.toggle('warn',!ok||!['ok','closed'].includes(g.status));
+ const recheck=ok&&retry&&!['ok','closed'].includes(g.status);
+ set('guardTime',ok?(recheck?'补查 '+local(g.lastAttempt):'巡检 '+local(m.heartbeat)):'自动重连中')
+}
 const isClosed=q=>q.stage==='closed'||state.server>q.end+45;
 const isBehind=q=>!isClosed(q)&&(!q.live||state.server-q.asof>115);
 const recentCheck=q=>q.checked&&state.server-q.checked<=50;
@@ -100,6 +125,7 @@ function tabs(){
 function switchStock(){
  selected=chosen();cursor=null;$('tip').hidden=true;
  const long=selected!=='ANT';
+ $('book').hidden=$('guardInfo').hidden=true;
  $('marketSources').hidden=!long;
  for(const el of document.querySelectorAll('.signals,.flow,#antDetails'))el.hidden=long;
  $('position').hidden=$('details').hidden=!long;
@@ -123,7 +149,7 @@ function renderLong(q){
  const missingBar=!closed&&!pre&&(q.minuteLive===false||state.server-(q.minuteAsOf??q.asof)>115);
  showSources(q);
  $('banner').hidden=!delayed&&!missingBar;
- const wait=recentCheck(q)?'已核对行情源，暂未收到更新的报价。':'暂时无法核实新报价，后台继续重试。';
+ const wait=monitored()?.status==='book_only'?'盘口仍在更新，最近成交尚未刷新。':recentCheck(q)?'已核对行情源，暂未收到更新的报价。':'暂时无法核实新报价，后台继续重试。';
  set('banner',delayed?wait+'上次报价为港时 '+local(q.asof)+'，已超过 115 秒。'+(pre?'盘前只观察价格。':'暂停正盘提醒。'):'最新报价已更新。分钟线数据滞后，正盘提醒暂停，恢复后自动继续。');
  set('session',closed?'已收盘':pre?'盘前':'盘中',closed||delayed||missingBar?'off':'');
  set('date',q.day.slice(5).replace('-','/')+' 美东');set('updated','报价 '+local(q.asof)+' 港时');
@@ -227,12 +253,12 @@ $('editForm').onsubmit=async e=>{
 };
 
 function render(){
- tabs();
+ tabs();showGuard();
  if(selected!=='ANT'){
   const q=currentQuote();if(!q?.line?.length)throw Error('等待行情');
   return renderLong(q)
  }
- const q=state.quote;if(!q?.line?.length)throw Error('暂无分钟数据');
+ const q=state.quote,spot=currentQuote('ANT');if(!q?.line?.length)throw Error('暂无分钟数据');
  const clock=Number(state.server)||now(),closed=q.stage==='closed'||clock>q.end+45;
  const stale=new Set(q.delayed||[]);
  if(clock-q.asof>115)stale.add('ANT');
@@ -241,16 +267,16 @@ function render(){
  const delayed=!closed&&(!q.live||stale.size>0);
  const which=[...stale].join('、')||'两路行情';
  const fresh=stale.size===1?(stale.has('QQQ')?'ANT':'QQQ'):'';
- const issue=which+' 报价滞后'+(fresh?'，'+fresh+' 仍在更新':'')+'。暂停判断，数据同步后自动恢复。';
+ const issue=which+' 分钟线滞后'+(fresh?'，'+fresh+' 分钟线仍在更新':'')+'。暂停判断，数据同步后自动恢复。';
  $('banner').hidden=!delayed;set('banner',issue);
  set('session',closed?'已收盘':q.stage==='pre'?'盘前':'盘中',closed?'off':'');
- set('date',q.day.slice(5).replace('-','/')+' 美东');set('updated','ANT '+local(q.asof)+' 港时');
- set('feedTimes','报价时间（港时）　ANT '+local(q.asof)+'　·　QQQ '+local(q.benchTime));
- set('price',num(q.price));set('move',num(q.price-q.prev,true)+'  ('+pct(q.pct)+')',direction(q.pct));
- document.title=num(q.price)+'  ANT · 盯盘';
+ set('date',q.day.slice(5).replace('-','/')+' 美东');set('updated','成交 '+local(spot.asof)+' 港时');
+ set('feedTimes','分钟线时间（港时）　ANT '+local(q.asof)+'　·　QQQ '+local(q.benchTime));
+ set('price',num(spot.price));set('move',num(spot.price-q.prev,true)+'  ('+pct(spot.pct)+')',direction(spot.pct));
+ document.title=num(spot.price)+'  ANT · 盯盘';
  for(const [id,k] of [['hi','high'],['lo','low'],['prev','prev'],['qprice','qqq'],['vwap','vwap']])set(id,num(q[k]));
  set('qmove',pct(q.qpct),direction(q.qpct));set('gap',delayed?'等待同步':num(q.pct-q.qpct,true)+' 个百分点',delayed?'':direction(q.pct-q.qpct));
- for(const [id,price] of [['up',155.99],['mid',150],['zone',149.27],['down',146.08],['baseLevel',145.60]])set(id,pct((price/q.price-1)*100));
+ for(const [id,price] of [['up',155.99],['mid',150],['zone',149.27],['down',146.08],['baseLevel',145.60]])set(id,pct((price/spot.price-1)*100));
  const pre=q.stage==='pre',bars=q.bars.slice(-2);
  while(bars.length<2)bars.unshift(null);
  for(const [i,b] of bars.entries()){
@@ -299,8 +325,8 @@ function draw(){
  const ref=selected==='ANT'?150:q.prev,cmp=mode==='compare',w=canvas.clientWidth,h=canvas.clientHeight,ratio=window.devicePixelRatio||1;
  canvas.width=w*ratio;canvas.height=h*ratio;ctx.scale(ratio,ratio);
  let rows=q.line;
- if(mode!=='five'&&selected!=='ANT'&&rows.at(-1)[0]<q.asof)rows=[...rows,[q.asof,q.price,null,null]];
- if(mode==='five'){const grouped=new Map();for(const r of rows){const t=Math.floor(r[0]/300)*300;if(t+300<=(selected==='ANT'?Math.min(q.asof,q.benchTime):('minuteAsOf' in q?q.minuteAsOf||0:q.asof))&&r[0]===t+240)grouped.set(t,[t+300,...r.slice(1)])}rows=[...grouped.values()]}
+ if(mode!=='five'&&rows.at(-1)[0]<q.asof)rows=[...rows,[q.asof,q.price,null,null]];
+ if(mode==='five'){const grouped=new Map();for(const r of rows){const t=Math.floor(r[0]/300)*300;if(t+300<=(selected==='ANT'?Math.min(q.minuteAsOf??q.asof,q.benchTime):('minuteAsOf' in q?q.minuteAsOf||0:q.asof))&&r[0]===t+240)grouped.set(t,[t+300,...r.slice(1)])}rows=[...grouped.values()]}
  const data=rows.map(([t,p,b,v])=>[t,cmp?(p/q.prev-1)*100:p,cmp?(b&&q.qprev?(b/q.qprev-1)*100:null):v]);
  if(!data.length){ctx.fillStyle='#c3ced7';ctx.fillText('等待首根 5 分钟线收盘',10,38);return}
  const curve=cmp||data.some(r=>r[2]!=null);
@@ -344,10 +370,27 @@ async function request(path,body){
  const json=await res.json();if(!res.ok)throw Error(json.message||'服务暂不可用');return json
  }finally{clearTimeout(timer)}
 }
+let lastRelayCheck=0;
+async function loadMarket(){
+ try{return await request('state')}catch(err){
+  if(location.hostname!=='bodongdu.github.io'||now()-lastRelayCheck<30)throw err;
+  lastRelayCheck=now();
+  const ctrl=new AbortController(),timer=setTimeout(()=>ctrl.abort(),7000);
+  try{
+   const text=await (await fetch('./config.js?reconnect='+Date.now(),{cache:'no-store',credentials:'omit',signal:ctrl.signal})).text();
+   const next=text.match(/'(https:\/\/[a-z0-9-]+\.trycloudflare\.com)'/)?.[1];
+   if(!next||next===api)throw err;
+   const check=await fetch(next+'/api/state',{cache:'no-store',credentials:'omit',signal:ctrl.signal});
+   const v=await check.json();
+   if(!check.ok||!v.key||(state?.key&&state.key!==v.key)||!v.monitor?.heartbeat||Math.abs(v.server-v.monitor.heartbeat)>40)throw err;
+   api=next;return v
+  }finally{clearTimeout(timer)}
+ }
+}
 async function refresh(manual=false){
  if(fetching)return;fetching=true;$('refreshBtn').disabled=true;
- try{const v=await request('state');state=v;render();syncBook();if(manual)toast('已刷新 · '+local(currentQuote().asof)+' 港时')}
- catch{if(selected!=='ANT')set('posStatus','页面连接中断，当前显示上次获取的报价。');set('session','连接中断','off');set('gap','等待同步','');set('banner','连接暂时中断，自动重试中。请勿依据旧报价判断。');$('banner').hidden=false;set('signalName','监测数据不可用');set('signalDesc','无法获取最新信号，请稍后重试。');set('flowName','连接中断');set('flowDesc','暂停显示实时信号，正在重试。');set('updated','等待连接');set('checkedAt','连接中断');set('sourceLabel','显示上次报价')}
+ try{const v=await loadMarket();state=v;render();syncBook();if(manual)toast('已刷新 · '+local(currentQuote().asof)+' 港时')}
+ catch{$('book').hidden=true;set('guardLabel','连接异常');set('guardTime','自动重连中');if(selected!=='ANT')set('posStatus','页面连接中断，当前显示上次获取的报价。');set('session','连接中断','off');set('gap','等待同步','');set('banner','连接暂时中断，自动重试中。请勿依据旧报价判断。');$('banner').hidden=false;set('signalName','监测数据不可用');set('signalDesc','无法获取最新信号，请稍后重试。');set('flowName','连接中断');set('flowDesc','暂停显示实时信号，正在重试。');set('updated','等待连接');set('checkedAt','连接中断');set('sourceLabel','显示上次报价')}
  finally{fetching=false;$('refreshBtn').disabled=false}
 }
 $('refreshBtn').onclick=()=>refresh(true);
