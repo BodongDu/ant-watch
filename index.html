@@ -4,7 +4,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="ANT 盯盘">
 <meta name="referrer" content="no-referrer"><title>ANT 盯盘 · Anthropic</title>
 <link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-180.png"><link rel="icon" href="icon-192.png">
-<link rel="stylesheet" href="app.css?v=2"><script defer src="config.js"></script><script defer src="app.js?v=2"></script>
+<link rel="stylesheet" href="app.css?v=3"><script defer src="config.js"></script><script defer src="app.js?v=3"></script>
 </head>
 <body>
 <svg xmlns="http://www.w3.org/2000/svg" class="defs" aria-hidden="true"><defs>
@@ -27,7 +27,7 @@
   <div class="legend"><span><i></i>ANT</span><span id="second"><i></i>150 观察线</span><span id="guide">长按查看价格</span></div>
 </section>
 <section class="panel signals">
-  <div class="row"><h2>回调监测</h2><button class="link" id="rules">判定规则 <span>›</span></button></div>
+  <div class="row"><h2>价格监测</h2><button class="link" id="rules">判定规则 <span>›</span></button></div>
   <div class="result" id="result"><div id="signalName">读取中</div><p id="signalDesc">正在同步两只标的的分钟行情。</p></div>
   <div class="checks"><div class="check labels"><span>5 分钟收盘 · 美东</span><span id="t0">—</span><span id="t1">—</span></div>
     <div class="check"><b>低于 $150</b><span id="p0">—</span><span id="p1">—</span></div>
@@ -36,12 +36,30 @@
   </div>
   <small id="via" hidden></small><div class="bench"><div class="row"><span>QQQ <small id="qprice">—</small></span><strong id="qmove">—</strong></div><div class="row"><span>ANT 相对涨跌幅</span><strong id="gap">—</strong></div><small id="feedTimes"></small></div>
 </section>
+<section class="panel flow" aria-label="量价监测">
+ <div class="row"><h2>放量破位监测</h2><button id="flowRules" class="link">判定规则 <span>›</span></button></div>
+ <div class="steps" id="steps">
+  <div><i>1</i><b>放量跌破</b><small id="step1">$150</small></div>
+  <div><i>2</i><b>缩量反抽失败</b><small id="step2">$149.27–150</small></div>
+  <div><i>3</i><b>再放量破低</b><small id="step3">跌破前低</small></div>
+ </div>
+ <div class="flowStatus"><b id="flowName">等待行情</b><span id="flowDesc">仅在美股正盘检查成交量。</span></div>
+ <div class="row flowHeader"><b id="volTime">5 分钟成交量</b><small id="volBadge">10 日同期中位数</small></div>
+ <div class="volStats" id="volStats"><div><small id="label0">同期中位数</small><b id="val0">—</b></div><div><small id="label1">1.5 倍放量</small><b id="val1">—</b></div><div><small id="label2">2 倍放量</small><b id="val2">—</b></div></div>
+ <p id="volNext"></p>
+ <details id="volDetails"><summary>开盘首小时放量参考</summary>
+ <table><thead><tr><th>美东时间</th><th>中位数</th><th>1.5 倍</th><th>2 倍</th></tr></thead><tbody id="benchRows"></tbody></table>
+ <small>单位为万股。使用此前 10 个有有效成交量的同一时段，跳过 2026 年 12 月 18 日调仓日。</small></details>
+</section>
 </div>
 <div class="bottom">
 <section class="panel levels"><div class="row"><h2>关键价位</h2><small>距现价</small></div>
 <div class="level"><span class="dot violet"></span><b>155.99</b><span>信号失效线</span><em id="up">—</em></div>
 <div class="level"><span class="dot amber"></span><b>150.00</b><span>回调观察线</span><em id="mid">—</em></div>
+<div class="level"><span class="dot amber"></span><b>149.27</b><span>反抽区域下沿</span><em id="zone">—</em></div>
 <div class="level"><span class="dot mint"></span><b>146.08</b><span>前期尾盘低点</span><em id="down">—</em></div>
+<div class="level"><span class="dot mint"></span><b>145.60</b><span>12 月 18 日 VWAP</span><em id="baseLevel">—</em></div>
+<p id="supportState">等待正盘</p>
 </section>
 <section class="panel history"><div class="row"><h2>信号记录</h2><small>香港时间</small></div><div id="events"><div class="empty"><svg><use href="#clock"/></svg>暂无触发记录</div></div></section>
 </div>
@@ -60,7 +78,13 @@
 </div>
 <div id="explain" hidden>
 <h3>盘前预警</h3><p>按美东 04:00 起的已收盘 5 分钟线判断。连续两根收在 150 美元以下，且两次相对昨收的涨跌幅都低于 QQQ。预警不等于正盘确认。</p>
-<h3>正盘确认</h3><p>09:30 重新计数。两根收盘价还须分别低于当时的正盘 VWAP，最新价也须在 150 和 VWAP 下方。VWAP 以每分钟的高、低、收均价按成交量加权。</p>
-<h3>信号失效</h3><p>已有预警或确认后，正盘连续两根收回 155.99 美元上方，最新价也在其上。146.08 美元仅作价格参考。</p>
-<h3>数据与提醒</h3><p>每类信号每个美东交易日最多一次。报价过期、数据不齐或收盘时暂停判断。市场时间为美东，更新和记录时间为香港。固定价位沿用 12 月 21 日预案。</p></div>
+<h3>正盘价格确认</h3><p>09:30 重新计数。两根收盘价还须分别低于当时的正盘 VWAP，最新价也须在 150 和 VWAP 下方。VWAP 以每分钟的高、低、收均价按成交量加权。</p>
+<h3 id="volGuide">正盘量价三步</h3>
+<p>第一步，已收盘的 5 分钟阴线触及或越过 150，收在其下且位于该根振幅底部三分之一。成交量达到过去 10 个有效同一时段的中位数的 1.5 倍，2 倍标作强放量。排除 2026 年 12 月 18 日。</p>
+<p>第二步，后续一根最高价高于前收并触及 149.27–150 区域或上穿，收盘仍低于 150。成交量低于同期中位数，也少于破位那根。</p>
+<p>第三步，再次出现收在振幅底部三分之一的阴线，收盘跌破第一步至第二步之间（含两端）的最低价。成交量至少 1.5 倍且高于反抽那根。</p>
+<p>三步分别要求收盘低于当时正盘 VWAP，且当日涨跌幅低于同期 QQQ。先后使用不同的完整 5 分钟线。收回 150 或数据缺失会中断当前序列。仅在报价同步且最新价仍符合条件时推送。</p>
+<h3>其他观察位</h3><p>冲至 155 或更高，收阴且收回 155 下方，上影不短于实体，提示冲高回落。收破 145.60 后反抽触及该区域仍收在其下，同时低于 VWAP、弱于 QQQ 且 QQQ 当日下跌，提示下方支撑反抽失败。</p>
+<h3>信号失效</h3><p>已有预警或确认后，正盘连续两根收回 155.99 美元上方，最新价也在其上。此后当日停止新提醒。</p>
+<h3>数据与提醒</h3><p>价格与量价分开判断。每类信号每个美东交易日最多推送一次，同时触发则合并通知。报价过期、数据不齐或收盘时暂停判断。市场时间为美东，更新和记录时间为香港。固定价位沿用 12 月 21 日预案。</p></div>
 </dialog><div hidden role="status" id="toast"></div></body></html>

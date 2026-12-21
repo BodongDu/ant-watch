@@ -14,6 +14,51 @@ const supported='Notification' in window&&'PushManager' in window&&'serviceWorke
 function toast(msg){$('toast').textContent=msg;$('toast').hidden=false;clearTimeout(toastTimer);toastTimer=setTimeout(()=>$('toast').hidden=true,12500)}
 function beep(){if(!$('sound').checked||!sound)return;for(const [i,f] of [580,795].entries()){const osc=sound.createOscillator(),g=sound.createGain(),t=sound.currentTime+i*.18;osc.frequency.value=f;g.gain.setValueAtTime(.14,t);g.gain.exponentialRampToValueAtTime(.001,t+.32);osc.connect(g).connect(sound.destination);osc.start(t);osc.stop(t+.33)}}
 $('sound').onchange=async()=>{try{if($('sound').checked){sound=sound||new (window.AudioContext||window.webkitAudioContext)();await sound.resume();beep()}}catch{$('sound').checked=false;feedback('当前环境不支持提示音',true)}};
+const wan=v=>Number.isFinite(v)?(v/10000).toFixed(1):'—';
+function flowPanel(q,delayed,closed,cancelled){
+ const f=q.flow;
+ const last=f?.recent?.at(-1),next=f?.next,phase=f?.phase||0;
+ const labels=['$150','$149.27–150','跌破前低'];
+ [...$('steps').children].forEach((node,i)=>{
+  const hit=i<phase;
+  node.className=hit?'done':i===phase&&f?.active&&!cancelled&&!delayed&&!closed?'watch':'';
+  node.querySelector('i').textContent=hit?'✓':i+1;
+  set('step'+(i+1),hit?et(f.steps[i])+' ET':i===2&&phase===2?'$'+num(f.floor):labels[i])
+ });
+ let name=['等待放量跌破','已放量跌破 $150','缩量反抽失败','反抽后再次放量破低'][phase];
+ let desc=['至少 1.5 倍量，收阴且收在振幅下三分之一，同时低于 VWAP、弱于 QQQ。','观察能否缩量反抽至 $149.27–150，并再次收在 $150 下方。','等待放量收破 $'+num(f?.floor)+'，且弱于 QQQ。','三步均已出现。正盘收回 $150 将重置序列。'][phase];
+ let style=phase===3?'finished':phase?'tracking':'';
+ if(f?.hits?.includes('reclaim')){name='已收复 $150';desc='本轮破位序列重置，等待下一次放量跌破。'}
+ if(!f?.ready){name='历史量能待核实';desc='暂无完整的同期基准，价格提醒独立运行。';style=''}
+ else if(q.stage==='pre'){name='盘前仅监测价格';desc='正盘从美东 09:30 开始，首根成交量在 09:35 收盘后核对。'}
+ else if(!last){name='等待首根收盘';desc='只使用已收盘的 5 分钟线。'}
+ else if(!f.active){name='等待完整量价数据';desc='成交量、历史基准或同步价格不足，暂停判断。';style=''}
+ if(cancelled){name='当日提醒已失效';desc='已收复 $155.99，下一交易日重新监测。';style=''}
+ if(delayed||closed){name=closed?'正盘结束':'等待行情同步';desc=closed?'显示最后一组可用数据。':'本次暂不触发量价提醒。';style=''}
+ set('flowName',name);set('flowDesc',desc);$('flowName').parentElement.className='flowStatus '+style;
+ const slot=last?last.t-300:next?.t;
+ set('volTime',slot?et(slot)+'–'+et(slot+300)+' 美东':'5 分钟成交量');
+ set('volBadge',last?'已收盘 · 万股':'开盘参考 · 万股');
+ const med=last?last.median:next?.median;
+ const vals=last?[wan(last.vol),wan(med),last.ratio==null?'—':num(last.ratio)+'×']:[wan(med),wan(med*1.5||null),wan(med*2||null)];
+ const heads=last?['实际成交','同期中位数','成交量倍数']:['同期中位数','1.5 倍放量','2 倍放量'];
+ heads.forEach((x,i)=>{set('label'+i,x);set('val'+i,vals[i],i===2&&last?.ratio>=1.5?'pos':'')});
+ const info=[];
+ if(last?.ratio>=2)info.push('强放量');else if(last?.ratio>=1.5)info.push('放量');
+ if(last&&next?.median&&!closed)info.push('下一根 '+et(next.t)+'–'+et(next.t+300)+' 的 1.5 倍门槛为 '+wan(next.median*1.5)+' 万股');
+ set('volNext',info.join(' · '));
+ set('supportState',f?.support===2?'下方支撑反抽失败，QQQ 同跌。':f?.support===1?'已收破 $145.60，观察反抽。':'下方支撑观察区间 $145.60–146.08。');
+ const body=$('benchRows');body.replaceChildren();
+ for(const row of f?.opening||[]){
+  const tr=document.createElement('tr');
+  for(const x of [et(row.t)+'–'+et(row.t+300),wan(row.median),wan(row.median*1.5||null),wan(row.median*2||null)]){
+   const td=document.createElement('td');td.textContent=x;tr.append(td)
+  }
+  body.append(tr)
+ }
+ $('volDetails').hidden=!body.childElementCount
+}
+
 function render(){
  const q=state.quote;if(!q?.line?.length)throw Error('暂无分钟数据');
  const clock=Number(state.server)||now(),closed=q.stage==='closed'||clock>q.end+45;
@@ -33,7 +78,7 @@ function render(){
  document.title=num(q.price)+'  ANT · 盯盘';
  for(const [id,k] of [['hi','high'],['lo','low'],['prev','prev'],['qprice','qqq'],['vwap','vwap']])set(id,num(q[k]));
  set('qmove',pct(q.qpct),direction(q.qpct));set('gap',delayed?'等待同步':num(q.pct-q.qpct,true)+' 个百分点',delayed?'':direction(q.pct-q.qpct));
- for(const [id,price] of [['up',155.99],['mid',150],['down',146.08]])set(id,pct((price/q.price-1)*100));
+ for(const [id,price] of [['up',155.99],['mid',150],['zone',149.27],['down',146.08],['baseLevel',145.60]])set(id,pct((price/q.price-1)*100));
  const pre=q.stage==='pre',bars=q.bars.slice(-2);
  while(bars.length<2)bars.unshift(null);
  for(const [i,b] of bars.entries()){
@@ -46,13 +91,15 @@ function render(){
   }
  }
  const today=state.events.filter(e=>e.id.startsWith(q.day));
- const current=today[0]?.kind;
+ const priceEvent=today.find(e=>['pre','confirm','cancel'].includes(e.kind));
+ const current=priceEvent?.kind;
+ flowPanel(q,delayed,closed,current==='cancel');
  const passed=bars.filter(b=>b&&b.ok.slice(0,pre?2:3).every(Boolean)).length;
  let name='等待回调',desc='连续两根收在 $150 下方，且相对昨收的表现均弱于 QQQ。',style='';
  if(!pre)desc='还需连续两根收在正盘 VWAP 下方。绿色勾号表示该项达标。';
  if(passed) {name=passed+' / 2 根达标';desc=passed===2?'等待最新报价核验。':'等待连续两根已收盘的 5 分钟线同时满足条件。'}
  if(current==='pre'){name=pre?'盘前已预警':'盘前曾预警';style='pre';desc=pre?'正盘开盘后重新计数，盘前信号仅供观察。':'等待正盘两根 5 分钟线确认，须同时低于 VWAP。'}
- if(current==='confirm'){name='已触发回调确认';style='confirm';desc=et(today[0].t)+' 美东触发。'+(q.trigger==='confirm'?'当前条件仍满足。':'当前条件已变化，查看下方记录。')}
+ if(current==='confirm'){name='已触发价格回调';style='confirm';desc=et(priceEvent.t)+' 美东触发。'+(q.trigger==='confirm'?'价格条件仍满足，放量请另看量价监测。':'当前条件已变化，查看下方记录。')}
  if(current==='cancel'){name='此前信号已失效';style='cancel';desc='已连续两根收复 $155.99，本交易日停止重复提醒。'}
  if(!q.valid&&!current){name='等待完整数据';desc='等待两根同步收盘的 5 分钟线与所需成交量。'}
  if(!q.valid&&q.missing?.length){name='等待补齐收盘价';desc=q.missing.join('、')+' 缺少已收盘的 5 分钟数据。继续获取新报价，暂不触发提醒。'}
@@ -70,7 +117,7 @@ function render(){
    const p=document.createElement('p');p.textContent=e.body;h.append(b,t);row.append(h,p);events.append(row)
   }
   const event=state.events[0];
-  if(lastID!==undefined&&event.id!==lastID&&!delayed&&!closed&&now()-event.t<185){toast(event.title+' · '+event.body);beep()}
+  if(lastID!==undefined&&event.id!==lastID&&!delayed&&!closed&&now()-event.t<185){const together=state.events.filter(e=>e.t===event.t).map(e=>e.title.replace('ANT · ',''));toast('ANT · '+together.join(' / ')+' · '+event.body);beep()}
  }
  lastID=state.events[0]?.id||'';draw();
 }
@@ -127,7 +174,7 @@ async function request(path,body){
 async function refresh(manual=false){
  if(fetching)return;fetching=true;$('refreshBtn').disabled=true;
  try{const v=await request('state');if(!v.quote?.line?.length)throw Error('行情未就绪');state=v;render();if(manual)toast('已刷新 · '+local(v.quote.asof)+' 港时')}
- catch{set('session','连接中断','off');set('gap','等待同步','');set('banner','连接暂时中断，自动重试中。请勿依据旧报价判断。');$('banner').hidden=false;set('signalName','监测数据不可用');set('signalDesc','无法获取最新信号，请稍后重试。');set('updated','等待连接')}
+ catch{set('session','连接中断','off');set('gap','等待同步','');set('banner','连接暂时中断，自动重试中。请勿依据旧报价判断。');$('banner').hidden=false;set('signalName','监测数据不可用');set('signalDesc','无法获取最新信号，请稍后重试。');set('flowName','连接中断');set('flowDesc','暂停显示实时信号，正在重试。');set('updated','等待连接')}
  finally{fetching=false;$('refreshBtn').disabled=false}
 }
 $('refreshBtn').onclick=()=>refresh(true);
@@ -140,12 +187,12 @@ function settings(){
  $('registered').hidden=!active;
  $('notify').classList.toggle('on',active);
  set('notifyText',active?'提醒已开启':'开启提醒');
- set('pushInfo',active?'已绑定此设备。盘前预警、正盘回调确认与信号失效，每类每个交易日最多推送一次。':supported?'允许通知后，后台会在交易日发送预警、确认和失效提醒。关闭标签页后仍可接收，实际送达受系统设置影响。':'当前浏览器只能在页面打开时提示。请用支持 Web Push 的系统浏览器打开。')
+ set('pushInfo',active?'已绑定此设备。价格预警、放量跌破、缩量反抽失败、再次放量破低及关键位变化均会提醒。每类每天最多一次，同一时点合并推送。':supported?'允许通知后，后台会在交易日发送预警、确认和失效提醒。关闭标签页后仍可接收，实际送达受系统设置影响。':'当前浏览器只能在页面打开时提示。请用支持 Web Push 的系统浏览器打开。')
 }
 function openDialog(rules){
- $('explain').hidden=!rules;$('settings').hidden=rules;set('sheetTitle',rules?'判定规则':'提醒设置');feedback('');settings();$('sheet').showModal()
+ $('sheet').scrollTop=0;$('explain').hidden=!rules;$('settings').hidden=rules;set('sheetTitle',rules?'判定规则':'提醒设置');feedback('');settings();$('sheet').showModal()
 }
-$('rules').onclick=()=>openDialog(true);$('notify').onclick=$('help').onclick=()=>openDialog(false);
+$('flowRules').onclick=()=>{openDialog(true);$('volGuide').scrollIntoView({block:'nearest'})};$('rules').onclick=()=>openDialog(true);$('notify').onclick=$('help').onclick=()=>openDialog(false);
 $('exit').onclick=()=>$('sheet').close();
 $('sheet').onclick=e=>{if(e.target===$('sheet')&&e.clientX<$('sheet').getBoundingClientRect().left)$('sheet').close()};
 function appKey(s){return Uint8Array.from(atob(s.replace(/-/g,'+').replace(/_/g,'/')+'='.repeat((4-s.length%4)%4)),x=>x.charCodeAt(0))}
