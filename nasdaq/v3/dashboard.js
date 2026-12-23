@@ -121,6 +121,17 @@ $('#browse').onclick=()=>{
  $('#candidates').showModal()
 };
 $('#context').textContent='正式基准为含分红的 QQQ 买入持有，累计收益 '+signed(B.total)+'。同期 NDX 价格指数从首日开盘到期末收盘为 '+signed(STUDY.ndx.total)+'，不含股息及费用，仅作参照。冻结校验码以 '+STUDY.frozen.slice(0,16)+' 开头。';
+function forwardResult(z){
+ if(z.id!=='P01'||z.registration!=='7ca90025ceb379791cf8832d669010c3ff865ebc8ca10bf8a95c3b7899af899c'||z.n!==252||z.start!=='2026-12-23'||z.end!=='2027-12-23')throw Error('unverified');
+ const s=z.strategy,h=z.hold;
+ $('#phase').textContent=s.passed?'前瞻期四项通过':'前瞻期未达标';
+ $('#forwardResult').textContent='累计收益 '+signed(s.total)+'，持有 '+signed(h.total)+'，超额 '+ex(s.extra)+' 个百分点。年化 '+per(s.cagr)+'，最大回撤 '+per(-s.mdd)+'，年化波动 '+per(s.vol)+'，持有波动 '+per(h.vol)+'。';
+ const a=document.createElement('a');a.href='forward-result.json';a.textContent=' 下载完整结果 ↓';$('#forwardResult').append(a)
+}
+if(Date.now()>=Date.parse('2027-12-24T00:00:00Z')){
+ $('#phase').textContent='等待核验结果';
+ fetch('forward-result.json',{cache:'no-cache'}).then(r=>r.json()).then(forwardResult).catch(()=>{$('#phase').textContent='等待核验结果'})
+}
 function draw(){
  const root=$('#plot'),svg=$('#curve'),w=root.clientWidth,h=root.clientHeight;if(!w||!h)return;
  const src=path(chosen),off=mode==='volatility'?62:0,p={dates:src.dates.slice(off)},n=p.dates.length;

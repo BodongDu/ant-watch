@@ -49,3 +49,4 @@
 @media(max-width:360px){#picks .row b{font-size:10px}#picks .row b{letter-spacing:-.3px}#picks button{padding:9px 5px}.metric strong{font-size:13px}.titleRow h1{font-size:21px}#criteria small,#criteria i{font-size:10px}.choiceTitle span{display:none}.verdict span{display:none}.optionRow{font-size:9.5px;gap:2px}.subline{font-size:10px}}
 #picks{margin-bottom:18px}
 @media(max-width:760px){#picks{margin-bottom:12px}.cardNums span:nth-child(3){display:block}.subline{font:11px/1.5 Arial,sans-serif}}
+#prospective p{margin:10px 0}#forwardResult:not(:empty){border-radius:10px;background:#eff5fb;color:#193b66;line-height:1.7;padding:14px}

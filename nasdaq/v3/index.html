@@ -70,6 +70,13 @@
 <div id="tradeTable"></div><div class="pages"><span id="pageLabel"></span><div><button id="prev" class="outline" aria-label="上一页"><i data-icon="left"></i></button><span id="pageN"></span><button id="next" class="outline" aria-label="下一页"><i data-icon="right"></i></button></div></div>
 </section>
 
+<section class="panel lower" id="prospective">
+<div class="block-title"><h2>P01 · 前瞻检验</h2><span id="phase" class="badge">已冻结，等待满期</span></div>
+<p class="explain">这项研究与上面的历史复验分开。按美东交易日从 2026.12.23 开始，预定观测 252 个交易日，预计 2027.12.23 结束。期间只采集数据，不按中途盈亏修改规则。单年测试无法确认跨周期稳定性。</p>
+<p class="explain">70% 的仓位按 90 日趋势和 8 日反弹信号管理，30% 每五个交易日检查 250 日趋势与 21 日下行波动。两部分均只持有 QQQ 和现金，同步计算相同成本的持有账户。</p>
+<div id="forwardResult"></div>
+<div class="downloads"><a href="registration.json" download>前瞻登记与日期 ↓</a><a href="prospective.zip" download>前瞻规则与校验代码 ↓</a><a href="https://www.nasdaq.com/market-activity/stock-market-holiday-schedule">纳斯达克交易日历 ↗</a></div>
+</section>
 <section class="panel lower" id="evidence">
 <div class="block-title"><h2>研究记录</h2><button class="quiet" id="bottomAbout">回测说明 <i data-icon="book"></i></button></div>
 <p>只展示测试期的表现。2001–2010 年训练，2011–2015 年验证。方案与评测代码在本轮测试前冻结，前两轮已看过同期行情，历史复验仍有选择偏差。13 项并行检验存在重叠，结果不能视为 13 份独立证据。</p>
