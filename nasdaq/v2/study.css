@@ -1,0 +1,42 @@
+#brief,#brief>div,#browse,.bottom-links,#otherPeriod>div{display:flex;align-items:center;gap:12px}
+#brief{padding:12px 16px;justify-content:space-between;margin-bottom:16px;background:#e8effa;border:1px solid #d6e3f7;border-radius:12px}
+#brief>div{font-size:13px;color:#475f7f}#brief strong{font-weight:650;color:#233e67}
+#browse{justify-content:center;font-size:13px;color:#1c58bb;gap:4px;font-weight:600;white-space:nowrap}
+#browse:hover,.bottom-links a:hover{text-decoration:underline}
+#evidence{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin:20px 0}
+#evidence>div{padding-left:13px;border-left:3px solid var(--tint)}
+#evidence small,#otherPeriod>div{font-size:13px;color:#506986}
+#evidence b{display:block;font-size:17.5px;line-height:1.7}
+#evidence p,#otherPeriod p{font-size:12.5px;line-height:1.7;color:#61718a}
+#otherPeriod{background:#f6f8fb;border-radius:12px;padding:14px 16px;margin:12px 0}
+#otherPeriod>div{margin-bottom:5px}
+#otherPeriod strong,#otherPeriod p b{color:var(--ink)}
+#otherPeriod>div span{color:#78869a;font-size:11.5px}
+.bottom-links{justify-content:flex-start;flex-wrap:wrap;font-size:13px;color:var(--blue);margin-top:14px;gap:12px 20px}
+.wfstep{border-radius:10px;background:#f6f8fc;padding:12px 15px}
+.wfstep+.wfstep{margin-top:8px}
+.wfstep span{margin-top:3px;display:block;font-size:12px;color:var(--muted)}
+.wfstep b{font-size:13px}
+#candidates{width:min(880px,96vw);max-height:89dvh}
+#choices{padding-top:6px;margin-bottom:15px}
+.optionRow{width:100%;display:grid;grid-template-columns:1.7fr repeat(5,1fr) 18px;align-items:center;gap:7px;padding:11px 12px;text-align:right;border-bottom:1px solid var(--line);font-size:13px;color:#405674}
+.optionRow b{text-align:left;white-space:nowrap;color:#213857}.optionRow.headers{font-size:12px;color:#6f8099;background:#f4f7fc}
+button.optionRow:hover,button.optionRow[aria-pressed=true]{background:#eef5ff}
+.optionRow i{margin-left:2px}
+#candidates .dialog-body>a{font-size:13px}
+@media(max-width:940px){.wfstep+.wfstep{margin:0}.wfstep{height:100%}#brief>div{gap:6px}}
+@media(max-width:730px){
+ #brief{padding:10px 12px;gap:6px;align-items:flex-start;position:relative;margin-bottom:12px}
+ #brief>div{align-items:flex-start;flex-direction:column;gap:4px;font-size:11.5px}
+ #brief strong{font-size:12px}#browse{position:absolute;right:10px;top:10px;font-size:11.5px}
+ #evidence{display:block;margin:14px 0}#evidence>div{display:grid;grid-template-columns:1fr auto;align-items:center;gap:3px}
+ #evidence>div+div{margin-top:12px}#evidence p{grid-column:1/3;font-size:11.5px}#evidence b{font-size:14px}#evidence small{font-size:12px}
+ #otherPeriod{padding:12px}#otherPeriod p{font-size:12px}
+ .wfstep{padding:10px}.wfstep span{font-size:11px}
+ .optionRow{grid-template-columns:repeat(5,1fr);position:relative;padding:10px 7px;gap:5px;font-size:11.5px;text-align:left}
+ .optionRow b{grid-column:1/-1;font-size:13px}.optionRow.headers{display:none}.optionRow i{position:absolute;right:5px;top:8px}
+ .optionRow span:before{content:attr(data-caption);color:#71819a;display:block;font-size:10px;margin-bottom:2px;white-space:nowrap}
+ .bottom-links{font-size:12px;gap:9px 15px}
+ #candidates .dialog-body{padding:10px 11px}
+}
+@media(max-width:370px){.optionRow{font-size:10px;gap:2px}.optionRow span:before{font-size:9px}#evidence b{font-size:12.5px}#evidence small{font-size:11px}}

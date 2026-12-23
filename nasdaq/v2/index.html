@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f5f7fb">
+<meta name="description" content="用纳斯达克100收盘信号调整 QQQ 仓位。查看三种规则、买入持有对照、样本外检验和模拟成交。">
+<title>纳指100 策略研究 · 纳指研究室</title>
+<link rel="icon" type="image/svg+xml" href="../mark.svg">
+<link rel="stylesheet" href="../../dividend/dashboard.css">
+<link rel="stylesheet" href="../nasdaq.css">
+<link rel="stylesheet" href="study.css">
+<script src="results.js" defer></script>
+<script src="dashboard.js" defer></script>
+</head>
+<body>
+<header class="top"><div class="wrap bar">
+<a class="brand" href="#overview"><img src="../mark.svg" width="34" height="34" alt="">纳指研究室</a>
+<nav aria-label="主要功能">
+<a href="#overview" aria-current="location">策略概览</a>
+<a href="#review">目标检验</a><a href="#calendar">收益日历</a><a href="#trades">交易记录</a><a href="#stress">压力测试</a>
+</nav>
+<div class="tools"><button class="quiet" id="about"><i data-icon="book"></i>回测说明</button><span></span><a class="quiet watch" href="../../">美股盯盘<i data-icon="external"></i></a></div>
+</div></header>
+<main class="wrap">
+<section id="overview" aria-label="策略概览">
+<div class="heading"><div><h1>纳指100 策略研究</h1>
+<div class="subtitle"><span><i data-icon="calendar"></i>截至 2026.11.30</span><em></em><span>第二轮研究</span><em></em><span>美元 · 已扣成本</span></div></div>
+<div class="period" role="group" aria-label="切换回测区间"><button data-window="transfer" aria-pressed="true">2016 年以来</button><button data-window="common" aria-pressed="false">最后 17 个月</button></div></div>
+<div id="brief"><div><strong>逐年前推未达标</strong><span>5,200 组固定规则中，11 组在全期回看时达标。</span></div><button id="browse">查看 11 组候选 <i data-icon="right"></i></button></div>
+<div id="cards" role="group" aria-label="选择策略"></div>
+<noscript>请启用 JavaScript 查看交互图表。</noscript>
+<div id="snapshot"></div>
+<div class="layout">
+<article class="panel chart-panel" id="chartPanel">
+<div class="block-title"><h2>策略表现</h2><div class="switches" role="group" aria-label="选择指标"><button data-mode="return" aria-pressed="true">累计收益</button><button data-mode="drawdown" aria-pressed="false">回撤</button><button data-mode="position" aria-pressed="false">仓位</button></div></div>
+<div id="metrics"></div>
+<div class="plot-tools"><div id="legends"></div><div class="checks">
+<button id="markers" role="switch" aria-checked="false"><span></span>买卖点</button>
+<button id="overlay" role="switch" aria-checked="false"><span></span>叠加对比</button>
+</div></div>
+<div class="plot" id="plot" tabindex="0" role="group" aria-label="交互曲线，使用左右方向键或在图表上滑动查看每日数值">
+<svg id="curve" role="img" aria-label="回测曲线"></svg>
+<div id="tip" hidden></div></div>
+<div class="chart-bottom"><span id="dateRange"></span><button class="quiet" id="expand" aria-label="放大图表"><i data-icon="expand"></i>放大</button></div>
+</article>
+<aside id="rule" class="panel" aria-live="polite"></aside>
+</div>
+</section>
+<section class="panel lower" id="review">
+<div class="block-title"><h2>目标检验</h2><span id="verdict" class="badge"></span></div>
+<div id="criteria"></div><p id="constraint"></p>
+<div id="evidence"></div><div id="otherPeriod"></div>
+<div class="rollHeader"><h3>滚动 17 个月</h3><div class="switches" role="group" aria-label="滚动指标"><button data-roll="alpha" aria-pressed="true">累计超额</button><button data-roll="risk" aria-pressed="false">回撤改善</button></div></div>
+<p id="rollLead"></p>
+<div class="ruler"><span>2016.01 起</span><span>按每期起点排列 · 点选柱形查看</span><span>2025.07 起</span></div>
+<div id="rolling" role="group" aria-label="115 个滚动窗口"></div><div id="rollTip"></div>
+</section>
+<section class="panel lower" id="calendar">
+<div class="block-title"><h2>收益日历</h2><div class="switches" role="group" aria-label="日历口径"><button data-cal="strategy" aria-pressed="true">策略</button><button data-cal="benchmark" aria-pressed="false">持有</button><button data-cal="alpha" aria-pressed="false">超额</button></div></div>
+<div class="description"><span id="calLabel"></span><div class="scale"><span>亏损</span><i></i><span>盈利</span></div></div>
+<div id="heatmap"></div><div id="monthDetail"></div>
+</section>
+<section class="panel lower" id="trades">
+<div class="block-title"><h2>交易记录 <span id="tradeCount"></span></h2><button class="outline" id="save"><i data-icon="download"></i>导出 CSV</button></div>
+<div class="filters"><div id="tradeLabel"></div><div><select id="yearFilter" aria-label="选择年份"></select><select id="sideFilter" aria-label="选择买卖方向"><option value="all">全部方向</option><option value="buy">买入</option><option value="sell">卖出</option></select></div></div>
+<div id="tradeTable"></div><div class="pages"><span id="pageLabel"></span><div><button id="prev" class="outline" aria-label="上一页"><i data-icon="left"></i></button><span id="pageN"></span><button id="next" class="outline" aria-label="下一页"><i data-icon="right"></i></button></div></div>
+</section>
+<section class="panel lower" id="stress">
+<div class="block-title"><h2>压力测试</h2><span class="badge" id="stressWindow"></span></div>
+<div class="description">对比各方案相对买入持有的累计超额，单位为百分点。虚线左侧为落后，右侧为领先。</div>
+<div id="stressChart"></div>
+<div id="stressFoot"></div>
+<div class="bottom-links"><a href="comparison.csv" download>下载 12 个方案对照表 ↓</a><a href="all-rules.csv" download>5,200 组固定规则 ↓</a><a href="forward.csv" download>逐年选参及对照 ↓</a><a href="../">第一轮研究 ↗</a><a href="../../dividend/">红利策略 ↗</a></div>
+</section>
+<footer><div><strong>纳指研究室</strong> <span>历史模拟不保证未来表现。</span></div><button id="bottomAbout" class="quiet">数据与方法 <i data-icon="right"></i></button></footer>
+</main>
+<dialog id="candidates"><div class="dialog-head"><h2>全期达标的 11 组候选</h2><button class="outline close" aria-label="关闭候选"><i data-icon="close"></i></button></div>
+<div class="dialog-body"><p>点选一行以替换同类卡片并返回全期。表内均为 2016.01.04–2026.11.30 的事后筛选结果，超额及压力测试单位为百分点。成本翻倍或整体延后一天，均无方案守住全部目标。</p><div id="choices"></div><a href="comparison.csv" download>下载两段对照表 ↓</a></div></dialog>
+<dialog id="guide"><div class="dialog-head"><h2>回测说明</h2><button class="outline close" aria-label="关闭说明"><i data-icon="close"></i></button></div>
+<div class="dialog-body">
+<h3>信号与成交分开计算</h3>
+<p>用 <a href="https://indexes.nasdaqomx.com/Index/Overview/NDX" target="_blank" rel="noopener">纳斯达克100 指数 NDX</a> 收盘值判断状态，用 <a href="https://www.invesco.com/qqq-etf/en/home.html" target="_blank" rel="noopener">Invesco QQQ</a> 实际开盘价模拟交易。比较对象是同日买入并持有 QQQ，按美元计价。未计个人税费、汇率或境内基金溢价。净值曲线均以十万美元为起点。</p>
+<h3>主检验与事后筛选</h3>
+<p>本轮保留上一轮的时间和成本。2016.01.04–2026.11.30 已在第一轮看过，无法作为全新的盲测。另用 2025.07.01 起重新建仓的 17 个月比较。滚动检查从 2016 年 1 月逐月重启，115 个窗口互相重叠。</p>
+<p>事先确定六类规则共 5,200 组。六类包含均线交叉、均线修复、高点回撤、动量过滤、波动防护及周五均线。每年对各类选出过去数据得分最高者，再将排名前三的目标仓位等权平均，取最近的整数百分比。过去 11 年与近 3 年权重为 70% 和 30%。单期得分为复合年化减去 0.4 倍回撤、超过 25% 部分的 0.8 倍及年均每次换档 0.05 个百分点。</p>
+<p>固定规则另按完整历史筛选。11 个命中组合集中在两类，默认各展示一个。排序先看成本翻倍或整体延后仍达标的次数，再按两项压力下较差的超额降序、回撤幅度和编号升序。相邻参数检验保持其他条件不变，每次只将一项调到相邻取值。若只把累计收益目标视为下限，另有 12 组超过 20 个百分点且满足年化和回撤要求。它们未计入 11 组。两项压力同时施加后，这 12 组也全部落后于持有。底部提供完整规则表、10 个前推与对照方案及年度选参记录。</p>
+<h3>为何单列压力测试？</h3>
+<p>整体延后一天同时移动策略和基准首次建仓日。仅延迟换仓保留首次建仓时点。按金额建仓仅在第一次用开盘价把目标金额折算为可买整股，是衡量初始仓位差异的假设场景。基础模型仍使用昨日收盘预算。双倍成本包含佣金及滑点。现金股息场景取消单独再投，换档时仍计入现金。</p>
+<p>2000 年仅作预热，2001–2003 年用同一固定参数重放互联网泡沫破裂期。12 月跟踪延续 11 月底的账户，含 12 月 21 日的应收股息。两段都不用于选择参数。</p>
+<h3>怎样读收益与回撤？</h3>
+<p>超额按两个累计收益率相减，回撤按每日净值与历史前高计算，年化采用 252 个美股交易日。验收上限与下限均保留。目标仓位与实际仓位会因隔夜跳空和整股取整存在差距。叠加对比保留灰色持有基准。收益日历的首尾年度可能不完整。</p>
+<h3>执行与成本</h3>
+<p>只在换档、建仓或分红再投入时交易。前收盘确定数量，次日开盘在现金与库存约束内执行。过去五天最低成交量的 1% 为单日上限。单边万六、最低 1 美元，另计每股 0.01 美元滑点。现金零息，无杠杆，不做空。股息按除息日前持仓确认，到账后下一交易日起再投入。持有基准以 99% 仓位建仓，采用相同成本和派息规则。</p>
+<h3>数据与限制</h3>
+<p>日线来自 <a href="https://finance.yahoo.com/quote/QQQ/history/" target="_blank" rel="noopener">Yahoo Finance</a>。派息金额及到账日采用 <a href="https://dividendhistory.org/payout/QQQ/" target="_blank" rel="noopener">Dividend History</a> 并对照 <a href="https://www.digrin.com/stocks/detail/QQQ/" target="_blank" rel="noopener">Digrin</a>。开发期两条无可核实支付日的记录未计，2009 年 12 月采用派息表金额。2020 年 9 月 21 日行情源漏记的每股 0.38824 美元按派息表计入。</p>
+<p>12 月 22 日指数按 Nasdaq 公布的收盘值，QQQ 当日日线及 12 月分配金额按 <a href="https://stockanalysis.com/etf/qqq/history/">Stock Analysis 行情</a> 与 <a href="https://stockanalysis.com/etf/qqq/dividend/">派息表</a> 核对。95% 区间按日收益差、20 日配对分块、4,000 次重采样计算，描述算术超额的不确定性。页面为历史模拟，不接入实盘账户，不构成投资建议。</p>
+</div></dialog>
+<dialog id="zoom"><div class="zoom-row"><strong id="zoomName"></strong><button class="outline close" aria-label="关闭放大视图"><i data-icon="close"></i></button></div><div id="zoomMount"></div></dialog>
+<dialog id="orderInfo"><div class="dialog-head"><h2>模拟成交详情</h2><button class="outline close" aria-label="关闭成交详情"><i data-icon="close"></i></button></div><div id="orderBody" class="dialog-body"></div></dialog>
+</body></html>
