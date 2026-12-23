@@ -1,0 +1,1328 @@
+[
+  {
+    "id": "M001",
+    "name": "QQQ",
+    "method": "balance",
+    "freq": "m",
+    "w": 0.5,
+    "safe": "GLD"
+  },
+  {
+    "id": "M002",
+    "name": "QQQ",
+    "method": "guard",
+    "freq": "m",
+    "w": 0.6,
+    "safe": "GLD",
+    "n": 200,
+    "keep": 0.3333333333333333
+  },
+  {
+    "id": "M003",
+    "name": "QQQ",
+    "method": "budget",
+    "freq": "w",
+    "w": 0.65,
+    "safe": "GLD",
+    "n": 63,
+    "limit": 0.18
+  },
+  {
+    "id": "M004",
+    "name": "QQQ",
+    "method": "ladder",
+    "freq": "m",
+    "w": 0.55,
+    "safe": "GLD",
+    "n": 126,
+    "keep": 0.45
+  },
+  {
+    "id": "M005",
+    "name": "QQQ",
+    "method": "defensive",
+    "freq": "m",
+    "w": 0.6,
+    "safe": "GLD",
+    "n": 150,
+    "keep": 0.5
+  },
+  {
+    "id": "M006",
+    "name": "QQQ",
+    "method": "fit",
+    "freq": "q",
+    "w": 0.45,
+    "safe": "IEF",
+    "n": 90,
+    "keep": 0.25
+  },
+  {
+    "id": "M007",
+    "name": "SPY",
+    "method": "balance",
+    "freq": "m",
+    "w": 0.5,
+    "safe": "GLD"
+  },
+  {
+    "id": "M008",
+    "name": "SPY",
+    "method": "guard",
+    "freq": "m",
+    "w": 0.6,
+    "safe": "GLD",
+    "n": 200,
+    "keep": 0.3333333333333333
+  },
+  {
+    "id": "M009",
+    "name": "SPY",
+    "method": "budget",
+    "freq": "w",
+    "w": 0.65,
+    "safe": "GLD",
+    "n": 63,
+    "limit": 0.18
+  },
+  {
+    "id": "M010",
+    "name": "SPY",
+    "method": "ladder",
+    "freq": "m",
+    "w": 0.55,
+    "safe": "GLD",
+    "n": 126,
+    "keep": 0.45
+  },
+  {
+    "id": "M011",
+    "name": "SPY",
+    "method": "defensive",
+    "freq": "m",
+    "w": 0.6,
+    "safe": "GLD",
+    "n": 150,
+    "keep": 0.5
+  },
+  {
+    "id": "M012",
+    "name": "SPY",
+    "method": "fit",
+    "freq": "q",
+    "w": 0.55,
+    "safe": "TLT",
+    "n": 150,
+    "keep": 0.25
+  },
+  {
+    "id": "M013",
+    "name": "IWM",
+    "method": "balance",
+    "freq": "m",
+    "w": 0.5,
+    "safe": "GLD"
+  },
+  {
+    "id": "M014",
+    "name": "IWM",
+    "method": "guard",
+    "freq": "m",
+    "w": 0.6,
+    "safe": "GLD",
+    "n": 200,
+    "keep": 0.3333333333333333
+  },
+  {
+    "id": "M015",
+    "name": "IWM",
+    "method": "budget",
+    "freq": "w",
+    "w": 0.65,
+    "safe": "GLD",
+    "n": 63,
+    "limit": 0.18
+  },
+  {
+    "id": "M016",
+    "name": "IWM",
+    "method": "ladder",
+    "freq": "m",
+    "w": 0.55,
+    "safe": "GLD",
+    "n": 126,
+    "keep": 0.45
+  },
+  {
+    "id": "M017",
+    "name": "IWM",
+    "method": "defensive",
+    "freq": "m",
+    "w": 0.6,
+    "safe": "GLD",
+    "n": 150,
+    "keep": 0.5
+  },
+  {
+    "id": "M018",
+    "name": "IWM",
+    "method": "fit",
+    "freq": "q",
+    "w": 0.55,
+    "safe": "TLT",
+    "n": 90,
+    "keep": 0.25
+  },
+  {
+    "id": "M019",
+    "name": "MDY",
+    "method": "balance",
+    "freq": "m",
+    "w": 0.5,
+    "safe": "GLD"
+  },
+  {
+    "id": "M020",
+    "name": "MDY",
+    "method": "guard",
+    "freq": "m",
+    "w": 0.6,
+    "safe": "GLD",
+    "n": 200,
+    "keep": 0.3333333333333333
+  },
+  {
+    "id": "M021",
+    "name": "MDY",
+    "method": "budget",
+    "freq": "w",
+    "w": 0.65,
+    "safe": "GLD",
+    "n": 63,
+    "limit": 0.18
+  },
+  {
+    "id": "M022",
+    "name": "MDY",
+    "method": "ladder",
+    "freq": "m",
+    "w": 0.55,
+    "safe": "GLD",
+    "n": 126,
+    "keep": 0.45
+  },
+  {
+    "id": "M023",
+    "name": "MDY",
+    "method": "defensive",
+    "freq": "m",
+    "w": 0.6,
+    "safe": "GLD",
+    "n": 150,
+    "keep": 0.5
+  },
+  {
+    "id": "M024",
+    "name": "MDY",
+    "method": "fit",
+    "freq": "q",
+    "w": 0.55,
+    "safe": "TLT",
+    "n": 90,
+    "keep": 0.25
+  },
+  {
+    "id": "M025",
+    "name": "IWF",
+    "method": "balance",
+    "freq": "m",
+    "w": 0.5,
+    "safe": "GLD"
+  },
+  {
+    "id": "M026",
+    "name": "IWF",
+    "method": "guard",
+    "freq": "m",
+    "w": 0.6,
+    "safe": "GLD",
+    "n": 200,
+    "keep": 0.3333333333333333
+  },
+  {
+    "id": "M027",
+    "name": "IWF",
+    "method": "budget",
+    "freq": "w",
+    "w": 0.65,
+    "safe": "GLD",
+    "n": 63,
+    "limit": 0.18
+  },
+  {
+    "id": "M028",
+    "name": "IWF",
+    "method": "ladder",
+    "freq": "m",
+    "w": 0.55,
+    "safe": "GLD",
+    "n": 126,
+    "keep": 0.45
+  },
+  {
+    "id": "M029",
+    "name": "IWF",
+    "method": "defensive",
+    "freq": "m",
+    "w": 0.6,
+    "safe": "GLD",
+    "n": 150,
+    "keep": 0.5
+  },
+  {
+    "id": "M030",
+    "name": "IWF",
+    "method": "fit",
+    "freq": "q",
+    "w": 0.55,
+    "safe": "TLT",
+    "n": 90,
+    "keep": 0.25
+  },
+  {
+    "id": "M031",
+    "name": "IWD",
+    "method": "balance",
+    "freq": "m",
+    "w": 0.5,
+    "safe": "GLD"
+  },
+  {
+    "id": "M032",
+    "name": "IWD",
+    "method": "guard",
+    "freq": "m",
+    "w": 0.6,
+    "safe": "GLD",
+    "n": 200,
+    "keep": 0.3333333333333333
+  },
+  {
+    "id": "M033",
+    "name": "IWD",
+    "method": "budget",
+    "freq": "w",
+    "w": 0.65,
+    "safe": "GLD",
+    "n": 63,
+    "limit": 0.18
+  },
+  {
+    "id": "M034",
+    "name": "IWD",
+    "method": "ladder",
+    "freq": "m",
+    "w": 0.55,
+    "safe": "GLD",
+    "n": 126,
+    "keep": 0.45
+  },
+  {
+    "id": "M035",
+    "name": "IWD",
+    "method": "defensive",
+    "freq": "m",
+    "w": 0.6,
+    "safe": "GLD",
+    "n": 150,
+    "keep": 0.5
+  },
+  {
+    "id": "M036",
+    "name": "IWD",
+    "method": "fit",
+    "freq": "q",
+    "w": 0.55,
+    "safe": "TLT",
+    "n": 90,
+    "keep": 0.25
+  },
+  {
+    "id": "M037",
+    "name": "XLK",
+    "method": "balance",
+    "freq": "m",
+    "w": 0.5,
+    "safe": "GLD"
+  },
+  {
+    "id": "M038",
+    "name": "XLK",
+    "method": "guard",
+    "freq": "m",
+    "w": 0.6,
+    "safe": "GLD",
+    "n": 200,
+    "keep": 0.3333333333333333
+  },
+  {
+    "id": "M039",
+    "name": "XLK",
+    "method": "budget",
+    "freq": "w",
+    "w": 0.65,
+    "safe": "GLD",
+    "n": 63,
+    "limit": 0.18
+  },
+  {
+    "id": "M040",
+    "name": "XLK",
+    "method": "ladder",
+    "freq": "m",
+    "w": 0.55,
+    "safe": "GLD",
+    "n": 126,
+    "keep": 0.45
+  },
+  {
+    "id": "M041",
+    "name": "XLK",
+    "method": "defensive",
+    "freq": "m",
+    "w": 0.6,
+    "safe": "GLD",
+    "n": 150,
+    "keep": 0.5
+  },
+  {
+    "id": "M042",
+    "name": "XLK",
+    "method": "fit",
+    "freq": "q",
+    "w": 0.45,
+    "safe": "IEF",
+    "n": 90,
+    "keep": 0.25
+  },
+  {
+    "id": "M043",
+    "name": "SOXX",
+    "method": "balance",
+    "freq": "m",
+    "w": 0.5,
+    "safe": "GLD"
+  },
+  {
+    "id": "M044",
+    "name": "SOXX",
+    "method": "guard",
+    "freq": "m",
+    "w": 0.6,
+    "safe": "GLD",
+    "n": 200,
+    "keep": 0.3333333333333333
+  },
+  {
+    "id": "M045",
+    "name": "SOXX",
+    "method": "budget",
+    "freq": "w",
+    "w": 0.65,
+    "safe": "GLD",
+    "n": 63,
+    "limit": 0.18
+  },
+  {
+    "id": "M046",
+    "name": "SOXX",
+    "method": "ladder",
+    "freq": "m",
+    "w": 0.55,
+    "safe": "GLD",
+    "n": 126,
+    "keep": 0.45
+  },
+  {
+    "id": "M047",
+    "name": "SOXX",
+    "method": "defensive",
+    "freq": "m",
+    "w": 0.6,
+    "safe": "GLD",
+    "n": 150,
+    "keep": 0.5
+  },
+  {
+    "id": "M048",
+    "name": "SOXX",
+    "method": "fit",
+    "freq": "q",
+    "w": 0.45,
+    "safe": "TLT",
+    "n": 90,
+    "keep": 0.25
+  },
+  {
+    "id": "M049",
+    "name": "IGV",
+    "method": "balance",
+    "freq": "m",
+    "w": 0.5,
+    "safe": "GLD"
+  },
+  {
+    "id": "M050",
+    "name": "IGV",
+    "method": "guard",
+    "freq": "m",
+    "w": 0.6,
+    "safe": "GLD",
+    "n": 200,
+    "keep": 0.3333333333333333
+  },
+  {
+    "id": "M051",
+    "name": "IGV",
+    "method": "budget",
+    "freq": "w",
+    "w": 0.65,
+    "safe": "GLD",
+    "n": 63,
+    "limit": 0.18
+  },
+  {
+    "id": "M052",
+    "name": "IGV",
+    "method": "ladder",
+    "freq": "m",
+    "w": 0.55,
+    "safe": "GLD",
+    "n": 126,
+    "keep": 0.45
+  },
+  {
+    "id": "M053",
+    "name": "IGV",
+    "method": "defensive",
+    "freq": "m",
+    "w": 0.6,
+    "safe": "GLD",
+    "n": 150,
+    "keep": 0.5
+  },
+  {
+    "id": "M054",
+    "name": "IGV",
+    "method": "fit",
+    "freq": "q",
+    "w": 0.45,
+    "safe": "TLT",
+    "n": 90,
+    "keep": 0.6
+  },
+  {
+    "id": "M055",
+    "name": "IBB",
+    "method": "balance",
+    "freq": "m",
+    "w": 0.5,
+    "safe": "GLD"
+  },
+  {
+    "id": "M056",
+    "name": "IBB",
+    "method": "guard",
+    "freq": "m",
+    "w": 0.6,
+    "safe": "GLD",
+    "n": 200,
+    "keep": 0.3333333333333333
+  },
+  {
+    "id": "M057",
+    "name": "IBB",
+    "method": "budget",
+    "freq": "w",
+    "w": 0.65,
+    "safe": "GLD",
+    "n": 63,
+    "limit": 0.18
+  },
+  {
+    "id": "M058",
+    "name": "IBB",
+    "method": "ladder",
+    "freq": "m",
+    "w": 0.55,
+    "safe": "GLD",
+    "n": 126,
+    "keep": 0.45
+  },
+  {
+    "id": "M059",
+    "name": "IBB",
+    "method": "defensive",
+    "freq": "m",
+    "w": 0.6,
+    "safe": "GLD",
+    "n": 150,
+    "keep": 0.5
+  },
+  {
+    "id": "M060",
+    "name": "IBB",
+    "method": "fit",
+    "freq": "q",
+    "w": 0.45,
+    "safe": "TLT",
+    "n": 90,
+    "keep": 1.0
+  },
+  {
+    "id": "M061",
+    "name": "XLY",
+    "method": "balance",
+    "freq": "m",
+    "w": 0.5,
+    "safe": "GLD"
+  },
+  {
+    "id": "M062",
+    "name": "XLY",
+    "method": "guard",
+    "freq": "m",
+    "w": 0.6,
+    "safe": "GLD",
+    "n": 200,
+    "keep": 0.3333333333333333
+  },
+  {
+    "id": "M063",
+    "name": "XLY",
+    "method": "budget",
+    "freq": "w",
+    "w": 0.65,
+    "safe": "GLD",
+    "n": 63,
+    "limit": 0.18
+  },
+  {
+    "id": "M064",
+    "name": "XLY",
+    "method": "ladder",
+    "freq": "m",
+    "w": 0.55,
+    "safe": "GLD",
+    "n": 126,
+    "keep": 0.45
+  },
+  {
+    "id": "M065",
+    "name": "XLY",
+    "method": "defensive",
+    "freq": "m",
+    "w": 0.6,
+    "safe": "GLD",
+    "n": 150,
+    "keep": 0.5
+  },
+  {
+    "id": "M066",
+    "name": "XLY",
+    "method": "fit",
+    "freq": "q",
+    "w": 0.55,
+    "safe": "TLT",
+    "n": 90,
+    "keep": 0.25
+  },
+  {
+    "id": "M067",
+    "name": "XLP",
+    "method": "balance",
+    "freq": "m",
+    "w": 0.5,
+    "safe": "GLD"
+  },
+  {
+    "id": "M068",
+    "name": "XLP",
+    "method": "guard",
+    "freq": "m",
+    "w": 0.6,
+    "safe": "GLD",
+    "n": 200,
+    "keep": 0.3333333333333333
+  },
+  {
+    "id": "M069",
+    "name": "XLP",
+    "method": "budget",
+    "freq": "w",
+    "w": 0.65,
+    "safe": "GLD",
+    "n": 63,
+    "limit": 0.18
+  },
+  {
+    "id": "M070",
+    "name": "XLP",
+    "method": "ladder",
+    "freq": "m",
+    "w": 0.55,
+    "safe": "GLD",
+    "n": 126,
+    "keep": 0.45
+  },
+  {
+    "id": "M071",
+    "name": "XLP",
+    "method": "defensive",
+    "freq": "m",
+    "w": 0.6,
+    "safe": "GLD",
+    "n": 150,
+    "keep": 0.5
+  },
+  {
+    "id": "M072",
+    "name": "XLP",
+    "method": "fit",
+    "freq": "q",
+    "w": 0.65,
+    "safe": "TLT",
+    "n": 90,
+    "keep": 0.25
+  },
+  {
+    "id": "M073",
+    "name": "XLV",
+    "method": "balance",
+    "freq": "m",
+    "w": 0.5,
+    "safe": "GLD"
+  },
+  {
+    "id": "M074",
+    "name": "XLV",
+    "method": "guard",
+    "freq": "m",
+    "w": 0.6,
+    "safe": "GLD",
+    "n": 200,
+    "keep": 0.3333333333333333
+  },
+  {
+    "id": "M075",
+    "name": "XLV",
+    "method": "budget",
+    "freq": "w",
+    "w": 0.65,
+    "safe": "GLD",
+    "n": 63,
+    "limit": 0.18
+  },
+  {
+    "id": "M076",
+    "name": "XLV",
+    "method": "ladder",
+    "freq": "m",
+    "w": 0.55,
+    "safe": "GLD",
+    "n": 126,
+    "keep": 0.45
+  },
+  {
+    "id": "M077",
+    "name": "XLV",
+    "method": "defensive",
+    "freq": "m",
+    "w": 0.6,
+    "safe": "GLD",
+    "n": 150,
+    "keep": 0.5
+  },
+  {
+    "id": "M078",
+    "name": "XLV",
+    "method": "fit",
+    "freq": "m",
+    "w": 0.55,
+    "safe": "TLT",
+    "n": 200,
+    "keep": 0.25
+  },
+  {
+    "id": "M079",
+    "name": "XLI",
+    "method": "balance",
+    "freq": "m",
+    "w": 0.5,
+    "safe": "GLD"
+  },
+  {
+    "id": "M080",
+    "name": "XLI",
+    "method": "guard",
+    "freq": "m",
+    "w": 0.6,
+    "safe": "GLD",
+    "n": 200,
+    "keep": 0.3333333333333333
+  },
+  {
+    "id": "M081",
+    "name": "XLI",
+    "method": "budget",
+    "freq": "w",
+    "w": 0.65,
+    "safe": "GLD",
+    "n": 63,
+    "limit": 0.18
+  },
+  {
+    "id": "M082",
+    "name": "XLI",
+    "method": "ladder",
+    "freq": "m",
+    "w": 0.55,
+    "safe": "GLD",
+    "n": 126,
+    "keep": 0.45
+  },
+  {
+    "id": "M083",
+    "name": "XLI",
+    "method": "defensive",
+    "freq": "m",
+    "w": 0.6,
+    "safe": "GLD",
+    "n": 150,
+    "keep": 0.5
+  },
+  {
+    "id": "M084",
+    "name": "XLI",
+    "method": "fit",
+    "freq": "q",
+    "w": 0.55,
+    "safe": "TLT",
+    "n": 150,
+    "keep": 0.25
+  },
+  {
+    "id": "M085",
+    "name": "XLF",
+    "method": "balance",
+    "freq": "m",
+    "w": 0.5,
+    "safe": "GLD"
+  },
+  {
+    "id": "M086",
+    "name": "XLF",
+    "method": "guard",
+    "freq": "m",
+    "w": 0.6,
+    "safe": "GLD",
+    "n": 200,
+    "keep": 0.3333333333333333
+  },
+  {
+    "id": "M087",
+    "name": "XLF",
+    "method": "budget",
+    "freq": "w",
+    "w": 0.65,
+    "safe": "GLD",
+    "n": 63,
+    "limit": 0.18
+  },
+  {
+    "id": "M088",
+    "name": "XLF",
+    "method": "ladder",
+    "freq": "m",
+    "w": 0.55,
+    "safe": "GLD",
+    "n": 126,
+    "keep": 0.45
+  },
+  {
+    "id": "M089",
+    "name": "XLF",
+    "method": "defensive",
+    "freq": "m",
+    "w": 0.6,
+    "safe": "GLD",
+    "n": 150,
+    "keep": 0.5
+  },
+  {
+    "id": "M090",
+    "name": "XLF",
+    "method": "fit",
+    "freq": "q",
+    "w": 0.45,
+    "safe": "IEF",
+    "n": 150,
+    "keep": 0.25
+  },
+  {
+    "id": "M091",
+    "name": "XLE",
+    "method": "balance",
+    "freq": "m",
+    "w": 0.5,
+    "safe": "GLD"
+  },
+  {
+    "id": "M092",
+    "name": "XLE",
+    "method": "guard",
+    "freq": "m",
+    "w": 0.6,
+    "safe": "GLD",
+    "n": 200,
+    "keep": 0.3333333333333333
+  },
+  {
+    "id": "M093",
+    "name": "XLE",
+    "method": "budget",
+    "freq": "w",
+    "w": 0.65,
+    "safe": "GLD",
+    "n": 63,
+    "limit": 0.18
+  },
+  {
+    "id": "M094",
+    "name": "XLE",
+    "method": "ladder",
+    "freq": "m",
+    "w": 0.55,
+    "safe": "GLD",
+    "n": 126,
+    "keep": 0.45
+  },
+  {
+    "id": "M095",
+    "name": "XLE",
+    "method": "defensive",
+    "freq": "m",
+    "w": 0.6,
+    "safe": "GLD",
+    "n": 150,
+    "keep": 0.5
+  },
+  {
+    "id": "M096",
+    "name": "XLE",
+    "method": "fit",
+    "freq": "q",
+    "w": 0.45,
+    "safe": "TLT",
+    "n": 90,
+    "keep": 0.25
+  },
+  {
+    "id": "M097",
+    "name": "XLU",
+    "method": "balance",
+    "freq": "m",
+    "w": 0.5,
+    "safe": "GLD"
+  },
+  {
+    "id": "M098",
+    "name": "XLU",
+    "method": "guard",
+    "freq": "m",
+    "w": 0.6,
+    "safe": "GLD",
+    "n": 200,
+    "keep": 0.3333333333333333
+  },
+  {
+    "id": "M099",
+    "name": "XLU",
+    "method": "budget",
+    "freq": "w",
+    "w": 0.65,
+    "safe": "GLD",
+    "n": 63,
+    "limit": 0.18
+  },
+  {
+    "id": "M100",
+    "name": "XLU",
+    "method": "ladder",
+    "freq": "m",
+    "w": 0.55,
+    "safe": "GLD",
+    "n": 126,
+    "keep": 0.45
+  },
+  {
+    "id": "M101",
+    "name": "XLU",
+    "method": "defensive",
+    "freq": "m",
+    "w": 0.6,
+    "safe": "GLD",
+    "n": 150,
+    "keep": 0.5
+  },
+  {
+    "id": "M102",
+    "name": "XLU",
+    "method": "fit",
+    "freq": "m",
+    "w": 0.45,
+    "safe": "IEF",
+    "n": 200,
+    "keep": 0.25
+  },
+  {
+    "id": "M103",
+    "name": "XLB",
+    "method": "balance",
+    "freq": "m",
+    "w": 0.5,
+    "safe": "GLD"
+  },
+  {
+    "id": "M104",
+    "name": "XLB",
+    "method": "guard",
+    "freq": "m",
+    "w": 0.6,
+    "safe": "GLD",
+    "n": 200,
+    "keep": 0.3333333333333333
+  },
+  {
+    "id": "M105",
+    "name": "XLB",
+    "method": "budget",
+    "freq": "w",
+    "w": 0.65,
+    "safe": "GLD",
+    "n": 63,
+    "limit": 0.18
+  },
+  {
+    "id": "M106",
+    "name": "XLB",
+    "method": "ladder",
+    "freq": "m",
+    "w": 0.55,
+    "safe": "GLD",
+    "n": 126,
+    "keep": 0.45
+  },
+  {
+    "id": "M107",
+    "name": "XLB",
+    "method": "defensive",
+    "freq": "m",
+    "w": 0.6,
+    "safe": "GLD",
+    "n": 150,
+    "keep": 0.5
+  },
+  {
+    "id": "M108",
+    "name": "XLB",
+    "method": "fit",
+    "freq": "q",
+    "w": 0.45,
+    "safe": "TLT",
+    "n": 90,
+    "keep": 0.25
+  },
+  {
+    "id": "M109",
+    "name": "VNQ",
+    "method": "balance",
+    "freq": "m",
+    "w": 0.5,
+    "safe": "GLD"
+  },
+  {
+    "id": "M110",
+    "name": "VNQ",
+    "method": "guard",
+    "freq": "m",
+    "w": 0.6,
+    "safe": "GLD",
+    "n": 200,
+    "keep": 0.3333333333333333
+  },
+  {
+    "id": "M111",
+    "name": "VNQ",
+    "method": "budget",
+    "freq": "w",
+    "w": 0.65,
+    "safe": "GLD",
+    "n": 63,
+    "limit": 0.18
+  },
+  {
+    "id": "M112",
+    "name": "VNQ",
+    "method": "ladder",
+    "freq": "m",
+    "w": 0.55,
+    "safe": "GLD",
+    "n": 126,
+    "keep": 0.45
+  },
+  {
+    "id": "M113",
+    "name": "VNQ",
+    "method": "defensive",
+    "freq": "m",
+    "w": 0.6,
+    "safe": "GLD",
+    "n": 150,
+    "keep": 0.5
+  },
+  {
+    "id": "M114",
+    "name": "VNQ",
+    "method": "fit",
+    "freq": "m",
+    "w": 0.45,
+    "safe": "IEF",
+    "n": 150,
+    "keep": 0.25
+  },
+  {
+    "id": "M115",
+    "name": "EFA",
+    "method": "balance",
+    "freq": "m",
+    "w": 0.5,
+    "safe": "GLD"
+  },
+  {
+    "id": "M116",
+    "name": "EFA",
+    "method": "guard",
+    "freq": "m",
+    "w": 0.6,
+    "safe": "GLD",
+    "n": 200,
+    "keep": 0.3333333333333333
+  },
+  {
+    "id": "M117",
+    "name": "EFA",
+    "method": "budget",
+    "freq": "w",
+    "w": 0.65,
+    "safe": "GLD",
+    "n": 63,
+    "limit": 0.18
+  },
+  {
+    "id": "M118",
+    "name": "EFA",
+    "method": "ladder",
+    "freq": "m",
+    "w": 0.55,
+    "safe": "GLD",
+    "n": 126,
+    "keep": 0.45
+  },
+  {
+    "id": "M119",
+    "name": "EFA",
+    "method": "defensive",
+    "freq": "m",
+    "w": 0.6,
+    "safe": "GLD",
+    "n": 150,
+    "keep": 0.5
+  },
+  {
+    "id": "M120",
+    "name": "EFA",
+    "method": "fit",
+    "freq": "q",
+    "w": 0.45,
+    "safe": "IEF",
+    "n": 90,
+    "keep": 0.25
+  },
+  {
+    "id": "M121",
+    "name": "EEM",
+    "method": "balance",
+    "freq": "m",
+    "w": 0.5,
+    "safe": "GLD"
+  },
+  {
+    "id": "M122",
+    "name": "EEM",
+    "method": "guard",
+    "freq": "m",
+    "w": 0.6,
+    "safe": "GLD",
+    "n": 200,
+    "keep": 0.3333333333333333
+  },
+  {
+    "id": "M123",
+    "name": "EEM",
+    "method": "budget",
+    "freq": "w",
+    "w": 0.65,
+    "safe": "GLD",
+    "n": 63,
+    "limit": 0.18
+  },
+  {
+    "id": "M124",
+    "name": "EEM",
+    "method": "ladder",
+    "freq": "m",
+    "w": 0.55,
+    "safe": "GLD",
+    "n": 126,
+    "keep": 0.45
+  },
+  {
+    "id": "M125",
+    "name": "EEM",
+    "method": "defensive",
+    "freq": "m",
+    "w": 0.6,
+    "safe": "GLD",
+    "n": 150,
+    "keep": 0.5
+  },
+  {
+    "id": "M126",
+    "name": "EEM",
+    "method": "fit",
+    "freq": "q",
+    "w": 0.45,
+    "safe": "TLT",
+    "n": 90,
+    "keep": 0.25
+  },
+  {
+    "id": "M127",
+    "name": "sectors",
+    "method": "mix",
+    "freq": "m",
+    "w": 0.5,
+    "safe": "adaptive",
+    "n": 150,
+    "keep": 0.4,
+    "look": 126,
+    "count": 3
+  },
+  {
+    "id": "M128",
+    "name": "sectors",
+    "method": "risk",
+    "freq": "m",
+    "w": 0.5,
+    "safe": "adaptive",
+    "n": 150,
+    "keep": 0.4,
+    "look": 189,
+    "count": 3
+  },
+  {
+    "id": "M129",
+    "name": "sectors",
+    "method": "rotation",
+    "freq": "m",
+    "w": 0.5,
+    "safe": "adaptive",
+    "n": 150,
+    "keep": 0.4,
+    "look": 189,
+    "count": 3
+  },
+  {
+    "id": "M130",
+    "name": "growth",
+    "method": "mix",
+    "freq": "m",
+    "w": 0.5,
+    "safe": "adaptive",
+    "n": 150,
+    "keep": 0.4,
+    "look": 189,
+    "count": 3
+  },
+  {
+    "id": "M131",
+    "name": "growth",
+    "method": "risk",
+    "freq": "q",
+    "w": 0.5,
+    "safe": "barbell",
+    "n": 150,
+    "keep": 0.4,
+    "look": 126,
+    "count": 2
+  },
+  {
+    "id": "M132",
+    "name": "growth",
+    "method": "rotation",
+    "freq": "q",
+    "w": 0.5,
+    "safe": "barbell",
+    "n": 150,
+    "keep": 0.4,
+    "look": 189,
+    "count": 3
+  },
+  {
+    "id": "M133",
+    "name": "all",
+    "method": "mix",
+    "freq": "m",
+    "w": 0.5,
+    "safe": "adaptive",
+    "n": 150,
+    "keep": 0.4,
+    "look": 126,
+    "count": 1
+  },
+  {
+    "id": "M134",
+    "name": "all",
+    "method": "risk",
+    "freq": "q",
+    "w": 0.5,
+    "safe": "barbell",
+    "n": 150,
+    "keep": 0.4,
+    "look": 126,
+    "count": 3
+  },
+  {
+    "id": "M135",
+    "name": "all",
+    "method": "rotation",
+    "freq": "m",
+    "w": 0.5,
+    "safe": "adaptive",
+    "n": 150,
+    "keep": 0.4,
+    "look": 126,
+    "count": 3
+  }
+]
