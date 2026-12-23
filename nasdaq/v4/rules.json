@@ -1,0 +1,600 @@
+[
+  {
+    "id": "T01",
+    "profile": "单信号",
+    "title": "隔夜跳空",
+    "developmentKey": 139,
+    "source": "satmenu",
+    "inputs": [
+      {
+        "trigger": {
+          "family": "gap",
+          "n": 126,
+          "f": 10,
+          "level": 1
+        },
+        "slow": "drop",
+        "level": 3,
+        "rebound": 0,
+        "action": 0
+      }
+    ],
+    "components": [
+      [
+        1861,
+        "drop",
+        3,
+        0,
+        0
+      ]
+    ],
+    "base": 1,
+    "share": 1.0,
+    "family": "gap",
+    "params": {
+      "method": 3,
+      "m": 10.0,
+      "loss": 0.23,
+      "speed": 0.025,
+      "rebuy": 3
+    }
+  },
+  {
+    "id": "T02",
+    "profile": "单信号",
+    "title": "波动加速",
+    "developmentKey": 69,
+    "source": "satmenu",
+    "inputs": [
+      {
+        "trigger": {
+          "family": "stress",
+          "n": 84,
+          "f": 5,
+          "level": 4
+        },
+        "slow": "drop",
+        "level": 3,
+        "rebound": 0,
+        "action": 0
+      }
+    ],
+    "components": [
+      [
+        1234,
+        "drop",
+        3,
+        0,
+        0
+      ]
+    ],
+    "base": 0,
+    "share": 1.0,
+    "family": "stress",
+    "params": {
+      "method": 3,
+      "m": 10.0,
+      "loss": 0.23,
+      "speed": 0.025,
+      "rebuy": 3
+    }
+  },
+  {
+    "id": "T03",
+    "profile": "单信号",
+    "title": "下行风险",
+    "developmentKey": 209,
+    "source": "satmenu",
+    "inputs": [
+      {
+        "trigger": {
+          "family": "squeeze",
+          "n": 126,
+          "f": 10,
+          "level": 3
+        },
+        "slow": "drop",
+        "level": 3,
+        "rebound": 0,
+        "action": 0
+      }
+    ],
+    "components": [
+      [
+        2763,
+        "drop",
+        3,
+        0,
+        0
+      ]
+    ],
+    "base": 2,
+    "share": 1.0,
+    "family": "squeeze",
+    "params": {
+      "method": 3,
+      "m": 10.0,
+      "loss": 0.23,
+      "speed": 0.025,
+      "rebuy": 3
+    }
+  },
+  {
+    "id": "T04",
+    "profile": "单信号",
+    "title": "放量下跌",
+    "developmentKey": 349,
+    "source": "satmenu",
+    "inputs": [
+      {
+        "trigger": {
+          "family": "distribution",
+          "n": 168,
+          "f": 20,
+          "level": 1
+        },
+        "slow": "drop",
+        "level": 3,
+        "rebound": 0,
+        "action": 0
+      }
+    ],
+    "components": [
+      [
+        2641,
+        "drop",
+        3,
+        0,
+        0
+      ]
+    ],
+    "base": 4,
+    "share": 1.0,
+    "family": "distribution",
+    "params": {
+      "method": 3,
+      "m": 10.0,
+      "loss": 0.23,
+      "speed": 0.025,
+      "rebuy": 3
+    }
+  },
+  {
+    "id": "T05",
+    "profile": "单信号",
+    "title": "跌幅占比",
+    "developmentKey": 489,
+    "source": "satmenu",
+    "inputs": [
+      {
+        "trigger": {
+          "family": "path",
+          "n": 168,
+          "f": 10,
+          "level": 1
+        },
+        "slow": "drop",
+        "level": 3,
+        "rebound": 0,
+        "action": 0
+      }
+    ],
+    "components": [
+      [
+        386,
+        "drop",
+        3,
+        0,
+        0
+      ]
+    ],
+    "base": 6,
+    "share": 1.0,
+    "family": "path",
+    "params": {
+      "method": 3,
+      "m": 10.0,
+      "loss": 0.23,
+      "speed": 0.025,
+      "rebuy": 3
+    }
+  },
+  {
+    "id": "T06",
+    "profile": "单信号",
+    "title": "高点回落",
+    "developmentKey": 279,
+    "source": "satmenu",
+    "inputs": [
+      {
+        "trigger": {
+          "family": "negative",
+          "n": 84,
+          "f": 3,
+          "level": 0
+        },
+        "slow": "drop",
+        "level": 3,
+        "rebound": 0,
+        "action": 0
+      }
+    ],
+    "components": [
+      [
+        775,
+        "drop",
+        3,
+        0,
+        0
+      ]
+    ],
+    "base": 3,
+    "share": 1.0,
+    "family": "negative",
+    "params": {
+      "method": 3,
+      "m": 10.0,
+      "loss": 0.23,
+      "speed": 0.025,
+      "rebuy": 3
+    }
+  },
+  {
+    "id": "T07",
+    "profile": "单信号",
+    "title": "通道突破",
+    "developmentKey": 419,
+    "source": "satmenu",
+    "inputs": [
+      {
+        "trigger": {
+          "family": "channel",
+          "n": 168,
+          "f": 3,
+          "level": 0
+        },
+        "slow": "drop",
+        "level": 3,
+        "rebound": 0,
+        "action": 0
+      }
+    ],
+    "components": [
+      [
+        1125,
+        "drop",
+        3,
+        0,
+        0
+      ]
+    ],
+    "base": 5,
+    "share": 1.0,
+    "family": "channel",
+    "params": {
+      "method": 3,
+      "m": 10.0,
+      "loss": 0.23,
+      "speed": 0.025,
+      "rebuy": 3
+    }
+  },
+  {
+    "id": "T08",
+    "profile": "单信号",
+    "title": "下行尾部",
+    "developmentKey": 559,
+    "source": "satmenu",
+    "inputs": [
+      {
+        "trigger": {
+          "family": "tail",
+          "n": 168,
+          "f": 3,
+          "level": 3
+        },
+        "slow": "slope",
+        "level": 2,
+        "rebound": 0,
+        "action": 0
+      }
+    ],
+    "components": [
+      [
+        228,
+        "slope",
+        2,
+        0,
+        0
+      ]
+    ],
+    "base": 7,
+    "share": 1.0,
+    "family": "tail",
+    "params": {
+      "method": 3,
+      "m": 10.0,
+      "loss": 0.23,
+      "speed": 0.025,
+      "rebuy": 3
+    }
+  },
+  {
+    "id": "T09",
+    "profile": "单信号",
+    "title": "历史波动",
+    "developmentKey": 629,
+    "source": "satmenu",
+    "inputs": [
+      {
+        "trigger": {
+          "family": "variance",
+          "n": 84,
+          "f": 3,
+          "level": 0
+        },
+        "slow": "drop",
+        "level": 3,
+        "rebound": 0,
+        "action": 0
+      }
+    ],
+    "components": [
+      [
+        1375,
+        "drop",
+        3,
+        0,
+        0
+      ]
+    ],
+    "base": 8,
+    "share": 1.0,
+    "family": "variance",
+    "params": {
+      "method": 3,
+      "m": 10.0,
+      "loss": 0.23,
+      "speed": 0.025,
+      "rebuy": 3
+    }
+  },
+  {
+    "id": "T10",
+    "profile": "单信号",
+    "title": "中期动量",
+    "developmentKey": 699,
+    "source": "satmenu",
+    "inputs": [
+      {
+        "trigger": {
+          "family": "momentum",
+          "n": 126,
+          "f": 3,
+          "level": 0
+        },
+        "slow": "drop",
+        "level": 3,
+        "rebound": 0,
+        "action": 0
+      }
+    ],
+    "components": [
+      [
+        650,
+        "drop",
+        3,
+        0,
+        0
+      ]
+    ],
+    "base": 9,
+    "share": 1.0,
+    "family": "momentum",
+    "params": {
+      "method": 3,
+      "m": 10.0,
+      "loss": 0.23,
+      "speed": 0.025,
+      "rebuy": 3
+    }
+  },
+  {
+    "id": "T11",
+    "profile": "等权组合",
+    "title": "三信号分仓",
+    "developmentKey": 748,
+    "source": "satmenu",
+    "inputs": [
+      {
+        "trigger": {
+          "family": "stress",
+          "n": 84,
+          "f": 5,
+          "level": 4
+        },
+        "slow": "drop",
+        "level": 3,
+        "rebound": 0,
+        "action": 0
+      },
+      {
+        "trigger": {
+          "family": "gap",
+          "n": 126,
+          "f": 10,
+          "level": 1
+        },
+        "slow": "drop",
+        "level": 3,
+        "rebound": 0,
+        "action": 0
+      },
+      {
+        "trigger": {
+          "family": "squeeze",
+          "n": 126,
+          "f": 10,
+          "level": 3
+        },
+        "slow": "drop",
+        "level": 3,
+        "rebound": 0,
+        "action": 0
+      }
+    ],
+    "components": [
+      [
+        1234,
+        "drop",
+        3,
+        0,
+        0
+      ],
+      [
+        1861,
+        "drop",
+        3,
+        0,
+        0
+      ],
+      [
+        2763,
+        "drop",
+        3,
+        0,
+        0
+      ]
+    ],
+    "base": 10,
+    "share": 0.7,
+    "family": "basket10",
+    "params": {
+      "method": 3,
+      "m": 10.0,
+      "loss": 0.23,
+      "speed": 0.025,
+      "rebuy": 3
+    }
+  },
+  {
+    "id": "T12",
+    "profile": "固定乘数",
+    "title": "隔夜跳空",
+    "developmentKey": 134,
+    "source": "satmenu",
+    "inputs": [
+      {
+        "trigger": {
+          "family": "gap",
+          "n": 126,
+          "f": 10,
+          "level": 1
+        },
+        "slow": "drop",
+        "level": 3,
+        "rebound": 0,
+        "action": 0
+      }
+    ],
+    "components": [
+      [
+        1861,
+        "drop",
+        3,
+        0,
+        0
+      ]
+    ],
+    "base": 1,
+    "share": 1.0,
+    "family": "gap",
+    "params": {
+      "method": 0,
+      "m": 12.0,
+      "loss": 0.23,
+      "speed": 0.025,
+      "rebuy": 3
+    }
+  },
+  {
+    "id": "T13",
+    "profile": "盘中保护",
+    "title": "隔夜跳空",
+    "developmentKey": 2,
+    "source": "stopmenu",
+    "inputs": [
+      {
+        "trigger": {
+          "family": "gap",
+          "n": 126,
+          "f": 10,
+          "level": 1
+        },
+        "slow": "drop",
+        "level": 3,
+        "rebound": 0,
+        "action": 0
+      }
+    ],
+    "components": [
+      [
+        1861,
+        "drop",
+        3,
+        0,
+        0
+      ]
+    ],
+    "base": 1,
+    "share": 1.0,
+    "family": "gap",
+    "params": {
+      "method": 5,
+      "m": 7.0,
+      "loss": 0.23,
+      "speed": 0.025,
+      "rebuy": 3
+    }
+  },
+  {
+    "id": "T14",
+    "profile": "盘中保护",
+    "title": "下行风险",
+    "developmentKey": 86,
+    "source": "stopmenu",
+    "inputs": [
+      {
+        "trigger": {
+          "family": "squeeze",
+          "n": 126,
+          "f": 10,
+          "level": 3
+        },
+        "slow": "drop",
+        "level": 3,
+        "rebound": 0,
+        "action": 0
+      }
+    ],
+    "components": [
+      [
+        2763,
+        "drop",
+        3,
+        0,
+        0
+      ]
+    ],
+    "base": 2,
+    "share": 1.0,
+    "family": "squeeze",
+    "params": {
+      "method": 6,
+      "m": 7.0,
+      "loss": 0.23,
+      "speed": 0.025,
+      "rebuy": 3
+    }
+  }
+]
