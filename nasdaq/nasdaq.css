@@ -1,0 +1,61 @@
+:root{--blue:#1b5cd4;--ink:#112743;background:#f4f7fb}
+.glyph{display:grid;place-items:center;width:39px;height:39px;flex:none;border-radius:11px;color:var(--accent);background:var(--tint)}
+.glyph svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+#snapshot,#snapshot>div,#snapshot a,.rollHeader,.ruler,#rollTip,#criteria>div>div{display:flex;align-items:center;justify-content:space-between}
+#snapshot{font-size:13px;color:#677990;margin:16px 4px 14px}
+#snapshot>div{gap:17px}#snapshot b{color:#344e6b;font-weight:600}.blueDot{width:8px;height:8px;border-radius:50%;background:#8095b2;margin-right:-10px}
+#snapshot a{gap:3px;color:#92531b;font-weight:500}#snapshot a:hover{text-decoration:underline}
+.layout{margin-top:0}.stem:after{left:var(--z)}
+#criteria{display:grid;grid-template-columns:repeat(3,1fr);margin:18px 0 15px;gap:12px}
+#criteria>div{background:#f6f8fc;padding:15px 18px;border-radius:12px}
+#criteria>div>div{font-size:13px;color:#566a82}
+#criteria em{font-size:11px;font-weight:500;padding:2px 7px;border-radius:5px;font-style:normal}
+#criteria .pass{color:#077966;background:#def3ed}#criteria .fail{color:#98531b;background:#fcecd9}
+#criteria b{display:block;font-size:21px;margin:5px 0}
+#criteria small{color:#65768f;font-size:12px}
+#constraint,#rollLead{font-size:13px;line-height:1.7;color:#51667e}
+#constraint b,#rollLead b{color:#162f5a}
+.rollHeader{border-top:1px solid var(--line);padding:18px 0 10px;margin-top:18px}.rollHeader h3{margin:0;font-size:16px}
+.ruler{font-size:11px;color:#6b8097;margin:20px 0 9px}
+#rolling{display:flex;position:relative;height:125px;touch-action:pan-y;isolation:isolate;margin-bottom:12px}
+#rolling button{position:relative;display:block;flex:1;height:100%;border-radius:2px;transition:background .12s}
+#rolling button[aria-pressed=true]{background:#1f58d52b;box-shadow:0 0 0 1px #1959e4}
+#rolling button i{position:absolute;display:block;min-height:1px;left:8%;right:8%;opacity:.88;border-radius:1.5px}
+.zero{position:absolute;height:1px;background:#94a6bd;left:0;right:0}
+#rollTip{font-size:12px;padding:12px;gap:6px 15px;flex-wrap:wrap;border-radius:8px;background:#f6f8fc;color:#4b607c}
+#rollTip b{color:#25405f}
+.dialog-body a,.back{color:var(--blue);text-decoration:underline;text-underline-offset:3px}
+.back{margin-right:13px;white-space:nowrap}.cardBase strong{font-size:28px}.metric strong{font-size:22px}
+@media(max-width:1110px){.metric strong{font-size:19px}.bar{gap:22px}nav{gap:20px}.tools{gap:10px}}
+@media(min-width:731px) and (max-width:970px){.bar{gap:12px}nav{gap:13px}nav a{font-size:12px}.brand{font-size:16px}.tools .watch,.tools>span{display:none}.info b{font-size:14px}.glyph{width:31px;height:31px}.rule-id{display:none}.cardBase strong{font-size:22px}.cardBase{gap:4px}.spark{width:48%}}
+@media(max-width:730px){
+ nav{gap:0}.glyph{width:33px;height:33px;border-radius:9px}.glyph svg{width:19px;height:19px}.cardBase strong{font-size:19px}
+ .period button:last-child:after{content:'17 个月'}.heading h1{font-size:21px;letter-spacing:-.6px}
+ #snapshot{font-size:11px;margin:12px 1px;flex-wrap:wrap;gap:5px}#snapshot>div{gap:8px}.blueDot{display:none}#snapshot a{gap:0}#snapshot i{width:12px}
+ .metric strong{font-size:clamp(14px,4.25vw,20px)}.metric+.metric{padding-left:9px}.metric span{font-size:11px}
+ #criteria{grid-template-columns:1fr;gap:6px;margin-top:11px}#criteria>div{display:grid;grid-template-columns:1fr auto;gap:2px;align-items:center;padding:11px 13px}
+ #criteria>div>div{font-size:12px;justify-content:flex-start;gap:7px}#criteria b{font-size:16px;grid-row:1/3;grid-column:2}#criteria small{font-size:11px}
+ .rollHeader h3{font-size:14px}#constraint,#rollLead{font-size:12px}#rollTip{justify-content:flex-start;padding:10px;font-size:11px;gap:6px 10px}#rollTip b{width:100%}
+ #rolling{height:94px}#rolling button i{border-radius:0}.ruler{font-size:10px}
+ .legend{flex-wrap:wrap;row-gap:4px}.stressBar{grid-template-columns:79px minmax(0,1fr) 50px}.back{display:block;margin-bottom:5px}
+}
+@media(max-width:420px){.metric strong{font-size:15px}.metric+.metric{padding-left:6px}.rule-id{font-size:10px}.heading h1{font-size:19px}.subtitle{font-size:10.5px;gap:7px}#snapshot{font-size:10.5px}}
+@media(max-width:375px){nav a{font-size:12px}.rule-id{display:none}.metric strong{font-size:14px}.heading h1{font-size:17px}.cardBase strong{font-size:17px}#snapshot{font-size:11px}#snapshot a{margin-left:auto}.period button:last-child:after{content:'17 月'}.metric+.metric{padding-left:3px}.metric span{font-size:10px}.ruler{font-size:9px}}
+@media(max-width:345px){.metric strong{font-size:13px}.heading h1{font-size:16px}.period button{padding-inline:6px}nav a{font-size:11px}}
+@media(max-width:730px){
+ .heading .subtitle{margin-top:12px}
+ section{scroll-margin-top:115px}
+ .heading .period{top:-3px}
+}
+@media(max-width:500px){
+ #metrics{grid-template-columns:1fr 1fr;row-gap:10px}
+ .metric strong{font-size:19px;letter-spacing:-.3px;margin-top:1px}
+ .metric+.metric{padding-left:15px}
+ .metric:nth-child(3){padding-left:0}
+ .metric:nth-child(3):before{display:none}
+ .metric:nth-child(2):before,.metric:nth-child(4):before{display:block}
+ .metric span{font-size:11.5px}
+ .metric span em{display:inline}
+ .metric small.narrow{display:none}
+}
+@media(max-width:360px){.chart-bottom{font-size:10px}.chart-bottom .quiet{font-size:11px;gap:2px}.heading .subtitle{margin-top:15px}.period button:last-child:after{content:'17个月'}}
