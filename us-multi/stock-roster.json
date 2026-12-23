@@ -1,0 +1,3026 @@
+[
+  {
+    "at2015": "A",
+    "ticker": "A",
+    "company": "Agilent Technologies",
+    "excluded": false
+  },
+  {
+    "at2015": "AA",
+    "ticker": "AA",
+    "company": "Alcoa Inc.",
+    "excluded": true
+  },
+  {
+    "at2015": "AAL",
+    "ticker": "AAL",
+    "company": "American Airlines Group",
+    "excluded": false
+  },
+  {
+    "at2015": "AAP",
+    "ticker": "AAP",
+    "company": "Advance Auto Parts",
+    "excluded": false
+  },
+  {
+    "at2015": "AAPL",
+    "ticker": "AAPL",
+    "company": "Apple Inc.",
+    "excluded": false
+  },
+  {
+    "at2015": "ABBV",
+    "ticker": "ABBV",
+    "company": "AbbVie",
+    "excluded": false
+  },
+  {
+    "at2015": "ABC",
+    "ticker": "COR",
+    "company": "AmerisourceBergen",
+    "excluded": false
+  },
+  {
+    "at2015": "ABT",
+    "ticker": "ABT",
+    "company": "Abbott Laboratories",
+    "excluded": false
+  },
+  {
+    "at2015": "ACE",
+    "ticker": "CB",
+    "company": "ACE Limited",
+    "excluded": false
+  },
+  {
+    "at2015": "ACN",
+    "ticker": "ACN",
+    "company": "Accenture",
+    "excluded": false
+  },
+  {
+    "at2015": "ADBE",
+    "ticker": "ADBE",
+    "company": "Adobe Systems",
+    "excluded": false
+  },
+  {
+    "at2015": "ADI",
+    "ticker": "ADI",
+    "company": "Analog Devices",
+    "excluded": false
+  },
+  {
+    "at2015": "ADM",
+    "ticker": "ADM",
+    "company": "Archer Daniels Midland",
+    "excluded": false
+  },
+  {
+    "at2015": "ADP",
+    "ticker": "ADP",
+    "company": "Automatic Data Processing",
+    "excluded": false
+  },
+  {
+    "at2015": "ADS",
+    "ticker": "BFH",
+    "company": "Alliance Data Systems",
+    "excluded": false
+  },
+  {
+    "at2015": "ADSK",
+    "ticker": "ADSK",
+    "company": "Autodesk",
+    "excluded": false
+  },
+  {
+    "at2015": "ADT",
+    "ticker": "ADT",
+    "company": "The ADT Corporation",
+    "excluded": true
+  },
+  {
+    "at2015": "AEE",
+    "ticker": "AEE",
+    "company": "Ameren",
+    "excluded": false
+  },
+  {
+    "at2015": "AEP",
+    "ticker": "AEP",
+    "company": "American Electric Power",
+    "excluded": false
+  },
+  {
+    "at2015": "AES",
+    "ticker": "AES",
+    "company": "AES Corporation",
+    "excluded": false
+  },
+  {
+    "at2015": "AET",
+    "ticker": "AET",
+    "company": "Aetna",
+    "excluded": false
+  },
+  {
+    "at2015": "AFL",
+    "ticker": "AFL",
+    "company": "AFLAC",
+    "excluded": false
+  },
+  {
+    "at2015": "AGN",
+    "ticker": "AGN",
+    "company": "Allergan plc",
+    "excluded": false
+  },
+  {
+    "at2015": "AIG",
+    "ticker": "AIG",
+    "company": "American International Group",
+    "excluded": false
+  },
+  {
+    "at2015": "AIV",
+    "ticker": "AIV",
+    "company": "Apartment Investment and Management",
+    "excluded": false
+  },
+  {
+    "at2015": "AIZ",
+    "ticker": "AIZ",
+    "company": "Assurant",
+    "excluded": false
+  },
+  {
+    "at2015": "AKAM",
+    "ticker": "AKAM",
+    "company": "Akamai Technologies",
+    "excluded": false
+  },
+  {
+    "at2015": "ALL",
+    "ticker": "ALL",
+    "company": "Allstate",
+    "excluded": false
+  },
+  {
+    "at2015": "ALLE",
+    "ticker": "ALLE",
+    "company": "Allegion",
+    "excluded": false
+  },
+  {
+    "at2015": "ALXN",
+    "ticker": "ALXN",
+    "company": "Alexion Pharmaceuticals",
+    "excluded": false
+  },
+  {
+    "at2015": "AMAT",
+    "ticker": "AMAT",
+    "company": "Applied Materials",
+    "excluded": false
+  },
+  {
+    "at2015": "AME",
+    "ticker": "AME",
+    "company": "Ametek",
+    "excluded": false
+  },
+  {
+    "at2015": "AMG",
+    "ticker": "AMG",
+    "company": "Affiliated Managers Group",
+    "excluded": false
+  },
+  {
+    "at2015": "AMGN",
+    "ticker": "AMGN",
+    "company": "Amgen",
+    "excluded": false
+  },
+  {
+    "at2015": "AMP",
+    "ticker": "AMP",
+    "company": "Ameriprise Financial",
+    "excluded": false
+  },
+  {
+    "at2015": "AMT",
+    "ticker": "AMT",
+    "company": "American Tower",
+    "excluded": false
+  },
+  {
+    "at2015": "AMZN",
+    "ticker": "AMZN",
+    "company": "Amazon.com",
+    "excluded": false
+  },
+  {
+    "at2015": "AN",
+    "ticker": "AN",
+    "company": "AutoNation",
+    "excluded": false
+  },
+  {
+    "at2015": "ANTM",
+    "ticker": "ELV",
+    "company": "Anthem",
+    "excluded": false
+  },
+  {
+    "at2015": "AON",
+    "ticker": "AON",
+    "company": "Aon Corporation",
+    "excluded": false
+  },
+  {
+    "at2015": "APA",
+    "ticker": "APA",
+    "company": "Apache",
+    "excluded": false
+  },
+  {
+    "at2015": "APC",
+    "ticker": "APC",
+    "company": "Anadarko Petroleum",
+    "excluded": true
+  },
+  {
+    "at2015": "APD",
+    "ticker": "APD",
+    "company": "Air Products",
+    "excluded": false
+  },
+  {
+    "at2015": "APH",
+    "ticker": "APH",
+    "company": "Amphenol",
+    "excluded": false
+  },
+  {
+    "at2015": "ARG",
+    "ticker": "ARG",
+    "company": "Airgas",
+    "excluded": false
+  },
+  {
+    "at2015": "ATVI",
+    "ticker": "ATVI",
+    "company": "Activision Blizzard",
+    "excluded": false
+  },
+  {
+    "at2015": "AVB",
+    "ticker": "AVB",
+    "company": "AvalonBay Communities",
+    "excluded": false
+  },
+  {
+    "at2015": "AVGO",
+    "ticker": "AVGO",
+    "company": "Avago Technologies",
+    "excluded": false
+  },
+  {
+    "at2015": "AVY",
+    "ticker": "AVY",
+    "company": "Avery Dennison",
+    "excluded": false
+  },
+  {
+    "at2015": "AXP",
+    "ticker": "AXP",
+    "company": "American Express",
+    "excluded": false
+  },
+  {
+    "at2015": "AZO",
+    "ticker": "AZO",
+    "company": "AutoZone",
+    "excluded": false
+  },
+  {
+    "at2015": "BA",
+    "ticker": "BA",
+    "company": "Boeing",
+    "excluded": false
+  },
+  {
+    "at2015": "BAC",
+    "ticker": "BAC",
+    "company": "Bank of America",
+    "excluded": false
+  },
+  {
+    "at2015": "BAX",
+    "ticker": "BAX",
+    "company": "Baxter International",
+    "excluded": false
+  },
+  {
+    "at2015": "BBBY",
+    "ticker": "BBBY",
+    "company": "Bed Bath & Beyond",
+    "excluded": false
+  },
+  {
+    "at2015": "BBT",
+    "ticker": "TFC",
+    "company": "BB&T Corporation",
+    "excluded": false
+  },
+  {
+    "at2015": "BBY",
+    "ticker": "BBY",
+    "company": "Best Buy",
+    "excluded": false
+  },
+  {
+    "at2015": "BCR",
+    "ticker": "BCR",
+    "company": "CR Bard",
+    "excluded": false
+  },
+  {
+    "at2015": "BDX",
+    "ticker": "BDX",
+    "company": "Becton Dickinson",
+    "excluded": false
+  },
+  {
+    "at2015": "BEN",
+    "ticker": "BEN",
+    "company": "Franklin Resources",
+    "excluded": false
+  },
+  {
+    "at2015": "BF.B",
+    "ticker": "BF-B",
+    "company": "Brown–Forman",
+    "excluded": false
+  },
+  {
+    "at2015": "BHI",
+    "ticker": "BHI",
+    "company": "Baker Hughes",
+    "excluded": false
+  },
+  {
+    "at2015": "BIIB",
+    "ticker": "BIIB",
+    "company": "Biogen Idec",
+    "excluded": false
+  },
+  {
+    "at2015": "BK",
+    "ticker": "BK",
+    "company": "BNY",
+    "excluded": false
+  },
+  {
+    "at2015": "BLK",
+    "ticker": "BLK",
+    "company": "BlackRock",
+    "excluded": false
+  },
+  {
+    "at2015": "BLL",
+    "ticker": "BALL",
+    "company": "Ball Corporation",
+    "excluded": false
+  },
+  {
+    "at2015": "BMY",
+    "ticker": "BMY",
+    "company": "Bristol Myers Squibb",
+    "excluded": false
+  },
+  {
+    "at2015": "BRCM",
+    "ticker": "BRCM",
+    "company": "Broadcom",
+    "excluded": true
+  },
+  {
+    "at2015": "BRK.B",
+    "ticker": "BRK-B",
+    "company": "Berkshire Hathaway",
+    "excluded": false
+  },
+  {
+    "at2015": "BSX",
+    "ticker": "BSX",
+    "company": "Boston Scientific",
+    "excluded": false
+  },
+  {
+    "at2015": "BWA",
+    "ticker": "BWA",
+    "company": "BorgWarner",
+    "excluded": false
+  },
+  {
+    "at2015": "BXLT",
+    "ticker": "BXLT",
+    "company": "Baxalta",
+    "excluded": false
+  },
+  {
+    "at2015": "BXP",
+    "ticker": "BXP",
+    "company": "Boston Properties",
+    "excluded": false
+  },
+  {
+    "at2015": "C",
+    "ticker": "C",
+    "company": "Citigroup",
+    "excluded": false
+  },
+  {
+    "at2015": "CA",
+    "ticker": "CA",
+    "company": "CA Technologies",
+    "excluded": false
+  },
+  {
+    "at2015": "CAG",
+    "ticker": "CAG",
+    "company": "Conagra Brands",
+    "excluded": false
+  },
+  {
+    "at2015": "CAH",
+    "ticker": "CAH",
+    "company": "Cardinal Health",
+    "excluded": false
+  },
+  {
+    "at2015": "CAM",
+    "ticker": "CAM",
+    "company": "Cameron International",
+    "excluded": false
+  },
+  {
+    "at2015": "CAT",
+    "ticker": "CAT",
+    "company": "Caterpillar Inc.",
+    "excluded": false
+  },
+  {
+    "at2015": "CB",
+    "ticker": "CB",
+    "company": "Chubb Limited",
+    "excluded": true
+  },
+  {
+    "at2015": "CBG",
+    "ticker": "CBRE",
+    "company": "CB Richard Ellis Group",
+    "excluded": false
+  },
+  {
+    "at2015": "CBS",
+    "ticker": "CBS",
+    "company": "CBS Corporation",
+    "excluded": true
+  },
+  {
+    "at2015": "CCE",
+    "ticker": "CCE",
+    "company": "Coca-Cola Enterprises",
+    "excluded": false
+  },
+  {
+    "at2015": "CCI",
+    "ticker": "CCI",
+    "company": "Crown Castle International",
+    "excluded": false
+  },
+  {
+    "at2015": "CCL",
+    "ticker": "CCL",
+    "company": "Carnival",
+    "excluded": false
+  },
+  {
+    "at2015": "CELG",
+    "ticker": "CELG",
+    "company": "Celgene",
+    "excluded": false
+  },
+  {
+    "at2015": "CERN",
+    "ticker": "CERN",
+    "company": "Cerner",
+    "excluded": false
+  },
+  {
+    "at2015": "CF",
+    "ticker": "CF",
+    "company": "CF Industries",
+    "excluded": false
+  },
+  {
+    "at2015": "CHD",
+    "ticker": "CHD",
+    "company": "Church & Dwight",
+    "excluded": false
+  },
+  {
+    "at2015": "CHK",
+    "ticker": "CHK",
+    "company": "Chesapeake Energy",
+    "excluded": false
+  },
+  {
+    "at2015": "CHRW",
+    "ticker": "CHRW",
+    "company": "C.H. Robinson Worldwide",
+    "excluded": false
+  },
+  {
+    "at2015": "CI",
+    "ticker": "CI",
+    "company": "Cigna",
+    "excluded": false
+  },
+  {
+    "at2015": "CINF",
+    "ticker": "CINF",
+    "company": "Cincinnati Financial",
+    "excluded": false
+  },
+  {
+    "at2015": "CL",
+    "ticker": "CL",
+    "company": "Colgate-Palmolive",
+    "excluded": false
+  },
+  {
+    "at2015": "CLX",
+    "ticker": "CLX",
+    "company": "Clorox",
+    "excluded": false
+  },
+  {
+    "at2015": "CMA",
+    "ticker": "CMA",
+    "company": "Comerica",
+    "excluded": false
+  },
+  {
+    "at2015": "CMCSA",
+    "ticker": "CMCSA",
+    "company": "Comcast",
+    "excluded": false
+  },
+  {
+    "at2015": "CME",
+    "ticker": "CME",
+    "company": "Chicago Mercantile Exchange Holdings",
+    "excluded": false
+  },
+  {
+    "at2015": "CMG",
+    "ticker": "CMG",
+    "company": "Chipotle Mexican Grill",
+    "excluded": false
+  },
+  {
+    "at2015": "CMI",
+    "ticker": "CMI",
+    "company": "Cummins",
+    "excluded": false
+  },
+  {
+    "at2015": "CMS",
+    "ticker": "CMS",
+    "company": "CMS Energy",
+    "excluded": false
+  },
+  {
+    "at2015": "CNP",
+    "ticker": "CNP",
+    "company": "CenterPoint Energy",
+    "excluded": false
+  },
+  {
+    "at2015": "CNX",
+    "ticker": "CNX",
+    "company": "CONSOL Energy",
+    "excluded": false
+  },
+  {
+    "at2015": "COF",
+    "ticker": "COF",
+    "company": "Capital One Financial",
+    "excluded": false
+  },
+  {
+    "at2015": "COG",
+    "ticker": "COG",
+    "company": "Cabot Oil & Gas",
+    "excluded": false
+  },
+  {
+    "at2015": "COH",
+    "ticker": "TPR",
+    "company": "Coach",
+    "excluded": false
+  },
+  {
+    "at2015": "COL",
+    "ticker": "COL",
+    "company": "Rockwell Collins",
+    "excluded": false
+  },
+  {
+    "at2015": "COP",
+    "ticker": "COP",
+    "company": "ConocoPhillips",
+    "excluded": false
+  },
+  {
+    "at2015": "COST",
+    "ticker": "COST",
+    "company": "Costco Companies",
+    "excluded": false
+  },
+  {
+    "at2015": "CPB",
+    "ticker": "CPB",
+    "company": "Campbell's",
+    "excluded": false
+  },
+  {
+    "at2015": "CPGX",
+    "ticker": "CPGX",
+    "company": "Columbia Pipeline Group",
+    "excluded": false
+  },
+  {
+    "at2015": "CRM",
+    "ticker": "CRM",
+    "company": "Salesforce",
+    "excluded": false
+  },
+  {
+    "at2015": "CSCO",
+    "ticker": "CSCO",
+    "company": "Cisco",
+    "excluded": false
+  },
+  {
+    "at2015": "CSRA",
+    "ticker": "CSRA",
+    "company": "CSRA",
+    "excluded": false
+  },
+  {
+    "at2015": "CSX",
+    "ticker": "CSX",
+    "company": "CSX Corporation",
+    "excluded": false
+  },
+  {
+    "at2015": "CTAS",
+    "ticker": "CTAS",
+    "company": "Cintas",
+    "excluded": false
+  },
+  {
+    "at2015": "CTL",
+    "ticker": "LUMN",
+    "company": "CenturyTel",
+    "excluded": false
+  },
+  {
+    "at2015": "CTSH",
+    "ticker": "CTSH",
+    "company": "Cognizant Technology Solutions",
+    "excluded": false
+  },
+  {
+    "at2015": "CTXS",
+    "ticker": "CTXS",
+    "company": "Citrix Systems",
+    "excluded": false
+  },
+  {
+    "at2015": "CVC",
+    "ticker": "CVC",
+    "company": "Cablevision Systems",
+    "excluded": true
+  },
+  {
+    "at2015": "CVS",
+    "ticker": "CVS",
+    "company": "CVS Corporation",
+    "excluded": false
+  },
+  {
+    "at2015": "CVX",
+    "ticker": "CVX",
+    "company": "ChevronTexaco",
+    "excluded": false
+  },
+  {
+    "at2015": "D",
+    "ticker": "D",
+    "company": "Dominion Energy",
+    "excluded": false
+  },
+  {
+    "at2015": "DAL",
+    "ticker": "DAL",
+    "company": "Delta Air Lines",
+    "excluded": false
+  },
+  {
+    "at2015": "DD",
+    "ticker": "DD",
+    "company": "DuPont",
+    "excluded": true
+  },
+  {
+    "at2015": "DE",
+    "ticker": "DE",
+    "company": "Deere & Company",
+    "excluded": false
+  },
+  {
+    "at2015": "DFS",
+    "ticker": "DFS",
+    "company": "Discover Financial Services",
+    "excluded": false
+  },
+  {
+    "at2015": "DG",
+    "ticker": "DG",
+    "company": "Dollar General",
+    "excluded": false
+  },
+  {
+    "at2015": "DGX",
+    "ticker": "DGX",
+    "company": "Quest Diagnostics",
+    "excluded": false
+  },
+  {
+    "at2015": "DHI",
+    "ticker": "DHI",
+    "company": "D.R. Horton",
+    "excluded": false
+  },
+  {
+    "at2015": "DHR",
+    "ticker": "DHR",
+    "company": "Danaher",
+    "excluded": false
+  },
+  {
+    "at2015": "DIS",
+    "ticker": "DIS",
+    "company": "Walt Disney Company (The)",
+    "excluded": false
+  },
+  {
+    "at2015": "DISCA",
+    "ticker": "DISCA",
+    "company": "Discovery Communications",
+    "excluded": false
+  },
+  {
+    "at2015": "DISCK",
+    "ticker": "DISCK",
+    "company": "Discovery Communications (Class C)",
+    "excluded": false
+  },
+  {
+    "at2015": "DLPH",
+    "ticker": "DLPH",
+    "company": "Delphi Automotive",
+    "excluded": true
+  },
+  {
+    "at2015": "DLTR",
+    "ticker": "DLTR",
+    "company": "Dollar Tree",
+    "excluded": false
+  },
+  {
+    "at2015": "DNB",
+    "ticker": "DNB",
+    "company": "Dun & Bradstreet",
+    "excluded": false
+  },
+  {
+    "at2015": "DO",
+    "ticker": "DO",
+    "company": "Diamond Offshore Drilling",
+    "excluded": false
+  },
+  {
+    "at2015": "DOV",
+    "ticker": "DOV",
+    "company": "Dover Corporation",
+    "excluded": false
+  },
+  {
+    "at2015": "DOW",
+    "ticker": "DOW",
+    "company": "The Dow Chemical Company",
+    "excluded": true
+  },
+  {
+    "at2015": "DPS",
+    "ticker": "DPS",
+    "company": "Dr Pepper Snapple Group",
+    "excluded": true
+  },
+  {
+    "at2015": "DRI",
+    "ticker": "DRI",
+    "company": "Darden Restaurants",
+    "excluded": false
+  },
+  {
+    "at2015": "DTE",
+    "ticker": "DTE",
+    "company": "DTE Energy",
+    "excluded": false
+  },
+  {
+    "at2015": "DUK",
+    "ticker": "DUK",
+    "company": "Duke Energy",
+    "excluded": false
+  },
+  {
+    "at2015": "DVA",
+    "ticker": "DVA",
+    "company": "DaVita",
+    "excluded": false
+  },
+  {
+    "at2015": "DVN",
+    "ticker": "DVN",
+    "company": "Devon Energy",
+    "excluded": false
+  },
+  {
+    "at2015": "EA",
+    "ticker": "EA",
+    "company": "Electronic Arts",
+    "excluded": false
+  },
+  {
+    "at2015": "EBAY",
+    "ticker": "EBAY",
+    "company": "eBay",
+    "excluded": false
+  },
+  {
+    "at2015": "ECL",
+    "ticker": "ECL",
+    "company": "Ecolab",
+    "excluded": false
+  },
+  {
+    "at2015": "ED",
+    "ticker": "ED",
+    "company": "Consolidated Edison",
+    "excluded": false
+  },
+  {
+    "at2015": "EFX",
+    "ticker": "EFX",
+    "company": "Equifax",
+    "excluded": false
+  },
+  {
+    "at2015": "EIX",
+    "ticker": "EIX",
+    "company": "Edison International",
+    "excluded": false
+  },
+  {
+    "at2015": "EL",
+    "ticker": "EL",
+    "company": "The Estee Lauder Companies",
+    "excluded": false
+  },
+  {
+    "at2015": "EMC",
+    "ticker": "EMC",
+    "company": "EMC Corporation",
+    "excluded": false
+  },
+  {
+    "at2015": "EMN",
+    "ticker": "EMN",
+    "company": "Eastman Chemical Co.",
+    "excluded": false
+  },
+  {
+    "at2015": "EMR",
+    "ticker": "EMR",
+    "company": "Emerson Electric",
+    "excluded": false
+  },
+  {
+    "at2015": "ENDP",
+    "ticker": "ENDP",
+    "company": "Endo International",
+    "excluded": false
+  },
+  {
+    "at2015": "EOG",
+    "ticker": "EOG",
+    "company": "EOG Resources",
+    "excluded": false
+  },
+  {
+    "at2015": "EQIX",
+    "ticker": "EQIX",
+    "company": "Equinix",
+    "excluded": false
+  },
+  {
+    "at2015": "EQR",
+    "ticker": "EQR",
+    "company": "Equity Residential",
+    "excluded": false
+  },
+  {
+    "at2015": "EQT",
+    "ticker": "EQT",
+    "company": "EQT Corporation",
+    "excluded": false
+  },
+  {
+    "at2015": "ES",
+    "ticker": "ES",
+    "company": "Eversource Energy",
+    "excluded": false
+  },
+  {
+    "at2015": "ESRX",
+    "ticker": "ESRX",
+    "company": "Express Scripts",
+    "excluded": false
+  },
+  {
+    "at2015": "ESS",
+    "ticker": "ESS",
+    "company": "Essex Property Trust",
+    "excluded": false
+  },
+  {
+    "at2015": "ESV",
+    "ticker": "ESV",
+    "company": "Ensco",
+    "excluded": false
+  },
+  {
+    "at2015": "ETFC",
+    "ticker": "ETFC",
+    "company": "E*TRADE Financial",
+    "excluded": false
+  },
+  {
+    "at2015": "ETN",
+    "ticker": "ETN",
+    "company": "Eaton Corporation",
+    "excluded": false
+  },
+  {
+    "at2015": "ETR",
+    "ticker": "ETR",
+    "company": "Entergy",
+    "excluded": false
+  },
+  {
+    "at2015": "EW",
+    "ticker": "EW",
+    "company": "Edwards Lifesciences",
+    "excluded": false
+  },
+  {
+    "at2015": "EXC",
+    "ticker": "EXC",
+    "company": "Exelon",
+    "excluded": false
+  },
+  {
+    "at2015": "EXPD",
+    "ticker": "EXPD",
+    "company": "Expeditors International",
+    "excluded": false
+  },
+  {
+    "at2015": "EXPE",
+    "ticker": "EXPE",
+    "company": "Expedia",
+    "excluded": false
+  },
+  {
+    "at2015": "F",
+    "ticker": "F",
+    "company": "Ford Motor Company",
+    "excluded": false
+  },
+  {
+    "at2015": "FAST",
+    "ticker": "FAST",
+    "company": "Fastenal",
+    "excluded": false
+  },
+  {
+    "at2015": "FB",
+    "ticker": "META",
+    "company": "Facebook",
+    "excluded": false
+  },
+  {
+    "at2015": "FCX",
+    "ticker": "FCX",
+    "company": "Freeport-McMoRan",
+    "excluded": false
+  },
+  {
+    "at2015": "FDX",
+    "ticker": "FDX",
+    "company": "FedEx",
+    "excluded": false
+  },
+  {
+    "at2015": "FE",
+    "ticker": "FE",
+    "company": "FirstEnergy",
+    "excluded": false
+  },
+  {
+    "at2015": "FFIV",
+    "ticker": "FFIV",
+    "company": "F5 Networks",
+    "excluded": false
+  },
+  {
+    "at2015": "FIS",
+    "ticker": "FIS",
+    "company": "Fidelity National Information Services",
+    "excluded": false
+  },
+  {
+    "at2015": "FISV",
+    "ticker": "FISV",
+    "company": "Fiserv",
+    "excluded": false
+  },
+  {
+    "at2015": "FITB",
+    "ticker": "FITB",
+    "company": "Fifth Third Bancorp",
+    "excluded": false
+  },
+  {
+    "at2015": "FLIR",
+    "ticker": "FLIR",
+    "company": "FLIR Systems",
+    "excluded": false
+  },
+  {
+    "at2015": "FLR",
+    "ticker": "FLR",
+    "company": "Fluor",
+    "excluded": false
+  },
+  {
+    "at2015": "FLS",
+    "ticker": "FLS",
+    "company": "Flowserve",
+    "excluded": false
+  },
+  {
+    "at2015": "FMC",
+    "ticker": "FMC",
+    "company": "FMC Corporation",
+    "excluded": false
+  },
+  {
+    "at2015": "FOSL",
+    "ticker": "FOSL",
+    "company": "Fossil",
+    "excluded": false
+  },
+  {
+    "at2015": "FOX",
+    "ticker": "FOX",
+    "company": "Twenty-First Century Fox (Class B)",
+    "excluded": true
+  },
+  {
+    "at2015": "FOXA",
+    "ticker": "FOXA",
+    "company": "Twenty-First Century Fox",
+    "excluded": true
+  },
+  {
+    "at2015": "FSLR",
+    "ticker": "FSLR",
+    "company": "First Solar",
+    "excluded": false
+  },
+  {
+    "at2015": "FTI",
+    "ticker": "FTI",
+    "company": "FMC Technologies",
+    "excluded": false
+  },
+  {
+    "at2015": "FTR",
+    "ticker": "FTR",
+    "company": "Frontier Communications",
+    "excluded": false
+  },
+  {
+    "at2015": "GAS",
+    "ticker": "GAS",
+    "company": "AGL Resources",
+    "excluded": true
+  },
+  {
+    "at2015": "GD",
+    "ticker": "GD",
+    "company": "General Dynamics",
+    "excluded": false
+  },
+  {
+    "at2015": "GE",
+    "ticker": "GE",
+    "company": "GE Aerospace",
+    "excluded": false
+  },
+  {
+    "at2015": "GGP",
+    "ticker": "GGP",
+    "company": "General Growth Properties",
+    "excluded": false
+  },
+  {
+    "at2015": "GILD",
+    "ticker": "GILD",
+    "company": "Gilead Sciences",
+    "excluded": false
+  },
+  {
+    "at2015": "GIS",
+    "ticker": "GIS",
+    "company": "General Mills",
+    "excluded": false
+  },
+  {
+    "at2015": "GLW",
+    "ticker": "GLW",
+    "company": "Corning Inc.",
+    "excluded": false
+  },
+  {
+    "at2015": "GM",
+    "ticker": "GM",
+    "company": "General Motors",
+    "excluded": false
+  },
+  {
+    "at2015": "GMCR",
+    "ticker": "GMCR",
+    "company": "Keurig Green Mountain",
+    "excluded": false
+  },
+  {
+    "at2015": "GME",
+    "ticker": "GME",
+    "company": "GameStop",
+    "excluded": false
+  },
+  {
+    "at2015": "GOOG",
+    "ticker": "GOOG",
+    "company": "Google",
+    "excluded": false
+  },
+  {
+    "at2015": "GOOGL",
+    "ticker": "GOOGL",
+    "company": "Google (Class A)",
+    "excluded": false
+  },
+  {
+    "at2015": "GPC",
+    "ticker": "GPC",
+    "company": "Genuine Parts Company",
+    "excluded": false
+  },
+  {
+    "at2015": "GPS",
+    "ticker": "GPS",
+    "company": "Gap",
+    "excluded": false
+  },
+  {
+    "at2015": "GRMN",
+    "ticker": "GRMN",
+    "company": "Garmin",
+    "excluded": false
+  },
+  {
+    "at2015": "GS",
+    "ticker": "GS",
+    "company": "Goldman Sachs Group",
+    "excluded": false
+  },
+  {
+    "at2015": "GT",
+    "ticker": "GT",
+    "company": "The Goodyear Tire & Rubber Company",
+    "excluded": false
+  },
+  {
+    "at2015": "GWW",
+    "ticker": "GWW",
+    "company": "W. W. Grainger",
+    "excluded": false
+  },
+  {
+    "at2015": "HAL",
+    "ticker": "HAL",
+    "company": "Halliburton",
+    "excluded": false
+  },
+  {
+    "at2015": "HAR",
+    "ticker": "HAR",
+    "company": "Harman International Industries",
+    "excluded": false
+  },
+  {
+    "at2015": "HAS",
+    "ticker": "HAS",
+    "company": "Hasbro",
+    "excluded": false
+  },
+  {
+    "at2015": "HBAN",
+    "ticker": "HBAN",
+    "company": "Huntington Bancshares",
+    "excluded": false
+  },
+  {
+    "at2015": "HBI",
+    "ticker": "HBI",
+    "company": "Hanesbrands",
+    "excluded": false
+  },
+  {
+    "at2015": "HCA",
+    "ticker": "HCA",
+    "company": "HCA Holdings",
+    "excluded": false
+  },
+  {
+    "at2015": "HCN",
+    "ticker": "WELL",
+    "company": "Health Care REIT",
+    "excluded": false
+  },
+  {
+    "at2015": "HCP",
+    "ticker": "DOC",
+    "company": "HCP Inc.",
+    "excluded": false
+  },
+  {
+    "at2015": "HD",
+    "ticker": "HD",
+    "company": "Home Depot (The)",
+    "excluded": false
+  },
+  {
+    "at2015": "HES",
+    "ticker": "HES",
+    "company": "Hess Corporation",
+    "excluded": false
+  },
+  {
+    "at2015": "HIG",
+    "ticker": "HIG",
+    "company": "Hartford (The)",
+    "excluded": false
+  },
+  {
+    "at2015": "HOG",
+    "ticker": "HOG",
+    "company": "Harley-Davidson",
+    "excluded": false
+  },
+  {
+    "at2015": "HON",
+    "ticker": "HON",
+    "company": "Honeywell Technologies",
+    "excluded": false
+  },
+  {
+    "at2015": "HOT",
+    "ticker": "HOT",
+    "company": "Starwood Hotels & Resorts",
+    "excluded": true
+  },
+  {
+    "at2015": "HP",
+    "ticker": "HP",
+    "company": "Helmerich & Payne",
+    "excluded": false
+  },
+  {
+    "at2015": "HPE",
+    "ticker": "HPE",
+    "company": "Hewlett Packard Enterprise",
+    "excluded": false
+  },
+  {
+    "at2015": "HPQ",
+    "ticker": "HPQ",
+    "company": "Hewlett-Packard",
+    "excluded": false
+  },
+  {
+    "at2015": "HRB",
+    "ticker": "HRB",
+    "company": "H&R Block",
+    "excluded": false
+  },
+  {
+    "at2015": "HRL",
+    "ticker": "HRL",
+    "company": "Hormel Foods",
+    "excluded": false
+  },
+  {
+    "at2015": "HRS",
+    "ticker": "LHX",
+    "company": "Harris Corporation",
+    "excluded": false
+  },
+  {
+    "at2015": "HSIC",
+    "ticker": "HSIC",
+    "company": "Henry Schein",
+    "excluded": false
+  },
+  {
+    "at2015": "HST",
+    "ticker": "HST",
+    "company": "Host Hotels & Resorts",
+    "excluded": false
+  },
+  {
+    "at2015": "HSY",
+    "ticker": "HSY",
+    "company": "Hershey Company (The)",
+    "excluded": false
+  },
+  {
+    "at2015": "HUM",
+    "ticker": "HUM",
+    "company": "Humana",
+    "excluded": false
+  },
+  {
+    "at2015": "IBM",
+    "ticker": "IBM",
+    "company": "IBM",
+    "excluded": false
+  },
+  {
+    "at2015": "ICE",
+    "ticker": "ICE",
+    "company": "IntercontinentalExchange",
+    "excluded": false
+  },
+  {
+    "at2015": "IFF",
+    "ticker": "IFF",
+    "company": "International Flavors & Fragrances",
+    "excluded": false
+  },
+  {
+    "at2015": "ILMN",
+    "ticker": "ILMN",
+    "company": "Illumina",
+    "excluded": false
+  },
+  {
+    "at2015": "INTC",
+    "ticker": "INTC",
+    "company": "Intel",
+    "excluded": false
+  },
+  {
+    "at2015": "INTU",
+    "ticker": "INTU",
+    "company": "Intuit",
+    "excluded": false
+  },
+  {
+    "at2015": "IP",
+    "ticker": "IP",
+    "company": "International Paper",
+    "excluded": false
+  },
+  {
+    "at2015": "IPG",
+    "ticker": "IPG",
+    "company": "Interpublic Group",
+    "excluded": false
+  },
+  {
+    "at2015": "IR",
+    "ticker": "IR",
+    "company": "Ingersoll-Rand",
+    "excluded": true
+  },
+  {
+    "at2015": "IRM",
+    "ticker": "IRM",
+    "company": "Iron Mountain",
+    "excluded": false
+  },
+  {
+    "at2015": "ISRG",
+    "ticker": "ISRG",
+    "company": "Intuitive Surgical",
+    "excluded": false
+  },
+  {
+    "at2015": "ITW",
+    "ticker": "ITW",
+    "company": "Illinois Tool Works",
+    "excluded": false
+  },
+  {
+    "at2015": "IVZ",
+    "ticker": "IVZ",
+    "company": "Invesco",
+    "excluded": false
+  },
+  {
+    "at2015": "JBHT",
+    "ticker": "JBHT",
+    "company": "J.B. Hunt Transport Services",
+    "excluded": false
+  },
+  {
+    "at2015": "JCI",
+    "ticker": "JCI",
+    "company": "Johnson Controls",
+    "excluded": false
+  },
+  {
+    "at2015": "JEC",
+    "ticker": "J",
+    "company": "Jacobs Engineering Group",
+    "excluded": false
+  },
+  {
+    "at2015": "JNJ",
+    "ticker": "JNJ",
+    "company": "Johnson & Johnson",
+    "excluded": false
+  },
+  {
+    "at2015": "JNPR",
+    "ticker": "JNPR",
+    "company": "Juniper Networks",
+    "excluded": false
+  },
+  {
+    "at2015": "JPM",
+    "ticker": "JPM",
+    "company": "JPMorgan Chase",
+    "excluded": false
+  },
+  {
+    "at2015": "JWN",
+    "ticker": "JWN",
+    "company": "Nordstrom",
+    "excluded": false
+  },
+  {
+    "at2015": "K",
+    "ticker": "K",
+    "company": "Kellanova",
+    "excluded": false
+  },
+  {
+    "at2015": "KEY",
+    "ticker": "KEY",
+    "company": "KeyCorp",
+    "excluded": false
+  },
+  {
+    "at2015": "KHC",
+    "ticker": "KHC",
+    "company": "Kraft Heinz",
+    "excluded": false
+  },
+  {
+    "at2015": "KIM",
+    "ticker": "KIM",
+    "company": "Kimco Realty",
+    "excluded": false
+  },
+  {
+    "at2015": "KLAC",
+    "ticker": "KLAC",
+    "company": "KLA-Tencor",
+    "excluded": false
+  },
+  {
+    "at2015": "KMB",
+    "ticker": "KMB",
+    "company": "Kimberly-Clark",
+    "excluded": false
+  },
+  {
+    "at2015": "KMI",
+    "ticker": "KMI",
+    "company": "Kinder Morgan",
+    "excluded": false
+  },
+  {
+    "at2015": "KMX",
+    "ticker": "KMX",
+    "company": "CarMax",
+    "excluded": false
+  },
+  {
+    "at2015": "KO",
+    "ticker": "KO",
+    "company": "Coca-Cola Company (The)",
+    "excluded": false
+  },
+  {
+    "at2015": "KORS",
+    "ticker": "CPRI",
+    "company": "Michael Kors",
+    "excluded": false
+  },
+  {
+    "at2015": "KR",
+    "ticker": "KR",
+    "company": "Kroger",
+    "excluded": false
+  },
+  {
+    "at2015": "KSS",
+    "ticker": "KSS",
+    "company": "Kohl's",
+    "excluded": false
+  },
+  {
+    "at2015": "KSU",
+    "ticker": "KSU",
+    "company": "Kansas City Southern",
+    "excluded": false
+  },
+  {
+    "at2015": "L",
+    "ticker": "L",
+    "company": "Loews Corporation",
+    "excluded": false
+  },
+  {
+    "at2015": "LB",
+    "ticker": "BBWI",
+    "company": "L Brands",
+    "excluded": false
+  },
+  {
+    "at2015": "LEG",
+    "ticker": "LEG",
+    "company": "Leggett & Platt",
+    "excluded": false
+  },
+  {
+    "at2015": "LEN",
+    "ticker": "LEN",
+    "company": "Lennar",
+    "excluded": false
+  },
+  {
+    "at2015": "LH",
+    "ticker": "LH",
+    "company": "Laboratory Corp. of America",
+    "excluded": false
+  },
+  {
+    "at2015": "LLL",
+    "ticker": "LLL",
+    "company": "L-3 Communications",
+    "excluded": false
+  },
+  {
+    "at2015": "LLTC",
+    "ticker": "LLTC",
+    "company": "Linear Technology",
+    "excluded": false
+  },
+  {
+    "at2015": "LLY",
+    "ticker": "LLY",
+    "company": "Lilly (Eli)",
+    "excluded": false
+  },
+  {
+    "at2015": "LM",
+    "ticker": "LM",
+    "company": "Legg Mason",
+    "excluded": false
+  },
+  {
+    "at2015": "LMT",
+    "ticker": "LMT",
+    "company": "Lockheed Martin",
+    "excluded": false
+  },
+  {
+    "at2015": "LNC",
+    "ticker": "LNC",
+    "company": "Lincoln National Corporation",
+    "excluded": false
+  },
+  {
+    "at2015": "LOW",
+    "ticker": "LOW",
+    "company": "Lowe's",
+    "excluded": false
+  },
+  {
+    "at2015": "LRCX",
+    "ticker": "LRCX",
+    "company": "Lam Research",
+    "excluded": false
+  },
+  {
+    "at2015": "LUK",
+    "ticker": "JEF",
+    "company": "Leucadia National",
+    "excluded": false
+  },
+  {
+    "at2015": "LUV",
+    "ticker": "LUV",
+    "company": "Southwest Airlines",
+    "excluded": false
+  },
+  {
+    "at2015": "LVLT",
+    "ticker": "LVLT",
+    "company": "Level 3 Communications",
+    "excluded": false
+  },
+  {
+    "at2015": "LYB",
+    "ticker": "LYB",
+    "company": "LyondellBasell Industries",
+    "excluded": false
+  },
+  {
+    "at2015": "M",
+    "ticker": "M",
+    "company": "Macy's",
+    "excluded": false
+  },
+  {
+    "at2015": "MA",
+    "ticker": "MA",
+    "company": "Mastercard",
+    "excluded": false
+  },
+  {
+    "at2015": "MAC",
+    "ticker": "MAC",
+    "company": "Macerich",
+    "excluded": false
+  },
+  {
+    "at2015": "MAR",
+    "ticker": "MAR",
+    "company": "Marriott International",
+    "excluded": false
+  },
+  {
+    "at2015": "MAS",
+    "ticker": "MAS",
+    "company": "Masco",
+    "excluded": false
+  },
+  {
+    "at2015": "MAT",
+    "ticker": "MAT",
+    "company": "Mattel",
+    "excluded": false
+  },
+  {
+    "at2015": "MCD",
+    "ticker": "MCD",
+    "company": "McDonald's",
+    "excluded": false
+  },
+  {
+    "at2015": "MCHP",
+    "ticker": "MCHP",
+    "company": "Microchip Technology",
+    "excluded": false
+  },
+  {
+    "at2015": "MCK",
+    "ticker": "MCK",
+    "company": "McKesson HBOC",
+    "excluded": false
+  },
+  {
+    "at2015": "MCO",
+    "ticker": "MCO",
+    "company": "Moody's",
+    "excluded": false
+  },
+  {
+    "at2015": "MDLZ",
+    "ticker": "MDLZ",
+    "company": "Mondelez International",
+    "excluded": false
+  },
+  {
+    "at2015": "MDT",
+    "ticker": "MDT",
+    "company": "Medtronic",
+    "excluded": false
+  },
+  {
+    "at2015": "MET",
+    "ticker": "MET",
+    "company": "MetLife",
+    "excluded": false
+  },
+  {
+    "at2015": "MHFI",
+    "ticker": "SPGI",
+    "company": "McGraw Hill Financial",
+    "excluded": false
+  },
+  {
+    "at2015": "MHK",
+    "ticker": "MHK",
+    "company": "Mohawk Industries",
+    "excluded": false
+  },
+  {
+    "at2015": "MJN",
+    "ticker": "MJN",
+    "company": "Mead Johnson Nutrition",
+    "excluded": false
+  },
+  {
+    "at2015": "MKC",
+    "ticker": "MKC",
+    "company": "McCormick & Company",
+    "excluded": false
+  },
+  {
+    "at2015": "MLM",
+    "ticker": "MLM",
+    "company": "Martin Marietta Materials",
+    "excluded": false
+  },
+  {
+    "at2015": "MMC",
+    "ticker": "MMC",
+    "company": "Marsh McLennan",
+    "excluded": false
+  },
+  {
+    "at2015": "MMM",
+    "ticker": "MMM",
+    "company": "3M",
+    "excluded": false
+  },
+  {
+    "at2015": "MNK",
+    "ticker": "MNK",
+    "company": "Mallinckrodt",
+    "excluded": false
+  },
+  {
+    "at2015": "MNST",
+    "ticker": "MNST",
+    "company": "Monster Beverage",
+    "excluded": false
+  },
+  {
+    "at2015": "MO",
+    "ticker": "MO",
+    "company": "Altria",
+    "excluded": false
+  },
+  {
+    "at2015": "MON",
+    "ticker": "MON",
+    "company": "Monsanto",
+    "excluded": true
+  },
+  {
+    "at2015": "MOS",
+    "ticker": "MOS",
+    "company": "The Mosaic Company",
+    "excluded": false
+  },
+  {
+    "at2015": "MPC",
+    "ticker": "MPC",
+    "company": "Marathon Petroleum",
+    "excluded": false
+  },
+  {
+    "at2015": "MRK",
+    "ticker": "MRK",
+    "company": "Merck & Co.",
+    "excluded": false
+  },
+  {
+    "at2015": "MRO",
+    "ticker": "MRO",
+    "company": "Marathon Oil",
+    "excluded": false
+  },
+  {
+    "at2015": "MS",
+    "ticker": "MS",
+    "company": "Morgan Stanley",
+    "excluded": false
+  },
+  {
+    "at2015": "MSFT",
+    "ticker": "MSFT",
+    "company": "Microsoft",
+    "excluded": false
+  },
+  {
+    "at2015": "MSI",
+    "ticker": "MSI",
+    "company": "Motorola Solutions",
+    "excluded": false
+  },
+  {
+    "at2015": "MTB",
+    "ticker": "MTB",
+    "company": "M&T Bank",
+    "excluded": false
+  },
+  {
+    "at2015": "MU",
+    "ticker": "MU",
+    "company": "Micron Technology",
+    "excluded": false
+  },
+  {
+    "at2015": "MUR",
+    "ticker": "MUR",
+    "company": "Murphy Oil",
+    "excluded": false
+  },
+  {
+    "at2015": "MYL",
+    "ticker": "MYL",
+    "company": "Mylan Laboratories",
+    "excluded": false
+  },
+  {
+    "at2015": "NAVI",
+    "ticker": "NAVI",
+    "company": "Navient",
+    "excluded": false
+  },
+  {
+    "at2015": "NBL",
+    "ticker": "NBL",
+    "company": "Noble Energy",
+    "excluded": false
+  },
+  {
+    "at2015": "NDAQ",
+    "ticker": "NDAQ",
+    "company": "Nasdaq OMX Group",
+    "excluded": false
+  },
+  {
+    "at2015": "NEE",
+    "ticker": "NEE",
+    "company": "NextEra Energy",
+    "excluded": false
+  },
+  {
+    "at2015": "NEM",
+    "ticker": "NEM",
+    "company": "Newmont",
+    "excluded": false
+  },
+  {
+    "at2015": "NFLX",
+    "ticker": "NFLX",
+    "company": "Netflix",
+    "excluded": false
+  },
+  {
+    "at2015": "NFX",
+    "ticker": "NFX",
+    "company": "Newfield Exploration",
+    "excluded": false
+  },
+  {
+    "at2015": "NI",
+    "ticker": "NI",
+    "company": "NiSource",
+    "excluded": false
+  },
+  {
+    "at2015": "NKE",
+    "ticker": "NKE",
+    "company": "Nike, Inc.",
+    "excluded": false
+  },
+  {
+    "at2015": "NLSN",
+    "ticker": "NLSN",
+    "company": "Nielsen Holdings",
+    "excluded": false
+  },
+  {
+    "at2015": "NOC",
+    "ticker": "NOC",
+    "company": "Northrop Grumman",
+    "excluded": false
+  },
+  {
+    "at2015": "NOV",
+    "ticker": "NOV",
+    "company": "National Oilwell Varco",
+    "excluded": false
+  },
+  {
+    "at2015": "NRG",
+    "ticker": "NRG",
+    "company": "NRG Energy",
+    "excluded": false
+  },
+  {
+    "at2015": "NSC",
+    "ticker": "NSC",
+    "company": "Norfolk Southern",
+    "excluded": false
+  },
+  {
+    "at2015": "NTAP",
+    "ticker": "NTAP",
+    "company": "Network Appliance",
+    "excluded": false
+  },
+  {
+    "at2015": "NTRS",
+    "ticker": "NTRS",
+    "company": "Northern Trust",
+    "excluded": false
+  },
+  {
+    "at2015": "NUE",
+    "ticker": "NUE",
+    "company": "Nucor",
+    "excluded": false
+  },
+  {
+    "at2015": "NVDA",
+    "ticker": "NVDA",
+    "company": "Nvidia",
+    "excluded": false
+  },
+  {
+    "at2015": "NWL",
+    "ticker": "NWL",
+    "company": "Newell Brands",
+    "excluded": false
+  },
+  {
+    "at2015": "NWS",
+    "ticker": "NWS",
+    "company": "News Corp (Class B)",
+    "excluded": false
+  },
+  {
+    "at2015": "NWSA",
+    "ticker": "NWSA",
+    "company": "News Corporation",
+    "excluded": false
+  },
+  {
+    "at2015": "O",
+    "ticker": "O",
+    "company": "Realty Income",
+    "excluded": false
+  },
+  {
+    "at2015": "OI",
+    "ticker": "OI",
+    "company": "Owens-Illinois",
+    "excluded": false
+  },
+  {
+    "at2015": "OKE",
+    "ticker": "OKE",
+    "company": "ONEOK",
+    "excluded": false
+  },
+  {
+    "at2015": "OMC",
+    "ticker": "OMC",
+    "company": "Omnicom Group",
+    "excluded": false
+  },
+  {
+    "at2015": "ORCL",
+    "ticker": "ORCL",
+    "company": "Oracle Corporation",
+    "excluded": false
+  },
+  {
+    "at2015": "ORLY",
+    "ticker": "ORLY",
+    "company": "O'Reilly Automotive",
+    "excluded": false
+  },
+  {
+    "at2015": "OXY",
+    "ticker": "OXY",
+    "company": "Occidental Petroleum",
+    "excluded": false
+  },
+  {
+    "at2015": "PAYX",
+    "ticker": "PAYX",
+    "company": "Paychex",
+    "excluded": false
+  },
+  {
+    "at2015": "PBCT",
+    "ticker": "PBCT",
+    "company": "People's United Financial",
+    "excluded": false
+  },
+  {
+    "at2015": "PBI",
+    "ticker": "PBI",
+    "company": "Pitney Bowes",
+    "excluded": false
+  },
+  {
+    "at2015": "PCAR",
+    "ticker": "PCAR",
+    "company": "Paccar",
+    "excluded": false
+  },
+  {
+    "at2015": "PCG",
+    "ticker": "PCG",
+    "company": "Pacific Gas & Electric Company",
+    "excluded": false
+  },
+  {
+    "at2015": "PCL",
+    "ticker": "PCL",
+    "company": "Plum Creek Timber",
+    "excluded": false
+  },
+  {
+    "at2015": "PCLN",
+    "ticker": "BKNG",
+    "company": "Priceline.com",
+    "excluded": false
+  },
+  {
+    "at2015": "PCP",
+    "ticker": "PCP",
+    "company": "Precision Castparts",
+    "excluded": false
+  },
+  {
+    "at2015": "PDCO",
+    "ticker": "PDCO",
+    "company": "Patterson Companies",
+    "excluded": false
+  },
+  {
+    "at2015": "PEG",
+    "ticker": "PEG",
+    "company": "Public Service Enterprise Group",
+    "excluded": false
+  },
+  {
+    "at2015": "PEP",
+    "ticker": "PEP",
+    "company": "PepsiCo",
+    "excluded": false
+  },
+  {
+    "at2015": "PFE",
+    "ticker": "PFE",
+    "company": "Pfizer",
+    "excluded": false
+  },
+  {
+    "at2015": "PFG",
+    "ticker": "PFG",
+    "company": "Principal Financial Group",
+    "excluded": false
+  },
+  {
+    "at2015": "PG",
+    "ticker": "PG",
+    "company": "Procter & Gamble",
+    "excluded": false
+  },
+  {
+    "at2015": "PGR",
+    "ticker": "PGR",
+    "company": "Progressive Corporation",
+    "excluded": false
+  },
+  {
+    "at2015": "PH",
+    "ticker": "PH",
+    "company": "Parker Hannifin",
+    "excluded": false
+  },
+  {
+    "at2015": "PHM",
+    "ticker": "PHM",
+    "company": "PulteGroup",
+    "excluded": false
+  },
+  {
+    "at2015": "PKI",
+    "ticker": "RVTY",
+    "company": "PerkinElmer",
+    "excluded": false
+  },
+  {
+    "at2015": "PLD",
+    "ticker": "PLD",
+    "company": "ProLogis",
+    "excluded": false
+  },
+  {
+    "at2015": "PM",
+    "ticker": "PM",
+    "company": "Philip Morris International",
+    "excluded": false
+  },
+  {
+    "at2015": "PNC",
+    "ticker": "PNC",
+    "company": "PNC Financial Services",
+    "excluded": false
+  },
+  {
+    "at2015": "PNR",
+    "ticker": "PNR",
+    "company": "Pentair",
+    "excluded": false
+  },
+  {
+    "at2015": "PNW",
+    "ticker": "PNW",
+    "company": "Pinnacle West Capital",
+    "excluded": false
+  },
+  {
+    "at2015": "POM",
+    "ticker": "POM",
+    "company": "Pepco Holdings",
+    "excluded": false
+  },
+  {
+    "at2015": "PPG",
+    "ticker": "PPG",
+    "company": "PPG Industries",
+    "excluded": false
+  },
+  {
+    "at2015": "PPL",
+    "ticker": "PPL",
+    "company": "PPL Corporation",
+    "excluded": false
+  },
+  {
+    "at2015": "PRGO",
+    "ticker": "PRGO",
+    "company": "Perrigo",
+    "excluded": false
+  },
+  {
+    "at2015": "PRU",
+    "ticker": "PRU",
+    "company": "Prudential Financial",
+    "excluded": false
+  },
+  {
+    "at2015": "PSA",
+    "ticker": "PSA",
+    "company": "Public Storage",
+    "excluded": false
+  },
+  {
+    "at2015": "PSX",
+    "ticker": "PSX",
+    "company": "Phillips 66",
+    "excluded": false
+  },
+  {
+    "at2015": "PVH",
+    "ticker": "PVH",
+    "company": "PVH",
+    "excluded": false
+  },
+  {
+    "at2015": "PWR",
+    "ticker": "PWR",
+    "company": "Quanta Services",
+    "excluded": false
+  },
+  {
+    "at2015": "PX",
+    "ticker": "PX",
+    "company": "Praxair",
+    "excluded": true
+  },
+  {
+    "at2015": "PXD",
+    "ticker": "PXD",
+    "company": "Pioneer Natural Resources",
+    "excluded": false
+  },
+  {
+    "at2015": "PYPL",
+    "ticker": "PYPL",
+    "company": "PayPal Holdings",
+    "excluded": false
+  },
+  {
+    "at2015": "QCOM",
+    "ticker": "QCOM",
+    "company": "Qualcomm",
+    "excluded": false
+  },
+  {
+    "at2015": "QRVO",
+    "ticker": "QRVO",
+    "company": "Qorvo",
+    "excluded": false
+  },
+  {
+    "at2015": "R",
+    "ticker": "R",
+    "company": "Ryder System",
+    "excluded": false
+  },
+  {
+    "at2015": "RAI",
+    "ticker": "RAI",
+    "company": "Reynolds American",
+    "excluded": false
+  },
+  {
+    "at2015": "RCL",
+    "ticker": "RCL",
+    "company": "Royal Caribbean Cruises",
+    "excluded": false
+  },
+  {
+    "at2015": "REGN",
+    "ticker": "REGN",
+    "company": "Regeneron Pharmaceuticals",
+    "excluded": false
+  },
+  {
+    "at2015": "RF",
+    "ticker": "RF",
+    "company": "Regions Financial",
+    "excluded": false
+  },
+  {
+    "at2015": "RHI",
+    "ticker": "RHI",
+    "company": "Robert Half International",
+    "excluded": false
+  },
+  {
+    "at2015": "RHT",
+    "ticker": "RHT",
+    "company": "Red Hat",
+    "excluded": false
+  },
+  {
+    "at2015": "RIG",
+    "ticker": "RIG",
+    "company": "Transocean",
+    "excluded": false
+  },
+  {
+    "at2015": "RL",
+    "ticker": "RL",
+    "company": "Polo Ralph Lauren",
+    "excluded": false
+  },
+  {
+    "at2015": "ROK",
+    "ticker": "ROK",
+    "company": "Rockwell Automation",
+    "excluded": false
+  },
+  {
+    "at2015": "ROP",
+    "ticker": "ROP",
+    "company": "Roper Industries",
+    "excluded": false
+  },
+  {
+    "at2015": "ROST",
+    "ticker": "ROST",
+    "company": "Ross Stores",
+    "excluded": false
+  },
+  {
+    "at2015": "RRC",
+    "ticker": "RRC",
+    "company": "Range Resources",
+    "excluded": false
+  },
+  {
+    "at2015": "RSG",
+    "ticker": "RSG",
+    "company": "Republic Services",
+    "excluded": false
+  },
+  {
+    "at2015": "RTN",
+    "ticker": "RTN",
+    "company": "Raytheon Company",
+    "excluded": true
+  },
+  {
+    "at2015": "SBUX",
+    "ticker": "SBUX",
+    "company": "Starbucks",
+    "excluded": false
+  },
+  {
+    "at2015": "SCG",
+    "ticker": "SCG",
+    "company": "SCANA",
+    "excluded": false
+  },
+  {
+    "at2015": "SCHW",
+    "ticker": "SCHW",
+    "company": "The Charles Schwab Corporation",
+    "excluded": false
+  },
+  {
+    "at2015": "SE",
+    "ticker": "SE",
+    "company": "Spectra Energy",
+    "excluded": true
+  },
+  {
+    "at2015": "SEE",
+    "ticker": "SEE",
+    "company": "Sealed Air",
+    "excluded": false
+  },
+  {
+    "at2015": "SHW",
+    "ticker": "SHW",
+    "company": "Sherwin-Williams",
+    "excluded": false
+  },
+  {
+    "at2015": "SIG",
+    "ticker": "SIG",
+    "company": "Signet Jewelers",
+    "excluded": false
+  },
+  {
+    "at2015": "SJM",
+    "ticker": "SJM",
+    "company": "The J.M. Smucker Company",
+    "excluded": false
+  },
+  {
+    "at2015": "SLB",
+    "ticker": "SLB",
+    "company": "Schlumberger",
+    "excluded": false
+  },
+  {
+    "at2015": "SLG",
+    "ticker": "SLG",
+    "company": "SL Green Realty",
+    "excluded": false
+  },
+  {
+    "at2015": "SNA",
+    "ticker": "SNA",
+    "company": "Snap-on",
+    "excluded": false
+  },
+  {
+    "at2015": "SNDK",
+    "ticker": "SNDK",
+    "company": "SanDisk",
+    "excluded": true
+  },
+  {
+    "at2015": "SNI",
+    "ticker": "SNI",
+    "company": "Scripps Networks Interactive",
+    "excluded": false
+  },
+  {
+    "at2015": "SO",
+    "ticker": "SO",
+    "company": "Southern Company",
+    "excluded": false
+  },
+  {
+    "at2015": "SPG",
+    "ticker": "SPG",
+    "company": "Simon Property Group",
+    "excluded": false
+  },
+  {
+    "at2015": "SPLS",
+    "ticker": "SPLS",
+    "company": "Staples",
+    "excluded": false
+  },
+  {
+    "at2015": "SRCL",
+    "ticker": "SRCL",
+    "company": "Stericycle",
+    "excluded": false
+  },
+  {
+    "at2015": "SRE",
+    "ticker": "SRE",
+    "company": "Sempra Energy",
+    "excluded": false
+  },
+  {
+    "at2015": "STI",
+    "ticker": "STI",
+    "company": "SunTrust Banks",
+    "excluded": true
+  },
+  {
+    "at2015": "STJ",
+    "ticker": "STJ",
+    "company": "St. Jude Medical",
+    "excluded": false
+  },
+  {
+    "at2015": "STT",
+    "ticker": "STT",
+    "company": "State Street",
+    "excluded": false
+  },
+  {
+    "at2015": "STX",
+    "ticker": "STX",
+    "company": "Seagate Technology",
+    "excluded": false
+  },
+  {
+    "at2015": "STZ",
+    "ticker": "STZ",
+    "company": "Constellation Brands",
+    "excluded": false
+  },
+  {
+    "at2015": "SWK",
+    "ticker": "SWK",
+    "company": "Stanley Black & Decker",
+    "excluded": false
+  },
+  {
+    "at2015": "SWKS",
+    "ticker": "SWKS",
+    "company": "Skyworks Solutions",
+    "excluded": false
+  },
+  {
+    "at2015": "SWN",
+    "ticker": "SWN",
+    "company": "Southwestern Energy",
+    "excluded": false
+  },
+  {
+    "at2015": "SYF",
+    "ticker": "SYF",
+    "company": "Synchrony Financial",
+    "excluded": false
+  },
+  {
+    "at2015": "SYK",
+    "ticker": "SYK",
+    "company": "Stryker",
+    "excluded": false
+  },
+  {
+    "at2015": "SYMC",
+    "ticker": "GEN",
+    "company": "Symantec",
+    "excluded": false
+  },
+  {
+    "at2015": "SYY",
+    "ticker": "SYY",
+    "company": "Sysco",
+    "excluded": false
+  },
+  {
+    "at2015": "T",
+    "ticker": "T",
+    "company": "AT&T Inc.",
+    "excluded": false
+  },
+  {
+    "at2015": "TAP",
+    "ticker": "TAP",
+    "company": "Molson Coors Brewing Company",
+    "excluded": false
+  },
+  {
+    "at2015": "TDC",
+    "ticker": "TDC",
+    "company": "Teradata",
+    "excluded": false
+  },
+  {
+    "at2015": "TE",
+    "ticker": "TE",
+    "company": "TECO Energy",
+    "excluded": false
+  },
+  {
+    "at2015": "TEL",
+    "ticker": "TEL",
+    "company": "TE Connectivity",
+    "excluded": false
+  },
+  {
+    "at2015": "TGNA",
+    "ticker": "TGNA",
+    "company": "TEGNA",
+    "excluded": false
+  },
+  {
+    "at2015": "TGT",
+    "ticker": "TGT",
+    "company": "Target Corporation",
+    "excluded": false
+  },
+  {
+    "at2015": "THC",
+    "ticker": "THC",
+    "company": "Tenet Healthcare",
+    "excluded": false
+  },
+  {
+    "at2015": "TIF",
+    "ticker": "TIF",
+    "company": "Tiffany & Co.",
+    "excluded": false
+  },
+  {
+    "at2015": "TJX",
+    "ticker": "TJX",
+    "company": "TJX Companies",
+    "excluded": false
+  },
+  {
+    "at2015": "TMK",
+    "ticker": "GL",
+    "company": "Torchmark",
+    "excluded": false
+  },
+  {
+    "at2015": "TMO",
+    "ticker": "TMO",
+    "company": "Thermo Electron",
+    "excluded": false
+  },
+  {
+    "at2015": "TRIP",
+    "ticker": "TRIP",
+    "company": "TripAdvisor",
+    "excluded": false
+  },
+  {
+    "at2015": "TROW",
+    "ticker": "TROW",
+    "company": "T. Rowe Price Associates",
+    "excluded": false
+  },
+  {
+    "at2015": "TRV",
+    "ticker": "TRV",
+    "company": "The Travelers Companies",
+    "excluded": false
+  },
+  {
+    "at2015": "TSCO",
+    "ticker": "TSCO",
+    "company": "Tractor Supply",
+    "excluded": false
+  },
+  {
+    "at2015": "TSN",
+    "ticker": "TSN",
+    "company": "Tyson Foods",
+    "excluded": false
+  },
+  {
+    "at2015": "TSO",
+    "ticker": "TSO",
+    "company": "Tesoro",
+    "excluded": false
+  },
+  {
+    "at2015": "TSS",
+    "ticker": "TSS",
+    "company": "Total System Services",
+    "excluded": false
+  },
+  {
+    "at2015": "TWC",
+    "ticker": "TWC",
+    "company": "Time Warner Cable",
+    "excluded": false
+  },
+  {
+    "at2015": "TWX",
+    "ticker": "TWX",
+    "company": "Time Warner",
+    "excluded": true
+  },
+  {
+    "at2015": "TXN",
+    "ticker": "TXN",
+    "company": "Texas Instruments",
+    "excluded": false
+  },
+  {
+    "at2015": "TXT",
+    "ticker": "TXT",
+    "company": "Textron",
+    "excluded": false
+  },
+  {
+    "at2015": "TYC",
+    "ticker": "TYC",
+    "company": "Tyco International",
+    "excluded": true
+  },
+  {
+    "at2015": "UA",
+    "ticker": "UA",
+    "company": "Under Armour",
+    "excluded": true
+  },
+  {
+    "at2015": "UAL",
+    "ticker": "UAL",
+    "company": "United Continental Holdings",
+    "excluded": false
+  },
+  {
+    "at2015": "UHS",
+    "ticker": "UHS",
+    "company": "Universal Health Services",
+    "excluded": false
+  },
+  {
+    "at2015": "UNH",
+    "ticker": "UNH",
+    "company": "UnitedHealth Group",
+    "excluded": false
+  },
+  {
+    "at2015": "UNM",
+    "ticker": "UNM",
+    "company": "Unum",
+    "excluded": false
+  },
+  {
+    "at2015": "UNP",
+    "ticker": "UNP",
+    "company": "Union Pacific Corporation",
+    "excluded": false
+  },
+  {
+    "at2015": "UPS",
+    "ticker": "UPS",
+    "company": "United Parcel Service",
+    "excluded": false
+  },
+  {
+    "at2015": "URBN",
+    "ticker": "URBN",
+    "company": "Urban Outfitters",
+    "excluded": false
+  },
+  {
+    "at2015": "URI",
+    "ticker": "URI",
+    "company": "United Rentals",
+    "excluded": false
+  },
+  {
+    "at2015": "USB",
+    "ticker": "USB",
+    "company": "U.S. Bancorp",
+    "excluded": false
+  },
+  {
+    "at2015": "UTX",
+    "ticker": "RTX",
+    "company": "United Technologies",
+    "excluded": false
+  },
+  {
+    "at2015": "V",
+    "ticker": "V",
+    "company": "Visa",
+    "excluded": false
+  },
+  {
+    "at2015": "VAR",
+    "ticker": "VAR",
+    "company": "Varian Medical Systems",
+    "excluded": false
+  },
+  {
+    "at2015": "VFC",
+    "ticker": "VFC",
+    "company": "VF Corporation",
+    "excluded": false
+  },
+  {
+    "at2015": "VIAB",
+    "ticker": "VIAB",
+    "company": "Viacom",
+    "excluded": false
+  },
+  {
+    "at2015": "VLO",
+    "ticker": "VLO",
+    "company": "Valero Energy",
+    "excluded": false
+  },
+  {
+    "at2015": "VMC",
+    "ticker": "VMC",
+    "company": "Vulcan Materials",
+    "excluded": false
+  },
+  {
+    "at2015": "VNO",
+    "ticker": "VNO",
+    "company": "Vornado Realty Trust",
+    "excluded": false
+  },
+  {
+    "at2015": "VRSK",
+    "ticker": "VRSK",
+    "company": "Verisk Analytics",
+    "excluded": false
+  },
+  {
+    "at2015": "VRSN",
+    "ticker": "VRSN",
+    "company": "VeriSign",
+    "excluded": false
+  },
+  {
+    "at2015": "VRTX",
+    "ticker": "VRTX",
+    "company": "Vertex Pharmaceuticals",
+    "excluded": false
+  },
+  {
+    "at2015": "VTR",
+    "ticker": "VTR",
+    "company": "Ventas",
+    "excluded": false
+  },
+  {
+    "at2015": "VZ",
+    "ticker": "VZ",
+    "company": "Verizon Communications",
+    "excluded": false
+  },
+  {
+    "at2015": "WAT",
+    "ticker": "WAT",
+    "company": "Waters Corporation",
+    "excluded": false
+  },
+  {
+    "at2015": "WBA",
+    "ticker": "WBA",
+    "company": "Walgreens Boots Alliance",
+    "excluded": false
+  },
+  {
+    "at2015": "WDC",
+    "ticker": "WDC",
+    "company": "Western Digital",
+    "excluded": false
+  },
+  {
+    "at2015": "WEC",
+    "ticker": "WEC",
+    "company": "Wisconsin Energy",
+    "excluded": false
+  },
+  {
+    "at2015": "WFC",
+    "ticker": "WFC",
+    "company": "Wells Fargo",
+    "excluded": false
+  },
+  {
+    "at2015": "WFM",
+    "ticker": "WFM",
+    "company": "Whole Foods Market",
+    "excluded": false
+  },
+  {
+    "at2015": "WHR",
+    "ticker": "WHR",
+    "company": "Whirlpool Corporation",
+    "excluded": false
+  },
+  {
+    "at2015": "WM",
+    "ticker": "WM",
+    "company": "Waste Management",
+    "excluded": false
+  },
+  {
+    "at2015": "WMB",
+    "ticker": "WMB",
+    "company": "Williams Companies",
+    "excluded": false
+  },
+  {
+    "at2015": "WMT",
+    "ticker": "WMT",
+    "company": "Walmart",
+    "excluded": false
+  },
+  {
+    "at2015": "WRK",
+    "ticker": "WRK",
+    "company": "WestRock",
+    "excluded": false
+  },
+  {
+    "at2015": "WU",
+    "ticker": "WU",
+    "company": "Western Union",
+    "excluded": false
+  },
+  {
+    "at2015": "WY",
+    "ticker": "WY",
+    "company": "Weyerhaeuser",
+    "excluded": false
+  },
+  {
+    "at2015": "WYN",
+    "ticker": "WYN",
+    "company": "Wyndham Worldwide",
+    "excluded": false
+  },
+  {
+    "at2015": "WYNN",
+    "ticker": "WYNN",
+    "company": "Wynn Resorts",
+    "excluded": false
+  },
+  {
+    "at2015": "XEC",
+    "ticker": "XEC",
+    "company": "Cimarex Energy",
+    "excluded": false
+  },
+  {
+    "at2015": "XEL",
+    "ticker": "XEL",
+    "company": "Xcel Energy",
+    "excluded": false
+  },
+  {
+    "at2015": "XL",
+    "ticker": "XL",
+    "company": "XL Capital",
+    "excluded": false
+  },
+  {
+    "at2015": "XLNX",
+    "ticker": "XLNX",
+    "company": "Xilinx",
+    "excluded": false
+  },
+  {
+    "at2015": "XOM",
+    "ticker": "XOM",
+    "company": "Exxon Mobil",
+    "excluded": false
+  },
+  {
+    "at2015": "XRAY",
+    "ticker": "XRAY",
+    "company": "Dentsply International",
+    "excluded": false
+  },
+  {
+    "at2015": "XRX",
+    "ticker": "XRX",
+    "company": "Xerox",
+    "excluded": false
+  },
+  {
+    "at2015": "XYL",
+    "ticker": "XYL",
+    "company": "Xylem",
+    "excluded": false
+  },
+  {
+    "at2015": "YHOO",
+    "ticker": "YHOO",
+    "company": "Yahoo!",
+    "excluded": false
+  },
+  {
+    "at2015": "YUM",
+    "ticker": "YUM",
+    "company": "Tricon Global Restaurants",
+    "excluded": false
+  },
+  {
+    "at2015": "ZBH",
+    "ticker": "ZBH",
+    "company": "Zimmer Biomet Holdings",
+    "excluded": false
+  },
+  {
+    "at2015": "ZION",
+    "ticker": "ZION",
+    "company": "Zions Bancorporation",
+    "excluded": false
+  },
+  {
+    "at2015": "ZTS",
+    "ticker": "ZTS",
+    "company": "Zoetis",
+    "excluded": false
+  }
+]

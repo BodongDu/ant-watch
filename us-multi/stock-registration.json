@@ -1,0 +1,25 @@
+{
+  "registered": "2026-12-23T14:40:05.859465+00:00",
+  "source": "https://github.com/fja05680/sp500",
+  "universeDate": "2015-12-31",
+  "effective": "2015-12-29",
+  "count": 504,
+  "rules": "Unchanged five standard ETF profiles for each eligible constituent. No fitting or updating using candidate test returns. Test once per eligible ticker. All results retained.",
+  "sha256": {
+    "stock_market.py": "9d058830b5f26e6bcf1ab942d5ca7b09a941d3b9fcf7a44e843d31791c00a6ef",
+    "stock_test.py": "19869675f2b14cdadc4e0d7a65341c807bb3bdbb90f6d6f4e2cce54abb0e3833",
+    "stocks/protocol.md": "6c900c8f28db18f5581533cef2443ce73cf2c496b668b6174e850e5c52738ef9",
+    "stocks/roster.json": "112253a83fa56c1bfa82cc993cff67f2757af740a1f3347978736bf507d0532b",
+    "stocks/sources/S&P 500 Historical Components.csv": "dc86999e335668d60eaa654c7ec6a39e6de43fe5773fc059758decdf5f057665",
+    "stocks/sources/S&P 500 Ticker Intervals.csv": "8abf76228d653c6ae08af48322ff68d6e14fa28e292c10a443a37a4fa5d6f281",
+    "rules.py": "374d1279a894532d666778d977dd1cdac50ae450af9aacbda6a1a3d99b6ad081",
+    "core.py": "cef6979a30878ce278e1a6d6b6552e32b6d413baaddeddb6a8b4bf4e7fcbefe1",
+    "market.py": "50fe0c72ba946c21af54def23664e2ea27dc5c83e73c442082071a189cf854a8",
+    "audit.py": "b178545c535f7df5f0cb76b98ba41c4d81db2b911c97773c30da0827e4da63da",
+    "evaluate.py": "b6d19396c3a952eb969d4e31f668a2c48b181ab2ed67f432265fca54b9cffade",
+    "freeze.json": "fcb6449f11fb517ae6591f9afcaabba7779cf92289ac4c23a60ce3abe61a8f53",
+    "data/test.csv": "a1db6b6766f14b5051f0030c54c38dfa0374fbecbc7ae8dd1755e1e6a550b5e3",
+    "data/validation.csv": "649b4210a2afb24b2ca1913bdb47baebb27fc238fbe5b52dc638fcc5680dd64d",
+    "results/report.json": "fd45b043784f8ee90823b4b5723356c8cfb88f10792fd35c659802898e26daf8"
+  }
+}
