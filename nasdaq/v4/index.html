@@ -28,7 +28,7 @@
 <div class="titleRow"><div><h1>纳指100 高水位保护检验</h1>
 <div class="subline">2016.01.04 – 2026.11.30 · 2,743 日 · 美元税前，已扣成本</div></div>
 <div class="versions"><a href="../">第一轮</a><a href="../v2/">第二轮</a><a href="../v3/">第三轮</a><span>第四轮</span></div></div>
-<div class="verdict"><div><b>0 / 14</b><span>满足全部目标</span></div><div><h2>14 项方案波动都更低，也都跑输持有</h2><p>11 项把最大回撤控制在 25% 以内。主策略 T01 最后连续 1,674 个交易日空仓，累计收益 36.36%，同期持有 QQQ 收益 547.43%。</p></div><button id="browse">全部 14 项 <i data-icon="right"></i></button></div>
+<div class="verdict"><div><b>0 / 14</b><span>满足全部目标</span></div><div><h2>14 项方案波动都更低，也都跑输持有</h2><p>11 项把最大回撤控制在 25% 以内。主策略 T01 最后连续 1,674 个交易日空仓，累计收益 36.36%，同期持有 QQQ 收益 547.43%。 <a href="#prospective" style="color:white;text-decoration:underline">查看新方案 ↓</a></p></div><button id="browse">全部 14 项 <i data-icon="right"></i></button></div>
 <div class="choiceTitle"><strong>查看方案</strong><span>按测试前登记的顺序编号，点击卡片切换</span></div>
 <div id="picks"></div>
 <noscript>请启用 JavaScript 查看图表，或下载<a href="comparison.csv">测试结果</a>。</noscript>
@@ -82,9 +82,15 @@
 </section>
 
 <section class="panel lower" id="prospective">
-<div class="block-title"><h2>独立前瞻检验</h2><span class="badge">P01</span></div>
-<p class="explain">另有一项独立登记的方案，从美东 2026 年 12 月 23 日起跟踪 252 个交易日。它与本轮 14 项历史复验分开，期间不根据盈亏改动规则。</p>
-<div class="downloads"><a href="../v3/#prospective">查看前瞻规则与进度 ↗</a></div></section>
+<div class="block-title"><h2>新数据前瞻检验</h2><span id="phase" class="badge">已登记 · 等待满期</span></div>
+<p class="explain">两项方案共用美东 2026.12.23 至 2027.12.23 的 252 个交易日，分别评分。期间只采集行情，满期后核对分红、费用与两份基准账本。它们共用同一段行情，不能当作两次独立检验。</p>
+<div class="forwardBoxes"><div><h3>P01 · 原定方案</h3><p class="explain">70% 仓位跟踪 90 日趋势与 8 日反弹，30% 每五个交易日检查长期趋势和下行波动。保持原有登记。</p><div class="downloads"><a href="../v3/#prospective">查看 P01 及到期结果 ↗</a></div></div>
+<div><h3>P02 · 分档恢复仓位</h3><p class="explain">受本轮长期空仓启发，改用指数价格决定何时恢复仓位。只在训练和验证数据中筛选，没有在上方已看过的测试期给 P02 评分。</p>
+<div class="downloads"><a href="p02.json" download>P02 登记 ↓</a><a href="p02.zip" download>规则与核验代码 ↓</a></div></div></div>
+<details><summary>P02 何时重新参与上涨？</summary><p class="explain">NDX 收复 100 日均线，或达到含当日的 21 日收盘最高价，目标恢复到 100%。否则距 252 日高点回落至少 16% 时，目标为 10%，回落 10% 至不足 16% 时为 80%。回落不超过 5% 时恢复 100%。处于 5% 至 10% 之间时维持原目标，原为 10% 时则恢复到 80%。</p><p class="explain">按收盘信号在次日开盘调整，目标变化时交易，实际仓位会随价格漂移。保留最低目标仓位有助于参与反弹，也会增加持续下跌中的损失。该机制无法保证回撤上限。</p></details>
+<p class="explain">单年年化等于累计收益。持有 QQQ 收益须在 −2% 至 +15% 之间，两个收益目标才有可能同时达成。到期仍按原口径判定。单年结果不能证明长期稳定性。</p>
+<div id="forwardResult" aria-live="polite"></div>
+</section>
 <section class="panel lower" id="evidence">
 <div class="block-title"><h2>研究记录</h2><button class="quiet" id="bottomAbout">回测说明 <i data-icon="book"></i></button></div>
 <p>只展示测试期的表现。2001–2010 年训练，2011–2015 年验证。方案与评测代码在本轮测试前冻结，前三轮已看过同期行情，历史复验仍有选择偏差。14 项方案共用同一段历史，不能视为 14 份独立证据。</p>

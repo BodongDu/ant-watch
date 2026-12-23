@@ -145,6 +145,20 @@ $('#browse').onclick=()=>{
 };
 $('#context').textContent='正式基准为含分红、已扣成本的 QQQ 买入持有，累计收益 '+signed(B.total)+'，复合年化 '+per(B.cagr)+'，最大回撤 '+per(-B.mdd)+'，年化波动 '+per(B.vol)+'。下载包包含派生账本与核心代码，重跑需本地行情和开发快照。';
 $('#inspectCash').onclick=()=>{mode='position';overlay=false;marks=false;chartHead();$('.layout').scrollIntoView({block:'start'})};
+
+function reportP02(z){
+ if(z.id!=='P02'||z.registration!=='c5fe8bf98fb3bafa008ac739863a1bc5a18cef814633d4f13ac049033d0dd361'||z.n!==252||z.start!=='2026-12-23'||z.end!=='2027-12-23')throw Error('登记不匹配');
+ const s=z.strategy,h=z.hold;
+ const tests=[s.extra>=.10&&s.extra<=.20,s.cagr>=.18&&s.cagr<=.25,s.mdd<=.25,s.vol<h.vol];
+ if(![s.total,s.extra,s.cagr,s.mdd,s.vol,h.total,h.vol].every(Number.isFinite)||Math.abs(s.extra-(s.total-h.total))>1e-9||Math.abs(s.cagr-s.total)>1e-9||s.passed!==tests.every(Boolean)||tests.some((v,i)=>v!==s.tests[i]))throw Error('结果核对失败');
+ $('#phase').textContent=s.passed?'P02 四项通过':'P02 未达标';
+ $('#forwardResult').textContent='P02 全期收益 '+signed(s.total)+'，同期持有 '+signed(h.total)+'，超额 '+ex(s.extra)+' 个百分点。年化 '+per(s.cagr)+'，最大回撤 '+per(-s.mdd)+'，波动 '+per(s.vol)+'，持有波动 '+per(h.vol)+'。';
+ const a=document.createElement('a');a.href='p02-result.json';a.textContent=' 下载 P02 完整结果 ↓';$('#forwardResult').append(a)
+}
+if(Date.now()>=Date.parse('2027-12-24T01:00:00Z')){
+ $('#phase').textContent='等待核验结果';
+ fetch('p02-result.json',{cache:'no-cache'}).then(r=>r.json()).then(reportP02).catch(()=>{$('#phase').textContent='等待核验结果'})
+}
 function draw(){
  const root=$('#plot'),svg=$('#curve'),w=root.clientWidth,h=root.clientHeight;if(!w||!h)return;
  const src=path(chosen),off=mode==='volatility'?62:0,p={dates:src.dates.slice(off)},n=p.dates.length;
