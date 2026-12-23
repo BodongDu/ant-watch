@@ -1,0 +1,496 @@
+[
+  {
+    "id": "Q01",
+    "family": "m_below",
+    "title": "均线回补",
+    "profile": "回撤确认",
+    "mode": 20,
+    "risk": 20,
+    "components": [
+      {
+        "id": 200034,
+        "kind": "combined",
+        "gate": "below",
+        "n": 90,
+        "b": 8,
+        "style": 6,
+        "guard": "dd",
+        "z": 2,
+        "f": 60,
+        "low": 0
+      }
+    ]
+  },
+  {
+    "id": "Q02",
+    "family": "m_below",
+    "title": "均线回补",
+    "profile": "风险预算",
+    "mode": 26,
+    "risk": 5,
+    "components": [
+      {
+        "id": 200034,
+        "kind": "combined",
+        "gate": "below",
+        "n": 90,
+        "b": 8,
+        "style": 6,
+        "guard": "dd",
+        "z": 2,
+        "f": 60,
+        "low": 0
+      }
+    ]
+  },
+  {
+    "id": "Q03",
+    "family": "recovery5",
+    "title": "五路分仓",
+    "profile": "回撤确认",
+    "mode": 17,
+    "risk": 20,
+    "components": [
+      {
+        "id": 200658,
+        "kind": "combined",
+        "gate": "below",
+        "n": 90,
+        "b": 8,
+        "style": 6,
+        "guard": "draw",
+        "z": 4,
+        "f": 60,
+        "low": 0
+      },
+      {
+        "id": 204963,
+        "kind": "combined",
+        "gate": "breadth",
+        "n": 180,
+        "b": 5,
+        "style": 1,
+        "guard": "draw",
+        "z": 3,
+        "f": 40,
+        "low": 0
+      },
+      {
+        "id": 201582,
+        "kind": "combined",
+        "gate": "sigma",
+        "n": 150,
+        "b": 8,
+        "style": 6,
+        "guard": "curve",
+        "z": 1,
+        "f": 60,
+        "low": 0
+      },
+      {
+        "id": 207954,
+        "kind": "combined",
+        "gate": "rates",
+        "n": 150,
+        "b": 8,
+        "style": 6,
+        "guard": "dd",
+        "z": 2,
+        "f": 60,
+        "low": 0
+      },
+      {
+        "id": 205686,
+        "kind": "combined",
+        "gate": "rebound",
+        "n": 120,
+        "b": 5,
+        "style": 6,
+        "guard": "draw",
+        "z": 3,
+        "f": 60,
+        "low": 0
+      }
+    ]
+  },
+  {
+    "id": "Q04",
+    "family": "recovery5",
+    "title": "五路分仓",
+    "profile": "信号优先",
+    "mode": 21,
+    "risk": 20,
+    "components": [
+      {
+        "id": 200658,
+        "kind": "combined",
+        "gate": "below",
+        "n": 90,
+        "b": 8,
+        "style": 6,
+        "guard": "draw",
+        "z": 4,
+        "f": 60,
+        "low": 0
+      },
+      {
+        "id": 204963,
+        "kind": "combined",
+        "gate": "breadth",
+        "n": 180,
+        "b": 5,
+        "style": 1,
+        "guard": "draw",
+        "z": 3,
+        "f": 40,
+        "low": 0
+      },
+      {
+        "id": 201582,
+        "kind": "combined",
+        "gate": "sigma",
+        "n": 150,
+        "b": 8,
+        "style": 6,
+        "guard": "curve",
+        "z": 1,
+        "f": 60,
+        "low": 0
+      },
+      {
+        "id": 207954,
+        "kind": "combined",
+        "gate": "rates",
+        "n": 150,
+        "b": 8,
+        "style": 6,
+        "guard": "dd",
+        "z": 2,
+        "f": 60,
+        "low": 0
+      },
+      {
+        "id": 205686,
+        "kind": "combined",
+        "gate": "rebound",
+        "n": 120,
+        "b": 5,
+        "style": 6,
+        "guard": "draw",
+        "z": 3,
+        "f": 60,
+        "low": 0
+      }
+    ]
+  },
+  {
+    "id": "Q05",
+    "family": "recovery5",
+    "title": "五路分仓",
+    "profile": "风险预算",
+    "mode": 26,
+    "risk": 20,
+    "components": [
+      {
+        "id": 200658,
+        "kind": "combined",
+        "gate": "below",
+        "n": 90,
+        "b": 8,
+        "style": 6,
+        "guard": "draw",
+        "z": 4,
+        "f": 60,
+        "low": 0
+      },
+      {
+        "id": 204963,
+        "kind": "combined",
+        "gate": "breadth",
+        "n": 180,
+        "b": 5,
+        "style": 1,
+        "guard": "draw",
+        "z": 3,
+        "f": 40,
+        "low": 0
+      },
+      {
+        "id": 201582,
+        "kind": "combined",
+        "gate": "sigma",
+        "n": 150,
+        "b": 8,
+        "style": 6,
+        "guard": "curve",
+        "z": 1,
+        "f": 60,
+        "low": 0
+      },
+      {
+        "id": 207954,
+        "kind": "combined",
+        "gate": "rates",
+        "n": 150,
+        "b": 8,
+        "style": 6,
+        "guard": "dd",
+        "z": 2,
+        "f": 60,
+        "low": 0
+      },
+      {
+        "id": 205686,
+        "kind": "combined",
+        "gate": "rebound",
+        "n": 120,
+        "b": 5,
+        "style": 6,
+        "guard": "draw",
+        "z": 3,
+        "f": 60,
+        "low": 0
+      }
+    ]
+  },
+  {
+    "id": "Q06",
+    "family": "m_sigma",
+    "title": "波动过滤",
+    "profile": "回撤确认",
+    "mode": 20,
+    "risk": 20,
+    "components": [
+      {
+        "id": 201474,
+        "kind": "combined",
+        "gate": "sigma",
+        "n": 150,
+        "b": 8,
+        "style": 6,
+        "guard": "dd",
+        "z": 2,
+        "f": 60,
+        "low": 0
+      }
+    ]
+  },
+  {
+    "id": "Q07",
+    "family": "m_sigma",
+    "title": "波动过滤",
+    "profile": "风险预算",
+    "mode": 26,
+    "risk": 10,
+    "components": [
+      {
+        "id": 201474,
+        "kind": "combined",
+        "gate": "sigma",
+        "n": 150,
+        "b": 8,
+        "style": 6,
+        "guard": "dd",
+        "z": 2,
+        "f": 60,
+        "low": 0
+      }
+    ]
+  },
+  {
+    "id": "Q08",
+    "family": "m_sigma",
+    "title": "波动过滤",
+    "profile": "信号优先",
+    "mode": 21,
+    "risk": 20,
+    "components": [
+      {
+        "id": 201474,
+        "kind": "combined",
+        "gate": "sigma",
+        "n": 150,
+        "b": 8,
+        "style": 6,
+        "guard": "dd",
+        "z": 2,
+        "f": 60,
+        "low": 0
+      }
+    ]
+  },
+  {
+    "id": "Q09",
+    "family": "recovery3",
+    "title": "三路分仓",
+    "profile": "回撤确认",
+    "mode": 15,
+    "risk": 20,
+    "components": [
+      {
+        "id": 200658,
+        "kind": "combined",
+        "gate": "below",
+        "n": 90,
+        "b": 8,
+        "style": 6,
+        "guard": "draw",
+        "z": 4,
+        "f": 60,
+        "low": 0
+      },
+      {
+        "id": 204963,
+        "kind": "combined",
+        "gate": "breadth",
+        "n": 180,
+        "b": 5,
+        "style": 1,
+        "guard": "draw",
+        "z": 3,
+        "f": 40,
+        "low": 0
+      },
+      {
+        "id": 201582,
+        "kind": "combined",
+        "gate": "sigma",
+        "n": 150,
+        "b": 8,
+        "style": 6,
+        "guard": "curve",
+        "z": 1,
+        "f": 60,
+        "low": 0
+      }
+    ]
+  },
+  {
+    "id": "Q10",
+    "family": "recovery3",
+    "title": "三路分仓",
+    "profile": "信号优先",
+    "mode": 21,
+    "risk": 20,
+    "components": [
+      {
+        "id": 200658,
+        "kind": "combined",
+        "gate": "below",
+        "n": 90,
+        "b": 8,
+        "style": 6,
+        "guard": "draw",
+        "z": 4,
+        "f": 60,
+        "low": 0
+      },
+      {
+        "id": 204963,
+        "kind": "combined",
+        "gate": "breadth",
+        "n": 180,
+        "b": 5,
+        "style": 1,
+        "guard": "draw",
+        "z": 3,
+        "f": 40,
+        "low": 0
+      },
+      {
+        "id": 201582,
+        "kind": "combined",
+        "gate": "sigma",
+        "n": 150,
+        "b": 8,
+        "style": 6,
+        "guard": "curve",
+        "z": 1,
+        "f": 60,
+        "low": 0
+      }
+    ]
+  },
+  {
+    "id": "Q11",
+    "family": "recovery3",
+    "title": "三路分仓",
+    "profile": "风险预算",
+    "mode": 24,
+    "risk": 20,
+    "components": [
+      {
+        "id": 200658,
+        "kind": "combined",
+        "gate": "below",
+        "n": 90,
+        "b": 8,
+        "style": 6,
+        "guard": "draw",
+        "z": 4,
+        "f": 60,
+        "low": 0
+      },
+      {
+        "id": 204963,
+        "kind": "combined",
+        "gate": "breadth",
+        "n": 180,
+        "b": 5,
+        "style": 1,
+        "guard": "draw",
+        "z": 3,
+        "f": 40,
+        "low": 0
+      },
+      {
+        "id": 201582,
+        "kind": "combined",
+        "gate": "sigma",
+        "n": 150,
+        "b": 8,
+        "style": 6,
+        "guard": "curve",
+        "z": 1,
+        "f": 60,
+        "low": 0
+      }
+    ]
+  },
+  {
+    "id": "Q12",
+    "family": "break",
+    "title": "半年跌幅",
+    "profile": "尾部防护",
+    "mode": 21,
+    "risk": 20,
+    "components": [
+      {
+        "id": 300137,
+        "kind": "break",
+        "d": 16,
+        "n": 126,
+        "f": 40,
+        "low": 0
+      }
+    ]
+  },
+  {
+    "id": "Q13",
+    "family": "slow",
+    "title": "慢速趋势",
+    "profile": "尾部防护",
+    "mode": 26,
+    "risk": 20,
+    "components": [
+      {
+        "id": 300497,
+        "kind": "slow",
+        "d": 16,
+        "n": 126,
+        "f": 40,
+        "low": 0
+      }
+    ]
+  }
+]
