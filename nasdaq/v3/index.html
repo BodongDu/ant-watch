@@ -11,6 +11,7 @@
 <link rel="stylesheet" href="../nasdaq.css">
 <link rel="stylesheet" href="report.css">
 <script src="results.js" defer></script>
+<script src="horizons.js" defer></script>
 <script src="dashboard.js" defer></script>
 </head>
 <body>
@@ -54,6 +55,13 @@
 <div id="criteria"></div>
 <div class="analysisGrid"><div><h3>持有体验</h3><div id="experience"></div></div><div><h3>收益来源</h3><div id="contribution"></div></div></div>
 <div id="confidence" class="note"></div>
+<div id="horizon">
+<div class="block-title"><h3>不同持有期的稳定性</h3><div class="switches" role="group" aria-label="选择滚动持有期"><button data-span="252" aria-pressed="true">1 年</button><button data-span="756" aria-pressed="false">3 年</button><button data-span="1260" aria-pressed="false">5 年</button></div></div>
+<p id="rangeNote" class="explain"></p>
+<div id="horizonStats" aria-live="polite"></div>
+<div class="rangeFoot"><span id="spread"></span><a href="horizons.zip" download>下载逐窗结果与算法 ↓</a></div>
+<details><summary>这些窗口如何计算？</summary><p>用已冻结的测试期每日账本，每天向前滚动一个交易日。每年按 252 个交易日计算，沿用实际仓位和现金，按期初净值归一，窗口内重新计算净值峰值。各窗口高度重叠，不能看成独立试验。这里的比例用于判断表现是否依赖持有时段，不替代全期验收。</p>
+<p>两个收益目标同时成立，要求持有收益至少为 1.18 的持有年数次方减 1 再减 20%，至多为 1.25 的持有年数次方减 1 再减 10%。区间只反映数学上的可能性，还需验证实际收益、回撤和波动。图中各行均以全部窗口为分母。</p></details></div>
 </section>
 <section class="panel lower" id="stress">
 <div class="block-title"><h2>压力测试</h2><span class="badge" id="stressWindow"></span></div><div id="scenarios" class="tableScroll"></div>
@@ -74,7 +82,7 @@
 <div class="block-title"><h2>P01 · 前瞻检验</h2><span id="phase" class="badge">已冻结，等待满期</span></div>
 <p class="explain">这项研究与上面的历史复验分开。按美东交易日从 2026.12.23 开始，预定观测 252 个交易日，预计 2027.12.23 结束。期间只采集数据，不按中途盈亏修改规则。单年测试无法确认跨周期稳定性。</p>
 <p class="explain">70% 的仓位按 90 日趋势和 8 日反弹信号管理，30% 每五个交易日检查 250 日趋势与 21 日下行波动。两部分均只持有 QQQ 和现金，同步计算相同成本的持有账户。</p>
-<div id="forwardResult"></div>
+<p class="explain">前瞻期恰好覆盖 252 个交易日，年化收益等于累计收益。要同时满足两项收益约束，同期持有收益必须在 −2% 到 +15% 之间。若超出此区间，仍照原门槛判定，另标注原因。</p><div id="forwardResult"></div>
 <div class="downloads"><a href="registration.json" download>前瞻登记与日期 ↓</a><a href="prospective.zip" download>前瞻规则与校验代码 ↓</a><a href="https://www.nasdaq.com/market-activity/stock-market-holiday-schedule">纳斯达克交易日历 ↗</a></div>
 </section>
 <section class="panel lower" id="evidence">

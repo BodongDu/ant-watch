@@ -111,9 +111,22 @@ function stress(){
  const c=current();$('#stressWindow').textContent=chosen;
  $('#scenarios').innerHTML='<table><thead><tr>'+['成交情景','累计收益','超额 / 百分点','复合年化','最大回撤','年化波动','通过项'].map(v=>'<th>'+v+'</th>').join('')+'</tr></thead><tbody>'+[['基准设置',c],['成本翻倍',c.stress.double],['信号晚一天',c.stress.late],['两者叠加',c.stress.both],['首日投入 99%',c.stress.entry99],['移除现金缓冲',c.stress.base]].map(([v,s])=>'<tr>'+[v,signed(s.total),ex(s.extra),per(s.cagr),per(-s.mdd),per(s.vol),s.tests.filter(Boolean).length+' / 4'].map(t=>'<td>'+t+'</td>').join('')+'</tr>').join('')+'</tbody></table>';
 }
+let spanDays=252;
+function showHorizon(){
+ if(typeof HORIZONS==='undefined'||HORIZONS.parent!=='dbbef4b17b7f0534774e7be730e1fb19cfd5f7213f8c077ba470743fd849fd3f'){
+  $('#horizon').hidden=true;return
+ }
+ const h=HORIZONS.rules[chosen][spanDays];
+ on('span',String(spanDays));
+ $('#rangeNote').textContent=chosen+' · 每个窗口 '+num(spanDays)+' 个交易日。持有 QQQ 的累计收益需在 '+signed(h.low)+' 至 '+signed(h.high)+' 之间，两个收益目标才可能同时达到。';
+ const bars=[['两项收益目标有交集',h.eligible],['波动低于持有',h.lowerRisk],['跑赢持有且波动更低',h.winAndLower],['再满足回撤上限',h.protected],['四项目标全部达到',h.passed]];
+ $('#horizonStats').innerHTML=bars.map(([label,v],i)=>'<div class="stabilityRow"><span>'+label+'</span><div class="stabilityTrack"><i style="width:'+(100*v/h.n)+'%"></i></div><small>'+num(v)+' / '+num(h.n)+'</small><b>'+per(v/h.n)+'</b></div>').join('');
+ $('#spread').textContent='累计超额中位数 '+ex(h.median)+' 个百分点。中间 80% 的窗口落在 '+ex(h.p10)+' 至 '+ex(h.p90)+' 个百分点之间。'
+}
+$$('[data-span]').forEach(b=>b.onclick=()=>{spanDays=Number(b.dataset.span);showHorizon()});
 function refresh(){
  cards();document.documentElement.style.setProperty('--accent',meta[chosen].color);
- chartHead();rule();review();stress();heatmap();trades(true)
+ chartHead();rule();review();showHorizon();stress();heatmap();trades(true)
 }
 $('#browse').onclick=()=>{
  $('#choices').innerHTML='<div class="optionRow"><span>编号与规则</span><span>超额</span><span>年化</span><span>回撤</span><span>波动</span></div>'+STUDY.cases.map(c=>'<button class="optionRow" data-id="'+c.id+'" aria-pressed="'+(chosen===c.id)+'"><span>'+c.id+' '+c.title+'<small>'+c.profile+'</small></span><b>'+ex(c.extra)+'</b><span>'+per(c.cagr)+'</span><span>'+per(-c.mdd)+'</span><span>'+per(c.vol)+'</span></button>').join('');
@@ -126,6 +139,7 @@ function forwardResult(z){
  const s=z.strategy,h=z.hold;
  $('#phase').textContent=s.passed?'前瞻期四项通过':'前瞻期未达标';
  $('#forwardResult').textContent='累计收益 '+signed(s.total)+'，持有 '+signed(h.total)+'，超额 '+ex(s.extra)+' 个百分点。年化 '+per(s.cagr)+'，最大回撤 '+per(-s.mdd)+'，年化波动 '+per(s.vol)+'，持有波动 '+per(h.vol)+'。';
+ if(h.total<-.020000000001||h.total>.150000000001)$('#forwardResult').append('同期持有的收益超出两项收益目标可同时成立的区间。');
  const a=document.createElement('a');a.href='forward-result.json';a.textContent=' 下载完整结果 ↓';$('#forwardResult').append(a)
 }
 if(Date.now()>=Date.parse('2027-12-24T00:00:00Z')){
