@@ -1,0 +1,505 @@
+﻿at2015,ticker,company,excluded,reason
+A,A,Agilent Technologies,False,ok
+AA,AA,Alcoa Inc.,True,identity_review
+AAL,AAL,American Airlines Group,False,ok
+AAP,AAP,Advance Auto Parts,False,ok
+AAPL,AAPL,Apple Inc.,False,ok
+ABBV,ABBV,AbbVie,False,ok
+ABC,COR,AmerisourceBergen,False,ok
+ABT,ABT,Abbott Laboratories,False,ok
+ACE,CB,ACE Limited,False,ok
+ACN,ACN,Accenture,False,ok
+ADBE,ADBE,Adobe Systems,False,ok
+ADI,ADI,Analog Devices,False,ok
+ADM,ADM,Archer Daniels Midland,False,ok
+ADP,ADP,Automatic Data Processing,False,ok
+ADS,BFH,Alliance Data Systems,False,ok
+ADSK,ADSK,Autodesk,False,ok
+ADT,ADT,The ADT Corporation,True,identity_review
+AEE,AEE,Ameren,False,ok
+AEP,AEP,American Electric Power,False,ok
+AES,AES,AES Corporation,False,missing_history
+AET,AET,Aetna,False,missing_history
+AFL,AFL,AFLAC,False,ok
+AGN,AGN,Allergan plc,False,missing_history
+AIG,AIG,American International Group,False,ok
+AIV,AIV,Apartment Investment and Management,False,ok
+AIZ,AIZ,Assurant,False,ok
+AKAM,AKAM,Akamai Technologies,False,ok
+ALL,ALL,Allstate,False,ok
+ALLE,ALLE,Allegion,False,ok
+ALXN,ALXN,Alexion Pharmaceuticals,False,missing_history
+AMAT,AMAT,Applied Materials,False,ok
+AME,AME,Ametek,False,ok
+AMG,AMG,Affiliated Managers Group,False,ok
+AMGN,AMGN,Amgen,False,ok
+AMP,AMP,Ameriprise Financial,False,ok
+AMT,AMT,American Tower,False,ok
+AMZN,AMZN,Amazon.com,False,ok
+AN,AN,AutoNation,False,ok
+ANTM,ELV,Anthem,False,ok
+AON,AON,Aon Corporation,False,ok
+APA,APA,Apache,False,ok
+APC,APC,Anadarko Petroleum,True,identity_review
+APD,APD,Air Products,False,ok
+APH,APH,Amphenol,False,ok
+ARG,ARG,Airgas,False,missing_history
+ATVI,ATVI,Activision Blizzard,False,missing_history
+AVB,AVB,AvalonBay Communities,False,missing_history
+AVGO,AVGO,Avago Technologies,False,ok
+AVY,AVY,Avery Dennison,False,ok
+AXP,AXP,American Express,False,ok
+AZO,AZO,AutoZone,False,ok
+BA,BA,Boeing,False,ok
+BAC,BAC,Bank of America,False,ok
+BAX,BAX,Baxter International,False,ok
+BBBY,BBBY,Bed Bath & Beyond,False,incomplete_calendar
+BBT,TFC,BB&T Corporation,False,ok
+BBY,BBY,Best Buy,False,ok
+BCR,BCR,CR Bard,False,missing_history
+BDX,BDX,Becton Dickinson,False,ok
+BEN,BEN,Franklin Resources,False,ok
+BF.B,BF-B,Brown–Forman,False,ok
+BHI,BHI,Baker Hughes,False,missing_history
+BIIB,BIIB,Biogen Idec,False,ok
+BK,BK,BNY,False,missing_history
+BLK,BLK,BlackRock,False,ok
+BLL,BALL,Ball Corporation,False,ok
+BMY,BMY,Bristol Myers Squibb,False,ok
+BRCM,BRCM,Broadcom,True,identity_review
+BRK.B,BRK-B,Berkshire Hathaway,False,ok
+BSX,BSX,Boston Scientific,False,ok
+BWA,BWA,BorgWarner,False,ok
+BXLT,BXLT,Baxalta,False,missing_history
+BXP,BXP,Boston Properties,False,ok
+C,C,Citigroup,False,ok
+CA,CA,CA Technologies,False,missing_history
+CAG,CAG,Conagra Brands,False,ok
+CAH,CAH,Cardinal Health,False,ok
+CAM,CAM,Cameron International,False,missing_history
+CAT,CAT,Caterpillar Inc.,False,ok
+CB,CB,Chubb Limited,True,identity_review
+CBG,CBRE,CB Richard Ellis Group,False,ok
+CBS,CBS,CBS Corporation,True,identity_review
+CCE,CCE,Coca-Cola Enterprises,False,missing_history
+CCI,CCI,Crown Castle International,False,missing_value
+CCL,CCL,Carnival,False,ok
+CELG,CELG,Celgene,False,missing_history
+CERN,CERN,Cerner,False,missing_history
+CF,CF,CF Industries,False,ok
+CHD,CHD,Church & Dwight,False,missing_value
+CHK,CHK,Chesapeake Energy,False,missing_history
+CHRW,CHRW,C.H. Robinson Worldwide,False,ok
+CI,CI,Cigna,False,ok
+CINF,CINF,Cincinnati Financial,False,ok
+CL,CL,Colgate-Palmolive,False,ok
+CLX,CLX,Clorox,False,ok
+CMA,CMA,Comerica,False,missing_history
+CMCSA,CMCSA,Comcast,False,ok
+CME,CME,Chicago Mercantile Exchange Holdings,False,ok
+CMG,CMG,Chipotle Mexican Grill,False,ok
+CMI,CMI,Cummins,False,ok
+CMS,CMS,CMS Energy,False,ok
+CNP,CNP,CenterPoint Energy,False,ok
+CNX,CNX,CONSOL Energy,False,ok
+COF,COF,Capital One Financial,False,ok
+COG,COG,Cabot Oil & Gas,False,missing_history
+COH,TPR,Coach,False,ok
+COL,COL,Rockwell Collins,False,missing_history
+COP,COP,ConocoPhillips,False,ok
+COST,COST,Costco Companies,False,ok
+CPB,CPB,Campbell's,False,ok
+CPGX,CPGX,Columbia Pipeline Group,False,missing_history
+CRM,CRM,Salesforce,False,ok
+CSCO,CSCO,Cisco,False,ok
+CSRA,CSRA,CSRA,False,missing_history
+CSX,CSX,CSX Corporation,False,ok
+CTAS,CTAS,Cintas,False,ok
+CTL,LUMN,CenturyTel,False,corporate_action_review
+CTSH,CTSH,Cognizant Technology Solutions,False,ok
+CTXS,CTXS,Citrix Systems,False,missing_history
+CVC,CVC,Cablevision Systems,True,identity_review
+CVS,CVS,CVS Corporation,False,ok
+CVX,CVX,ChevronTexaco,False,ok
+D,D,Dominion Energy,False,ok
+DAL,DAL,Delta Air Lines,False,ok
+DD,DD,DuPont,True,identity_review
+DE,DE,Deere & Company,False,ok
+DFS,DFS,Discover Financial Services,False,missing_history
+DG,DG,Dollar General,False,ok
+DGX,DGX,Quest Diagnostics,False,ok
+DHI,DHI,D.R. Horton,False,ok
+DHR,DHR,Danaher,False,corporate_action_review
+DIS,DIS,Walt Disney Company (The),False,ok
+DISCA,DISCA,Discovery Communications,False,missing_history
+DISCK,DISCK,Discovery Communications (Class C),False,missing_history
+DLPH,DLPH,Delphi Automotive,True,identity_review
+DLTR,DLTR,Dollar Tree,False,ok
+DNB,DNB,Dun & Bradstreet,False,missing_history
+DO,DO,Diamond Offshore Drilling,False,missing_history
+DOV,DOV,Dover Corporation,False,ok
+DOW,DOW,The Dow Chemical Company,True,identity_review
+DPS,DPS,Dr Pepper Snapple Group,True,identity_review
+DRI,DRI,Darden Restaurants,False,ok
+DTE,DTE,DTE Energy,False,ok
+DUK,DUK,Duke Energy,False,ok
+DVA,DVA,DaVita,False,ok
+DVN,DVN,Devon Energy,False,ok
+EA,EA,Electronic Arts,False,missing_history
+EBAY,EBAY,eBay,False,ok
+ECL,ECL,Ecolab,False,ok
+ED,ED,Consolidated Edison,False,ok
+EFX,EFX,Equifax,False,ok
+EIX,EIX,Edison International,False,ok
+EL,EL,The Estee Lauder Companies,False,ok
+EMC,EMC,EMC Corporation,False,missing_history
+EMN,EMN,Eastman Chemical Co.,False,ok
+EMR,EMR,Emerson Electric,False,ok
+ENDP,ENDP,Endo International,False,missing_history
+EOG,EOG,EOG Resources,False,ok
+EQIX,EQIX,Equinix,False,ok
+EQR,EQR,Equity Residential,False,missing_history
+EQT,EQT,EQT Corporation,False,ok
+ES,ES,Eversource Energy,False,ok
+ESRX,ESRX,Express Scripts,False,missing_history
+ESS,ESS,Essex Property Trust,False,ok
+ESV,ESV,Ensco,False,missing_history
+ETFC,ETFC,E*TRADE Financial,False,missing_history
+ETN,ETN,Eaton Corporation,False,ok
+ETR,ETR,Entergy,False,ok
+EW,EW,Edwards Lifesciences,False,ok
+EXC,EXC,Exelon,False,ok
+EXPD,EXPD,Expeditors International,False,ok
+EXPE,EXPE,Expedia,False,ok
+F,F,Ford Motor Company,False,ok
+FAST,FAST,Fastenal,False,ok
+FB,META,Facebook,False,ok
+FCX,FCX,Freeport-McMoRan,False,ok
+FDX,FDX,FedEx,False,ok
+FE,FE,FirstEnergy,False,ok
+FFIV,FFIV,F5 Networks,False,ok
+FIS,FIS,Fidelity National Information Services,False,ok
+FISV,FISV,Fiserv,False,ok
+FITB,FITB,Fifth Third Bancorp,False,ok
+FLIR,FLIR,FLIR Systems,False,missing_history
+FLR,FLR,Fluor,False,corporate_action_review
+FLS,FLS,Flowserve,False,ok
+FMC,FMC,FMC Corporation,False,ok
+FOSL,FOSL,Fossil,False,corporate_action_review
+FOX,FOX,Twenty-First Century Fox (Class B),True,identity_review
+FOXA,FOXA,Twenty-First Century Fox,True,identity_review
+FSLR,FSLR,First Solar,False,ok
+FTI,FTI,FMC Technologies,False,ok
+FTR,FTR,Frontier Communications,False,missing_history
+GAS,GAS,AGL Resources,True,identity_review
+GD,GD,General Dynamics,False,ok
+GE,GE,GE Aerospace,False,ok
+GGP,GGP,General Growth Properties,False,missing_history
+GILD,GILD,Gilead Sciences,False,ok
+GIS,GIS,General Mills,False,ok
+GLW,GLW,Corning Inc.,False,ok
+GM,GM,General Motors,False,ok
+GMCR,GMCR,Keurig Green Mountain,False,missing_history
+GME,GME,GameStop,False,corporate_action_review
+GOOG,GOOG,Google,False,ok
+GOOGL,GOOGL,Google (Class A),False,ok
+GPC,GPC,Genuine Parts Company,False,ok
+GPS,GPS,Gap,False,missing_history
+GRMN,GRMN,Garmin,False,ok
+GS,GS,Goldman Sachs Group,False,ok
+GT,GT,The Goodyear Tire & Rubber Company,False,ok
+GWW,GWW,W. W. Grainger,False,ok
+HAL,HAL,Halliburton,False,ok
+HAR,HAR,Harman International Industries,False,missing_history
+HAS,HAS,Hasbro,False,ok
+HBAN,HBAN,Huntington Bancshares,False,ok
+HBI,HBI,Hanesbrands,False,missing_history
+HCA,HCA,HCA Holdings,False,ok
+HCN,WELL,Health Care REIT,False,ok
+HCP,DOC,HCP Inc.,False,missing_value
+HD,HD,Home Depot (The),False,ok
+HES,HES,Hess Corporation,False,missing_history
+HIG,HIG,Hartford (The),False,ok
+HOG,HOG,Harley-Davidson,False,ok
+HON,HON,Honeywell Technologies,False,ok
+HOT,HOT,Starwood Hotels & Resorts,True,identity_review
+HP,HP,Helmerich & Payne,False,ok
+HPE,HPE,Hewlett Packard Enterprise,False,incomplete_calendar
+HPQ,HPQ,Hewlett-Packard,False,ok
+HRB,HRB,H&R Block,False,ok
+HRL,HRL,Hormel Foods,False,ok
+HRS,LHX,Harris Corporation,False,ok
+HSIC,HSIC,Henry Schein,False,ok
+HST,HST,Host Hotels & Resorts,False,ok
+HSY,HSY,Hershey Company (The),False,ok
+HUM,HUM,Humana,False,ok
+IBM,IBM,IBM,False,ok
+ICE,ICE,IntercontinentalExchange,False,ok
+IFF,IFF,International Flavors & Fragrances,False,ok
+ILMN,ILMN,Illumina,False,ok
+INTC,INTC,Intel,False,ok
+INTU,INTU,Intuit,False,ok
+IP,IP,International Paper,False,ok
+IPG,IPG,Interpublic Group,False,missing_history
+IR,IR,Ingersoll-Rand,True,identity_review
+IRM,IRM,Iron Mountain,False,ok
+ISRG,ISRG,Intuitive Surgical,False,ok
+ITW,ITW,Illinois Tool Works,False,ok
+IVZ,IVZ,Invesco,False,ok
+JBHT,JBHT,J.B. Hunt Transport Services,False,ok
+JCI,JCI,Johnson Controls,False,ok
+JEC,J,Jacobs Engineering Group,False,ok
+JNJ,JNJ,Johnson & Johnson,False,ok
+JNPR,JNPR,Juniper Networks,False,missing_history
+JPM,JPM,JPMorgan Chase,False,ok
+JWN,JWN,Nordstrom,False,missing_history
+K,K,Kellanova,False,missing_history
+KEY,KEY,KeyCorp,False,ok
+KHC,KHC,Kraft Heinz,False,incomplete_calendar
+KIM,KIM,Kimco Realty,False,ok
+KLAC,KLAC,KLA-Tencor,False,ok
+KMB,KMB,Kimberly-Clark,False,ok
+KMI,KMI,Kinder Morgan,False,ok
+KMX,KMX,CarMax,False,ok
+KO,KO,Coca-Cola Company (The),False,ok
+KORS,CPRI,Michael Kors,False,ok
+KR,KR,Kroger,False,ok
+KSS,KSS,Kohl's,False,ok
+KSU,KSU,Kansas City Southern,False,missing_history
+L,L,Loews Corporation,False,ok
+LB,BBWI,L Brands,False,ok
+LEG,LEG,Leggett & Platt,False,missing_history
+LEN,LEN,Lennar,False,ok
+LH,LH,Laboratory Corp. of America,False,ok
+LLL,LLL,L-3 Communications,False,missing_history
+LLTC,LLTC,Linear Technology,False,missing_history
+LLY,LLY,Lilly (Eli),False,ok
+LM,LM,Legg Mason,False,missing_history
+LMT,LMT,Lockheed Martin,False,ok
+LNC,LNC,Lincoln National Corporation,False,ok
+LOW,LOW,Lowe's,False,ok
+LRCX,LRCX,Lam Research,False,ok
+LUK,JEF,Leucadia National,False,ok
+LUV,LUV,Southwest Airlines,False,ok
+LVLT,LVLT,Level 3 Communications,False,missing_history
+LYB,LYB,LyondellBasell Industries,False,ok
+M,M,Macy's,False,ok
+MA,MA,Mastercard,False,ok
+MAC,MAC,Macerich,False,ok
+MAR,MAR,Marriott International,False,ok
+MAS,MAS,Masco,False,ok
+MAT,MAT,Mattel,False,ok
+MCD,MCD,McDonald's,False,ok
+MCHP,MCHP,Microchip Technology,False,ok
+MCK,MCK,McKesson HBOC,False,ok
+MCO,MCO,Moody's,False,ok
+MDLZ,MDLZ,Mondelez International,False,ok
+MDT,MDT,Medtronic,False,ok
+MET,MET,MetLife,False,ok
+MHFI,SPGI,McGraw Hill Financial,False,ok
+MHK,MHK,Mohawk Industries,False,ok
+MJN,MJN,Mead Johnson Nutrition,False,missing_history
+MKC,MKC,McCormick & Company,False,ok
+MLM,MLM,Martin Marietta Materials,False,ok
+MMC,MMC,Marsh McLennan,False,missing_history
+MMM,MMM,3M,False,ok
+MNK,MNK,Mallinckrodt,False,missing_history
+MNST,MNST,Monster Beverage,False,ok
+MO,MO,Altria,False,ok
+MON,MON,Monsanto,True,identity_review
+MOS,MOS,The Mosaic Company,False,ok
+MPC,MPC,Marathon Petroleum,False,ok
+MRK,MRK,Merck & Co.,False,ok
+MRO,MRO,Marathon Oil,False,missing_history
+MS,MS,Morgan Stanley,False,ok
+MSFT,MSFT,Microsoft,False,ok
+MSI,MSI,Motorola Solutions,False,ok
+MTB,MTB,M&T Bank,False,ok
+MU,MU,Micron Technology,False,ok
+MUR,MUR,Murphy Oil,False,ok
+MYL,MYL,Mylan Laboratories,False,missing_history
+NAVI,NAVI,Navient,False,ok
+NBL,NBL,Noble Energy,False,missing_history
+NDAQ,NDAQ,Nasdaq OMX Group,False,ok
+NEE,NEE,NextEra Energy,False,ok
+NEM,NEM,Newmont,False,ok
+NFLX,NFLX,Netflix,False,ok
+NFX,NFX,Newfield Exploration,False,missing_history
+NI,NI,NiSource,False,ok
+NKE,NKE,"Nike, Inc.",False,ok
+NLSN,NLSN,Nielsen Holdings,False,missing_history
+NOC,NOC,Northrop Grumman,False,ok
+NOV,NOV,National Oilwell Varco,False,ok
+NRG,NRG,NRG Energy,False,ok
+NSC,NSC,Norfolk Southern,False,ok
+NTAP,NTAP,Network Appliance,False,ok
+NTRS,NTRS,Northern Trust,False,ok
+NUE,NUE,Nucor,False,ok
+NVDA,NVDA,Nvidia,False,ok
+NWL,NWL,Newell Brands,False,ok
+NWS,NWS,News Corp (Class B),False,ok
+NWSA,NWSA,News Corporation,False,ok
+O,O,Realty Income,False,ok
+OI,OI,Owens-Illinois,False,ok
+OKE,OKE,ONEOK,False,ok
+OMC,OMC,Omnicom Group,False,ok
+ORCL,ORCL,Oracle Corporation,False,ok
+ORLY,ORLY,O'Reilly Automotive,False,ok
+OXY,OXY,Occidental Petroleum,False,ok
+PAYX,PAYX,Paychex,False,ok
+PBCT,PBCT,People's United Financial,False,missing_history
+PBI,PBI,Pitney Bowes,False,corporate_action_review
+PCAR,PCAR,Paccar,False,ok
+PCG,PCG,Pacific Gas & Electric Company,False,corporate_action_review
+PCL,PCL,Plum Creek Timber,False,missing_history
+PCLN,BKNG,Priceline.com,False,ok
+PCP,PCP,Precision Castparts,False,missing_history
+PDCO,PDCO,Patterson Companies,False,missing_history
+PEG,PEG,Public Service Enterprise Group,False,ok
+PEP,PEP,PepsiCo,False,ok
+PFE,PFE,Pfizer,False,ok
+PFG,PFG,Principal Financial Group,False,missing_value
+PG,PG,Procter & Gamble,False,ok
+PGR,PGR,Progressive Corporation,False,ok
+PH,PH,Parker Hannifin,False,ok
+PHM,PHM,PulteGroup,False,ok
+PKI,RVTY,PerkinElmer,False,ok
+PLD,PLD,ProLogis,False,ok
+PM,PM,Philip Morris International,False,ok
+PNC,PNC,PNC Financial Services,False,ok
+PNR,PNR,Pentair,False,ok
+PNW,PNW,Pinnacle West Capital,False,ok
+POM,POM,Pepco Holdings,False,incomplete_calendar
+PPG,PPG,PPG Industries,False,ok
+PPL,PPL,PPL Corporation,False,ok
+PRGO,PRGO,Perrigo,False,ok
+PRU,PRU,Prudential Financial,False,ok
+PSA,PSA,Public Storage,False,ok
+PSX,PSX,Phillips 66,False,ok
+PVH,PVH,PVH,False,ok
+PWR,PWR,Quanta Services,False,ok
+PX,PX,Praxair,True,identity_review
+PXD,PXD,Pioneer Natural Resources,False,missing_history
+PYPL,PYPL,PayPal Holdings,False,incomplete_calendar
+QCOM,QCOM,Qualcomm,False,ok
+QRVO,QRVO,Qorvo,False,missing_history
+R,R,Ryder System,False,ok
+RAI,RAI,Reynolds American,False,missing_history
+RCL,RCL,Royal Caribbean Cruises,False,ok
+REGN,REGN,Regeneron Pharmaceuticals,False,ok
+RF,RF,Regions Financial,False,ok
+RHI,RHI,Robert Half International,False,ok
+RHT,RHT,Red Hat,False,missing_history
+RIG,RIG,Transocean,False,ok
+RL,RL,Polo Ralph Lauren,False,ok
+ROK,ROK,Rockwell Automation,False,ok
+ROP,ROP,Roper Industries,False,ok
+ROST,ROST,Ross Stores,False,ok
+RRC,RRC,Range Resources,False,ok
+RSG,RSG,Republic Services,False,ok
+RTN,RTN,Raytheon Company,True,identity_review
+SBUX,SBUX,Starbucks,False,ok
+SCG,SCG,SCANA,False,missing_history
+SCHW,SCHW,The Charles Schwab Corporation,False,ok
+SE,SE,Spectra Energy,True,identity_review
+SEE,SEE,Sealed Air,False,missing_history
+SHW,SHW,Sherwin-Williams,False,ok
+SIG,SIG,Signet Jewelers,False,ok
+SJM,SJM,The J.M. Smucker Company,False,ok
+SLB,SLB,Schlumberger,False,ok
+SLG,SLG,SL Green Realty,False,ok
+SNA,SNA,Snap-on,False,ok
+SNDK,SNDK,SanDisk,True,identity_review
+SNI,SNI,Scripps Networks Interactive,False,missing_history
+SO,SO,Southern Company,False,ok
+SPG,SPG,Simon Property Group,False,ok
+SPLS,SPLS,Staples,False,missing_history
+SRCL,SRCL,Stericycle,False,missing_history
+SRE,SRE,Sempra Energy,False,ok
+STI,STI,SunTrust Banks,True,identity_review
+STJ,STJ,St. Jude Medical,False,missing_history
+STT,STT,State Street,False,ok
+STX,STX,Seagate Technology,False,ok
+STZ,STZ,Constellation Brands,False,ok
+SWK,SWK,Stanley Black & Decker,False,ok
+SWKS,SWKS,Skyworks Solutions,False,ok
+SWN,SWN,Southwestern Energy,False,missing_history
+SYF,SYF,Synchrony Financial,False,ok
+SYK,SYK,Stryker,False,ok
+SYMC,GEN,Symantec,False,missing_value
+SYY,SYY,Sysco,False,ok
+T,T,AT&T Inc.,False,ok
+TAP,TAP,Molson Coors Brewing Company,False,ok
+TDC,TDC,Teradata,False,ok
+TE,TE,TECO Energy,False,incomplete_calendar
+TEL,TEL,TE Connectivity,False,ok
+TGNA,TGNA,TEGNA,False,missing_history
+TGT,TGT,Target Corporation,False,ok
+THC,THC,Tenet Healthcare,False,ok
+TIF,TIF,Tiffany & Co.,False,missing_history
+TJX,TJX,TJX Companies,False,ok
+TMK,GL,Torchmark,False,ok
+TMO,TMO,Thermo Electron,False,ok
+TRIP,TRIP,TripAdvisor,False,ok
+TROW,TROW,T. Rowe Price Associates,False,ok
+TRV,TRV,The Travelers Companies,False,ok
+TSCO,TSCO,Tractor Supply,False,ok
+TSN,TSN,Tyson Foods,False,ok
+TSO,TSO,Tesoro,False,missing_history
+TSS,TSS,Total System Services,False,missing_history
+TWC,TWC,Time Warner Cable,False,missing_history
+TWX,TWX,Time Warner,True,identity_review
+TXN,TXN,Texas Instruments,False,ok
+TXT,TXT,Textron,False,ok
+TYC,TYC,Tyco International,True,identity_review
+UA,UA,Under Armour,True,identity_review
+UAL,UAL,United Continental Holdings,False,ok
+UHS,UHS,Universal Health Services,False,ok
+UNH,UNH,UnitedHealth Group,False,ok
+UNM,UNM,Unum,False,ok
+UNP,UNP,Union Pacific Corporation,False,ok
+UPS,UPS,United Parcel Service,False,ok
+URBN,URBN,Urban Outfitters,False,ok
+URI,URI,United Rentals,False,ok
+USB,USB,U.S. Bancorp,False,ok
+UTX,RTX,United Technologies,False,ok
+V,V,Visa,False,ok
+VAR,VAR,Varian Medical Systems,False,missing_history
+VFC,VFC,VF Corporation,False,ok
+VIAB,VIAB,Viacom,False,missing_history
+VLO,VLO,Valero Energy,False,ok
+VMC,VMC,Vulcan Materials,False,ok
+VNO,VNO,Vornado Realty Trust,False,ok
+VRSK,VRSK,Verisk Analytics,False,ok
+VRSN,VRSN,VeriSign,False,ok
+VRTX,VRTX,Vertex Pharmaceuticals,False,ok
+VTR,VTR,Ventas,False,ok
+VZ,VZ,Verizon Communications,False,ok
+WAT,WAT,Waters Corporation,False,ok
+WBA,WBA,Walgreens Boots Alliance,False,missing_history
+WDC,WDC,Western Digital,False,ok
+WEC,WEC,Wisconsin Energy,False,ok
+WFC,WFC,Wells Fargo,False,ok
+WFM,WFM,Whole Foods Market,False,missing_history
+WHR,WHR,Whirlpool Corporation,False,ok
+WM,WM,Waste Management,False,ok
+WMB,WMB,Williams Companies,False,ok
+WMT,WMT,Walmart,False,ok
+WRK,WRK,WestRock,False,missing_history
+WU,WU,Western Union,False,ok
+WY,WY,Weyerhaeuser,False,ok
+WYN,WYN,Wyndham Worldwide,False,missing_history
+WYNN,WYNN,Wynn Resorts,False,ok
+XEC,XEC,Cimarex Energy,False,missing_history
+XEL,XEL,Xcel Energy,False,missing_value
+XL,XL,XL Capital,False,missing_history
+XLNX,XLNX,Xilinx,False,missing_history
+XOM,XOM,Exxon Mobil,False,ok
+XRAY,XRAY,Dentsply International,False,ok
+XRX,XRX,Xerox,False,ok
+XYL,XYL,Xylem,False,ok
+YHOO,YHOO,Yahoo!,False,missing_history
+YUM,YUM,Tricon Global Restaurants,False,ok
+ZBH,ZBH,Zimmer Biomet Holdings,False,ok
+ZION,ZION,Zions Bancorporation,False,ok
+ZTS,ZTS,Zoetis,False,ok

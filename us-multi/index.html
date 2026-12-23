@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>美股多资产策略 · 测试报告</title>
+<meta name="description" content="按七个条件对照美股股票、黄金、债券与 QQQ 的长期组合表现。逐日净值、三年胜率、实际调仓和成本压力。">
+<link rel="icon" href="../nasdaq/mark.svg"><link rel="stylesheet" href="screen.css">
+<script src="data.js" defer></script><script src="stocks.js" defer></script><script src="practical.js" defer></script><script src="screen.js" defer></script></head>
+<body>
+<header><div class="wrap top"><a class="brand" href="#intro"><img src="../nasdaq/mark.svg" width="33" height="33" alt="">美股研究室</a>
+<nav><a href="#overview">策略表现</a><a href="#allocation">持仓与调仓</a><a href="#stress">稳健性</a><a href="#evidence">研究记录</a></nav>
+<div class="out"><a href="../nasdaq/v4/">纳指研究 ↗</a><a href="../">盯盘 ↗</a></div></div></header>
+<main class="wrap" id="intro">
+<div class="intro"><div><h1>美股多资产策略</h1><div class="subtitle">2016.01.04 – 2026.11.30 · 2,743 个交易日 · 美元税前已扣费</div></div>
+<div class="switch groups"><button data-set="stock">个股组合</button><button data-set="etf">ETF 组合</button></div></div>
+<section id="banner"><div><b id="tally"></b><span>七项全部通过</span></div><div><h2 id="conclusion"></h2><p id="qualification"></p></div><button id="more">查看筛选结果 <span>↗</span></button></section>
+<div class="caption"><h2>方案对照</h2><span>按通过项数、夏普比率和回撤排序</span></div>
+<div id="cards"></div>
+<div id="fail" hidden></div>
+<section class="split" id="overview">
+<article class="box chart"><div class="heading"><h2 id="selection"></h2><div class="switch plotModes"><button data-chart="nav">累计收益</button><button data-chart="dd">回撤</button><button data-chart="roll">滚动三年</button></div></div>
+<div id="metrics"></div><div id="legend"></div>
+<div id="plot" tabindex="0" role="group" aria-label="移动光标或按键盘左右键查看每日数据"><svg id="curve" width="100%" height="100%"></svg><div id="tooltip" hidden></div></div>
+<div class="chartNote"><span id="chartTip"></span><button id="download">下载净值 ↓</button></div></article>
+<aside class="box" id="criteria"><div class="heading"><h2>七项验收</h2><b id="score"></b></div><div id="rules"></div><p class="fine">按未舍入数值验收。滚动窗口共用大部分交易日，不能当成独立样本。</p></aside>
+</section>
+<section id="allocation" class="split"><article class="box"><div class="heading"><h2>这条策略如何运作</h2><span id="freq" class="pill"></span></div><p id="logic"></p><h3>测试期平均仓位</h3><div id="bar"></div><div id="weights"></div>
+<p class="fine" id="exposure"></p></article>
+<article class="box"><div class="heading"><h2>回撤与持有体验</h2></div><div id="experience"></div></article></section>
+<section id="stress" class="box"><div class="heading"><h2>收益来自哪里</h2><span class="muted">同一时段 · 同一基准</span></div>
+<div class="scroll" id="scenarios"></div><p class="fine" id="costnote"></p><div class="footnote" id="whole" hidden></div></section>
+<section class="box"><div class="heading"><h2>逐年表现</h2><span id="yearwins" class="pill"></span></div><div class="scroll" id="years"></div>
+<div class="footnote" id="stability"></div><p class="fine">剔除年份是敏感性诊断。直接复合其余年度的实际收益，不重新交易，也不改变七项判定。“点”均为百分点。</p></section>
+<section class="box" id="orders"><div class="heading"><h2>历史调仓</h2><button id="save">下载全部调仓 ↓</button></div>
+<p class="fine">上个交易日收盘后发出信号，次日开盘执行。金额为美元，正号表示买入，负号表示卖出。这里显示历史模拟，不提供实时交易信号。</p>
+<div class="scroll" id="trades"></div><div id="pages"></div></section>
+<section class="box" id="evidence"><div class="heading"><h2>研究记录</h2><span class="pill">历史复验</span></div>
+<p>2005 年预热，2006 至 2011 年训练，2012 至 2015 年验证。2016 年起的测试期仅用于评价锁定规则。股票组使用 2015 年预热，原样沿用 ETF 组已登记的五种配置。两轮分别在取得各自新增资产的测试行情前登记。既往纳指研究看过同期市场，全部方案又共用部分行情，存在多重筛选和存续偏差。</p>
+<p id="coverage"></p>
+<details><summary>成交、分红和计分方法</summary><p>10 万美元起步，允许分数份额，资金不足时按比例缩小买单。买卖各计成交额 0.10% 的滑点和费用，压力测试提高至 0.20%。首日建仓同样收费，末日按收盘价计市值。按总回报复权，分红视作再投资。整股复核单独使用恢复拆股前单位的原始成交价，假设股息除息后 30 个自然日的首个交易日收盘可用，并非逐笔实收日期。未用现金零息，不使用杠杆，不计个人税费和汇率。该口径与此前纳指整股账户有差异。</p><p>每年按 252 个交易日计算。夏普比率使用前一交易日已知的 13 周美债年利率除以 252 作为无风险日收益。最大回撤以每日收盘净值计算。按连续 756 个交易日的实际账户收益逐日比较，严格跑赢 QQQ 才记一次胜利。年化波动率使用日收益样本标准差。成本翻倍时基准同步加费，延后成交保留首日启动。</p></details>
+<details><summary>查看数据与风险说明</summary><p>个股组按 <a href="https://github.com/fja05680/sp500">历史标普 500 名单</a> 还原。<a href="https://finance.yahoo.com/quote/QQQ/history/">Yahoo Finance 历史日线</a> 提供复权价及 13 周美债利率。<a href="https://www.invesco.com/qqq-etf/en/home.html">QQQ</a> 为主基准，SPY 仅作参照。防御资产包括 <a href="https://www.ssga.com/us/en/intermediary/etfs/spdr-gold-shares-gld">黄金 GLD</a>、短期美债 SHY 和 <a href="https://www.ishares.com/us/products/239454/ishares-20-year-treasury-bond-etf">长期美债 TLT</a> 等。另可核查 <a href="https://investor.lilly.com/stock-information/dividends-splits">礼来分红</a>、<a href="https://investor.apple.com/dividend-history/">苹果拆股</a> 与 <a href="https://investors.quantaservices.com/stock-data/historical-data">Quanta Services 行情</a>。个股风险、黄金回撤、债券利率风险与频繁交易均可能造成损失。结果为模拟，不能保证未来收益。</p><p>下载包含规则、核心代码、派生账本与校验值。重跑需要对应的本地行情和开发快照。两组共用核算程序，个股代码包需配合 ETF 代码包使用。表格中的收益率以小数表示。</p></details>
+<div class="links"><strong>个股组</strong><a href="stocks.csv" download>全部测试结果 ↓</a><a href="universe.csv" download>样本与排除原因 ↓</a><a href="stocks-audit.zip" download>核验包 ↓</a><a id="stockCommit">测试前登记 ↗</a></div>
+<div class="links"><strong>ETF 组</strong><a href="summary.csv" download>全部测试结果 ↓</a><a href="audit.zip" download>核验包 ↓</a><a id="etfCommit">测试前登记 ↗</a></div></section>
+<footer><span>美股研究室　·　历史模拟，不构成实盘建议</span><a href="../dividend/">红利研究 ↗</a></footer>
+</main>
+<dialog id="drawer"><div class="heading"><h2>筛选结果</h2><button id="close" aria-label="关闭">✕</button></div>
+<p class="fine" id="drawerNote"></p><div id="filter"><input id="search" type="search" placeholder="搜索代码或策略名称" aria-label="搜索代码或策略名称"><label><input type="checkbox" id="only"> 仅看达标</label></div>
+<div id="rows"></div><div class="links"><a id="full" download>下载全部结果 ↓</a></div></dialog>
+<noscript>请开启 JavaScript 查看图表。<a href="stocks.csv">下载个股结果</a>　<a href="summary.csv">下载 ETF 结果</a></noscript>
+</body></html>
