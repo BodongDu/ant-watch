@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f5f7fb">
+<meta name="description" content="对比三种 A 股红利 ETF 策略的历史收益、回撤、仓位、逐笔成交和压力测试。">
+<title>红利 ETF 策略对比 · 红利研究室</title>
+<link rel="icon" type="image/svg+xml" href="mark.svg">
+<link rel="stylesheet" href="dashboard.css">
+<script src="results.js" defer></script>
+<script src="dashboard.js" defer></script>
+</head>
+<body>
+<header class="top"><div class="wrap bar">
+<a class="brand" href="#overview"><img src="mark.svg" width="34" height="34" alt="">红利研究室</a>
+<nav aria-label="主要功能">
+<a href="#overview" aria-current="location">策略概览</a>
+<a href="#calendar">收益日历</a><a href="#trades">交易记录</a><a href="#stress">压力测试</a>
+</nav>
+<div class="tools"><button class="quiet" id="about"><i data-icon="book"></i>回测说明</button><span></span><a class="quiet watch" href="../">美股盯盘<i data-icon="external"></i></a></div>
+</div></header>
+<main class="wrap">
+<section id="overview" aria-label="策略概览">
+<div class="heading"><div><h1>红利 ETF 策略对比</h1>
+<div class="subtitle"><span><i data-icon="calendar"></i>截至 2026.11.30</span><em></em><span>历史模拟</span><em></em><span>已扣交易成本</span></div></div>
+<div class="period" role="group" aria-label="切换回测区间"><button data-window="transfer" aria-pressed="true">各自全期</button><button data-window="common" aria-pressed="false">同期 17 个月</button></div></div>
+<div id="cards" role="group" aria-label="选择策略"></div>
+<noscript>请启用 JavaScript 查看交互图表。</noscript>
+<div class="layout">
+<article class="panel chart-panel" id="chartPanel">
+<div class="block-title"><h2>策略表现</h2><div class="switches" role="group" aria-label="选择指标"><button data-mode="return" aria-pressed="true">累计收益</button><button data-mode="drawdown" aria-pressed="false">回撤</button><button data-mode="position" aria-pressed="false">仓位</button></div></div>
+<div id="metrics"></div>
+<div class="plot-tools"><div id="legends"></div><div class="checks">
+<button id="markers" role="switch" aria-checked="false"><span></span>买卖点</button>
+<button id="overlay" role="switch" aria-checked="false"><span></span>叠加对比</button>
+</div></div>
+<div class="plot" id="plot" tabindex="0" role="group" aria-label="交互曲线，使用左右方向键或在图表上滑动查看每日数值">
+<svg id="curve" role="img" aria-label="回测曲线"></svg>
+<div id="tip" hidden></div></div>
+<div class="chart-bottom"><span id="dateRange"></span><button class="quiet" id="expand" aria-label="放大图表"><i data-icon="expand"></i>放大</button></div>
+</article>
+<aside id="rule" class="panel" aria-live="polite"></aside>
+</div>
+</section>
+<section class="panel lower" id="calendar">
+<div class="block-title"><h2>收益日历</h2><div class="switches" role="group" aria-label="日历口径"><button data-cal="strategy" aria-pressed="true">策略</button><button data-cal="benchmark" aria-pressed="false">持有</button><button data-cal="alpha" aria-pressed="false">超额</button></div></div>
+<div class="description"><span id="calLabel"></span><div class="scale"><span>亏损</span><i></i><span>盈利</span></div></div>
+<div id="heatmap"></div><div id="monthDetail"></div>
+</section>
+<section class="panel lower" id="trades">
+<div class="block-title"><h2>交易记录 <span id="tradeCount"></span></h2><button class="outline" id="save"><i data-icon="download"></i>导出 CSV</button></div>
+<div class="filters"><div id="tradeLabel"></div><div><select id="yearFilter" aria-label="选择年份"></select><select id="sideFilter" aria-label="选择买卖方向"><option value="all">全部方向</option><option value="buy">买入</option><option value="sell">卖出</option></select></div></div>
+<div id="tradeTable"></div><div class="pages"><span id="pageLabel"></span><div><button id="prev" class="outline" aria-label="上一页"><i data-icon="left"></i></button><span id="pageN"></span><button id="next" class="outline" aria-label="下一页"><i data-icon="right"></i></button></div></div>
+</section>
+<section class="panel lower" id="stress">
+<div class="block-title"><h2>压力测试</h2><span class="badge">各自全期</span></div>
+<div class="description">三条策略在不同成交假设下，相对各自持有基准的累计收益差（百分点）。虚线为 10 个百分点目标下限。</div>
+<div id="stressChart"></div>
+<div id="stressFoot"></div>
+</section>
+<footer><div><strong>红利研究室</strong> <span>历史回测仅供研究，无法保证未来表现。</span></div><button id="bottomAbout" class="quiet">数据与方法 <i data-icon="right"></i></button></footer>
+</main>
+<dialog id="guide"><div class="dialog-head"><h2>回测说明</h2><button class="outline close" aria-label="关闭说明"><i data-icon="close"></i></button></div>
+<div class="dialog-body">
+<h3>这三条策略如何选出？</h3>
+<p>排序沿用研究简报的展示顺序。首批 8 只 ETF 的逐年前推检验没有组合达标。新增 24 只中，事先选定的主假设也未通过。5,856 个固定组合中共 14 个达到收益及回撤要求。166 号属于预登记的次要假设，157 与 244 号是比较完整参数表后筛出的探索候选。</p>
+<h3>怎样读图？</h3>
+<p>各自全期从基金具备 200 个交易日历史后的首个完整年度开始。515890 从 2022 年开始，159758 从 2023 年开始。三策略叠加时按共同起点重新归一化，保留原账户仓位。选择同期 17 个月则以 2025 年 7 月 1 日重新建仓，三条策略在这段时间内均未同时达标。</p>
+<h3>收益与风险</h3>
+<p>每个账户初始 10 万元。持有基准以 99% 为目标买入同一 ETF，现金红利到账后再投入。超额为累计收益相减，单位是百分点。回撤按日终净资产相对前高计算，年化按 242 个交易日折算。目标为累计领先 10–20 个百分点、年化 5%–10%、回撤最多比持有多 2 个百分点。</p>
+<h3>执行与成本</h3>
+<p>前一交易日收盘后计算，次日才执行。每手 100 份，单边万六、最低 5 元，另扣每份 0.001 元。按前 5 日最低成交量的 1% 限制单日委托，只卖出原有份额。限价必须穿过一档才模拟成交。真实成交可能受排队、冲击、停牌和交易费用影响。</p>
+<h3>数据来源与局限</h3>
+<p>行情来自新浪财经和腾讯证券，基金分红与部分量价校验使用同花顺金融数据 API，净值及基金拆分用天天基金和交易所公告核对。本页为截至 2026 年 11 月 30 日的历史快照，不接入个人账户。</p>
+<p>三条策略的年化算术超额收益 95% 配对分块区间均包含零。产品和时段有重叠，筛选结果不能证明稳定超额。</p>
+</div></dialog>
+<dialog id="zoom"><div class="zoom-row"><strong id="zoomName"></strong><button class="outline close" aria-label="关闭放大视图"><i data-icon="close"></i></button></div><div id="zoomMount"></div></dialog>
+<dialog id="orderInfo"><div class="dialog-head"><h2>模拟成交详情</h2><button class="outline close" aria-label="关闭成交详情"><i data-icon="close"></i></button></div><div id="orderBody" class="dialog-body"></div></dialog>
+</body></html>
