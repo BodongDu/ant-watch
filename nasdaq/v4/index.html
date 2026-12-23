@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f5f7fb">
+<meta name="description" content="用纳斯达克100收盘信号调整 QQQ 仓位。14 组冻结方案的测试结果、风险、压力检验和成交记录。">
+<title>纳指100 高水位保护检验 · 纳指研究室</title>
+<link rel="icon" type="image/svg+xml" href="../mark.svg">
+<link rel="stylesheet" href="../../dividend/dashboard.css">
+<link rel="stylesheet" href="../nasdaq.css">
+<link rel="stylesheet" href="report.css">
+<script src="results.js" defer></script>
+<script src="horizons.js" defer></script>
+<script src="dashboard.js" defer></script>
+</head>
+<body>
+<header class="top"><div class="wrap bar">
+<a class="brand" href="#overview"><img src="../mark.svg" width="34" height="34" alt="">纳指研究室</a>
+<nav aria-label="主要功能">
+<a href="#overview" aria-current="location">策略概览</a>
+<a href="#review">稳定性</a><a href="#stress">压力测试</a><a href="#calendar">收益日历</a><a href="#trades">交易记录</a>
+</nav>
+<div class="tools"><button class="quiet" id="about"><i data-icon="book"></i>回测说明</button><span></span><a class="quiet watch" href="../../">美股盯盘<i data-icon="external"></i></a></div>
+</div></header>
+<main class="wrap">
+<section id="overview" aria-label="策略概览">
+<div class="titleRow"><div><h1>纳指100 高水位保护检验</h1>
+<div class="subline">2016.01.04 – 2026.11.30 · 2,743 日 · 美元税前，已扣成本</div></div>
+<div class="versions"><a href="../">第一轮</a><a href="../v2/">第二轮</a><a href="../v3/">第三轮</a><span>第四轮</span></div></div>
+<div class="verdict"><div><b>0 / 14</b><span>满足全部目标</span></div><div><h2>14 项方案波动都更低，也都跑输持有</h2><p>11 项把最大回撤控制在 25% 以内。主策略 T01 最后连续 1,674 个交易日空仓，累计收益 36.36%，同期持有 QQQ 收益 547.43%。</p></div><button id="browse">全部 14 项 <i data-icon="right"></i></button></div>
+<div class="choiceTitle"><strong>查看方案</strong><span>按测试前登记的顺序编号，点击卡片切换</span></div>
+<div id="picks"></div>
+<noscript>请启用 JavaScript 查看图表，或下载<a href="comparison.csv">测试结果</a>。</noscript>
+<div class="layout">
+<article class="panel chart-panel" id="chartPanel">
+<div class="block-title"><h2>净值与风险</h2><div class="switches" role="group" aria-label="选择指标"><button data-mode="return" aria-pressed="true">累计收益</button><button data-mode="drawdown" aria-pressed="false">回撤</button><button data-mode="volatility" aria-pressed="false">波动</button><button data-mode="position" aria-pressed="false">仓位</button></div></div>
+<div id="metrics"></div>
+<div class="plot-tools"><div id="legends"></div><div class="checks">
+<button id="markers" role="switch" aria-checked="false"><span></span>买卖点</button>
+<button id="overlay" role="switch" aria-checked="false"><span></span>叠加对比</button>
+</div></div>
+<div class="plot" id="plot" tabindex="0" role="group" aria-label="交互曲线，使用左右方向键或在图表上滑动查看每日数值">
+<svg id="curve" role="img" aria-label="回测曲线"></svg>
+<div id="tip" hidden></div></div>
+<div class="chart-bottom"><span id="dateRange"></span><button class="quiet" id="expand" aria-label="放大图表"><i data-icon="expand"></i>放大</button></div>
+</article>
+<aside id="rule" class="panel" aria-live="polite"></aside>
+</div>
+</section>
+
+<section class="panel lower" id="cashcheck">
+<div class="block-title"><h2>低波动来自哪里？</h2><button id="inspectCash" class="outline">查看仓位 ↑</button></div>
+<div id="cashStats"></div><p id="diagnosis" class="explain"></p><p id="rawcase" class="note"></p>
+</section>
+<section class="panel lower" id="review">
+<div class="block-title"><h2>目标与稳定性</h2><span id="verdict" class="badge"></span></div>
+<div id="criteria"></div>
+<div class="analysisGrid"><div><h3>持有体验</h3><div id="experience"></div></div><div><h3>收益来源</h3><div id="contribution"></div></div></div>
+<div id="confidence" class="note"></div>
+<div id="horizon">
+<div class="block-title"><h3>不同持有期的稳定性</h3><div class="switches" role="group" aria-label="选择滚动持有期"><button data-span="252" aria-pressed="true">1 年</button><button data-span="756" aria-pressed="false">3 年</button><button data-span="1260" aria-pressed="false">5 年</button></div></div>
+<p id="rangeNote" class="explain"></p>
+<div id="horizonStats" aria-live="polite"></div>
+<div class="rangeFoot"><span id="spread"></span><a href="horizons.zip" download>下载逐窗结果与算法 ↓</a></div>
+<details><summary>这些窗口如何计算？</summary><p>用已冻结的测试期每日账本，每天向前滚动一个交易日。每年按 252 个交易日计算，沿用实际仓位和现金，按期初净值归一，窗口内重新计算净值峰值。各窗口高度重叠，不能看成独立试验。这里的比例用于判断表现是否依赖持有时段，不替代全期验收。</p>
+<p>两个收益目标同时成立，要求持有收益至少为 1.18 的持有年数次方减 1 再减 20%，至多为 1.25 的持有年数次方减 1 再减 10%。区间只反映数学上的可能性，还需验证实际收益、回撤和波动。图中各行均以全部窗口为分母。</p></details></div>
+</section>
+<section class="panel lower" id="stress">
+<div class="block-title"><h2>压力测试</h2><span class="badge" id="stressWindow"></span></div><div id="scenarios" class="tableScroll"></div>
+<p class="explain">超额为策略与同情景持有累计收益率之差，单位为百分点。信号延迟只推迟基础仓位信号，首日与账户保护逻辑不变。双倍成本包括佣金和滑点。关闭条件单时，盘中保护改用同乘数的收盘保护。仅基础仓位同时关闭净值保护、领先后留存现金和条件单。两组对照均在测试前指定，仅用于分析收益来源。</p>
+</section>
+<section class="panel lower" id="calendar">
+<div class="block-title"><h2>收益日历</h2><div class="switches" role="group" aria-label="日历口径"><button data-cal="strategy" aria-pressed="true">策略</button><button data-cal="benchmark" aria-pressed="false">持有</button><button data-cal="alpha" aria-pressed="false">超额</button></div></div>
+<div class="description"><span id="calLabel"></span><div class="scale"><span>亏损</span><i></i><span>盈利</span></div></div>
+<div id="heatmap"></div><div id="monthDetail"></div>
+</section>
+<section class="panel lower" id="trades">
+<div class="block-title"><h2>交易记录 <span id="tradeCount"></span></h2><button class="outline" id="save"><i data-icon="download"></i>导出 CSV</button></div>
+<div class="filters"><div id="tradeLabel"></div><div><select id="yearFilter" aria-label="选择年份"></select><select id="sideFilter" aria-label="选择买卖方向"><option value="all">全部方向</option><option value="buy">买入</option><option value="sell">卖出</option></select></div></div>
+<div id="tradeTable"></div><div class="pages"><span id="pageLabel"></span><div><button id="prev" class="outline" aria-label="上一页"><i data-icon="left"></i></button><span id="pageN"></span><button id="next" class="outline" aria-label="下一页"><i data-icon="right"></i></button></div></div>
+</section>
+
+<section class="panel lower" id="prospective">
+<div class="block-title"><h2>独立前瞻检验</h2><span class="badge">P01</span></div>
+<p class="explain">另有一项独立登记的方案，从美东 2026 年 12 月 23 日起跟踪 252 个交易日。它与本轮 14 项历史复验分开，期间不根据盈亏改动规则。</p>
+<div class="downloads"><a href="../v3/#prospective">查看前瞻规则与进度 ↗</a></div></section>
+<section class="panel lower" id="evidence">
+<div class="block-title"><h2>研究记录</h2><button class="quiet" id="bottomAbout">回测说明 <i data-icon="book"></i></button></div>
+<p>只展示测试期的表现。2001–2010 年训练，2011–2015 年验证。方案与评测代码在本轮测试前冻结，前三轮已看过同期行情，历史复验仍有选择偏差。14 项方案共用同一段历史，不能视为 14 份独立证据。</p>
+<p id="context"></p>
+<div class="downloads"><a href="https://github.com/BodongDu/ant-watch/commit/5c24d45347a81a43e07291c026882eda05c32af4">测试前登记 ↗</a><a href="comparison.csv" download>全方案与压力表 ↓</a><a href="evidence.zip" download>代码与每日账本 ↓</a><a href="freeze.json" download>冻结记录 ↓</a><a href="rules.json" download>固定参数 ↓</a><a href="report.json" download>测试明细 ↓</a></div>
+</section>
+<footer><div><strong>纳指研究室</strong>　历史模拟不保证未来表现。</div><a href="../../dividend/">红利策略研究 ↗</a></footer>
+</main>
+<dialog id="candidates"><div class="dialog-head"><h2>全部冻结方案</h2><button class="outline close" aria-label="关闭"><i data-icon="close"></i></button></div>
+<div class="dialog-body"><p>按冻结顺序排列。超额单位为百分点，点选方案查看详情。全部方案仅交易 QQQ 和零息现金。</p><div id="choices"></div></div></dialog>
+<dialog id="guide"><div class="dialog-head"><h2>数据与计算方法</h2><button class="outline close" aria-label="关闭"><i data-icon="close"></i></button></div>
+<div class="dialog-body"><h3>如何判断通过</h3><p>同时要求累计超额 10–20 个百分点，252 日复合年化 18%–25%，每日收盘最大回撤不超过 25%，日收益样本标准差按 √252 年化后低于持有。按未舍入值判断。2026 年只到 11 月底。</p>
+<h3>严格分期，保留失败记录</h3><p>2000 年预热。训练与验证分开，两段均用于开发筛选。119 个相互重叠的起投窗口只用于开发。测试账户用 10 万美元重新起步，只继承此前已知指标。T01 是唯一预定主策略，另有 13 项并行方案。默认卡片展示主策略、组合信号与固定乘数对照。</p>
+<h3>信号与成交</h3><p>使用 <a href="https://indexes.nasdaqomx.com/Index/Overview/NDX">NDX</a> 和 <a href="https://www.invesco.com/qqq-etf/en/home.html">QQQ</a> 的历史量价信息，只持有 QQQ 和零息现金。首日按开盘资金预算买入整股。此后按前收盘确定次日订单，每日最多一笔，单边佣金万六、每笔最低 1 美元，每股另计 1 美分滑点。单日不超过此前五日最低成交量的 1%。原有持仓在除息日确认应收，支付日或随后首个交易日收盘入账。期末按收盘价计市值，无强制平仓。未计个人税费与汇率。</p>
+<h3>高水位保护与现金</h3><p>取账户历次日终净值最高值的 77% 作为风险预算参考线。跌至该线时风险预算可能归零，零息现金无法自行恢复净值。跳空和成交时差可能令实际回撤超过预算。账户盈利至少 15% 且领先持有至少 14.5 个百分点后，按基准持有股数限制仓位，领先超过 15.5 个百分点时逐步留出现金。领先不足 10.5 个百分点或跌破本金时解除。</p>
+<p>没有计划成交时，部分规则可能挂出按前收盘信息确定的单笔限价单或停止单。盘中需穿透一美分，跳空按交易方向处理，日线无法还原逐笔成交队列。所有模拟均有成交偏差风险。</p>
+<h3>风险统计</h3><p>图中波动为最近 63 个交易日的年化波动，头部统计为测试期整体波动。滚动年为连续 252 个交易日，窗口相互重叠。剔除最强年份按年对数收益差选择，删除后复合其余年度，不重新交易。以 20 日为块，同步重采样双方日对数收益 5,000 次，展示年化对数收益差 95% 分位区间。未校正多重检验，也无法消除已知历史的偏差。</p>
+<h3>数据来源</h3><p><a href="https://finance.yahoo.com/quote/QQQ/history/">Yahoo Finance 日线</a>、<a href="https://dividendhistory.org/payout/QQQ/">Dividend History</a>、<a href="https://www.digrin.com/stocks/detail/QQQ/">Digrin</a> 及 <a href="https://infomemo.theocc.com/infomemos?number=53848">OCC 特别股息通知</a>。这里展示历史实验，无实时信号或实盘承诺。</p>
+</div></dialog>
+<dialog id="zoom"><div class="zoom-row"><strong id="zoomName"></strong><button class="outline close" aria-label="关闭放大视图"><i data-icon="close"></i></button></div><div id="zoomMount"></div></dialog>
+<dialog id="orderInfo"><div class="dialog-head"><h2>模拟成交详情</h2><button class="outline close" aria-label="关闭成交详情"><i data-icon="close"></i></button></div><div id="orderBody" class="dialog-body"></div></dialog>
+</body></html>
