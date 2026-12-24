@@ -1,0 +1,26 @@
+[
+ {
+  "budget": 15,
+  "equity": 30,
+  "index": 20,
+  "look": 126,
+  "period": "W-FRI",
+  "uid": "V15"
+ },
+ {
+  "budget": 17,
+  "equity": 30,
+  "index": 20,
+  "look": 63,
+  "period": "W-FRI",
+  "uid": "V17"
+ },
+ {
+  "budget": 19,
+  "equity": 30,
+  "index": 20,
+  "look": 126,
+  "period": "M",
+  "uid": "V19"
+ }
+]

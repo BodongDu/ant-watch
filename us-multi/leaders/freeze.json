@@ -1,0 +1,64 @@
+{
+ "design": "237fe707c321c8b014069e75392c93eb4b665c86",
+ "plans": [
+  {
+   "budget": 15,
+   "equity": 30,
+   "index": 20,
+   "look": 126,
+   "period": "W-FRI",
+   "uid": "V15"
+  },
+  {
+   "budget": 17,
+   "equity": 30,
+   "index": 20,
+   "look": 63,
+   "period": "W-FRI",
+   "uid": "V17"
+  },
+  {
+   "budget": 19,
+   "equity": 30,
+   "index": 20,
+   "look": 126,
+   "period": "M",
+   "uid": "V19"
+  }
+ ],
+ "sha256": {
+  "account.py": "0b5c3d8e8175da8239efefd3aa6322903cc49920ab980e2ab66fdaf13b580858",
+  "design.md": "2b23b556bc882b898a84b4a2e6a60d6397236cc81797fd948c9163d413a965f0",
+  "dev/check.csv": "64f894f3f5a50c6c0f36a0e9b32b8bb2c52442da61a88d7b16729d8df13484a7",
+  "dev/fit.csv": "f550683c6eb8cde6376d22ace7a855c234b1cafc96dc5a138f97f21e6946c291",
+  "dev/plans.json": "1ffa2b0beeabf2c5fd97a4a86ac68d5630e09afc95982c6da9a6218bfd71d556",
+  "dev/selection.json": "0007d24aea2fb5a35eb446e43b960ae7641954be957e0a40c05078896a3d9eea",
+  "evaluate.py": "f56d5b6c6437c4b8cb390c15a8b3d235e8171c663aefd5f466745f0cce038510",
+  "input/closed.json": "a884b93a1e8b38e6f16ea71b3c60013a765617d405f01cdd3831b5a3501cacc0",
+  "input/early.csv": "c5fd9cc4187b71f51f7dce21d9ce75fb3c29c2b5d81a77d53c2913dabc9cd1d1",
+  "input/equity.npz": "81d33d2719202856d4fc83d3cf2f54dd29606664f354288f20c4ee61b11a1a7c",
+  "input/members.csv": "3d4875f06c0ced1593f823860b7c762c93280ab9208eb8180c5bc8517334248c",
+  "input/proxies.csv": "3630c80554089100f330d4d5a9df0484402120f0736230b7f371f2c5eb68c4a1",
+  "input/roster.json": "112253a83fa56c1bfa82cc993cff67f2757af740a1f3347978736bf507d0532b",
+  "input/sources.json": "77062302aa066f45b225eba39daa8a73ab78725c78bdde4b2cfd37fd769ba7bd",
+  "input/train.csv": "e2cb622008d4b0fdf819da65cf6cd6d23453496c9bc0d90a2a32770af9022fb8",
+  "input/validation.csv": "649b4210a2afb24b2ca1913bdb47baebb27fc238fbe5b52dc638fcc5680dd64d",
+  "isolated.py": "adaf9945aeac3edcf82c94880cea93982f442c0247f55ba91d5aa308ac504e5f",
+  "lock.py": "921cbda7badf06e01e50d5b046875b22c7f11aaa91feceaa02889a96fee00ed9",
+  "model.py": "39d11e384e7d85320533f4f27a9b420dbf78a425c279a9f99b724402b799dc98",
+  "prep.py": "f96160b9b33e029ab33595dd490c02b3f631b65ad7da685009f87a0ec47a86f3",
+  "signals.py": "fbe4a097aed4108ed35416b11c9300fbd60639deedc41ab28dde5fa18acfb006",
+  "verify.py": "254416d1276768f884ac7f15dc264161f5a19a8b857e95478ebacf5570b95d41"
+ },
+ "testETF": "a1db6b6766f14b5051f0030c54c38dfa0374fbecbc7ae8dd1755e1e6a550b5e3",
+ "testStocks": {
+  "AVGO": "09877ba51681323a3fb6a144fac735c9bedcb338de5fc06c54d044f30c3a8ea9",
+  "MCHP": "21fbab7389a1e15978bfa0d892a8b4ff5615d18e728bcac506c41008aa85a11f",
+  "NVDA": "00d4ea56fbb46031a3e8732e5cb44c4af3e6e186a74f252587ca2380b9976d36"
+ },
+ "testWindow": [
+  "2016-01-04",
+  "2026-11-30"
+ ],
+ "utc": "2026-12-24T09:29:57.177890+00:00"
+}
