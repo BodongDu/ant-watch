@@ -1,0 +1,1166 @@
+[
+  {
+    "uid": "LF01",
+    "start": "1996",
+    "group": "etf",
+    "rank": 1,
+    "asset": "XLV",
+    "config": 16,
+    "params": {
+      "name": "XLV",
+      "method": "fit",
+      "freq": "m",
+      "w": 0.45,
+      "safe": "IEF",
+      "n": 200,
+      "keep": 0.6
+    }
+  },
+  {
+    "uid": "LF02",
+    "start": "1996",
+    "group": "etf",
+    "rank": 2,
+    "asset": "XLY",
+    "config": 75,
+    "params": {
+      "name": "XLY",
+      "method": "fit",
+      "freq": "m",
+      "w": 0.55,
+      "safe": "TLT",
+      "n": 150,
+      "keep": 0.25
+    }
+  },
+  {
+    "uid": "LF03",
+    "start": "1996",
+    "group": "etf",
+    "rank": 3,
+    "asset": "IBB",
+    "config": 292,
+    "params": {
+      "name": "IBB",
+      "method": "fit",
+      "freq": "q",
+      "w": 0.45,
+      "safe": "TLT",
+      "n": 150,
+      "keep": 0.6
+    }
+  },
+  {
+    "uid": "LF04",
+    "start": "1996",
+    "group": "etf",
+    "rank": 4,
+    "asset": "SPY",
+    "config": 345,
+    "params": {
+      "name": "SPY",
+      "method": "fit",
+      "freq": "q",
+      "w": 0.55,
+      "safe": "TLT",
+      "n": 150,
+      "keep": 0.25
+    }
+  },
+  {
+    "uid": "LF05",
+    "start": "1996",
+    "group": "etf",
+    "rank": 5,
+    "asset": "QQQ",
+    "config": 282,
+    "params": {
+      "name": "QQQ",
+      "method": "fit",
+      "freq": "q",
+      "w": 0.45,
+      "safe": "IEF",
+      "n": 150,
+      "keep": 0.25
+    }
+  },
+  {
+    "uid": "LF06",
+    "start": "1996",
+    "group": "etf",
+    "rank": 6,
+    "asset": "IWD",
+    "config": 282,
+    "params": {
+      "name": "IWD",
+      "method": "fit",
+      "freq": "q",
+      "w": 0.45,
+      "safe": "IEF",
+      "n": 150,
+      "keep": 0.25
+    }
+  },
+  {
+    "uid": "LF07",
+    "start": "1996",
+    "group": "etf",
+    "rank": 7,
+    "asset": "IWF",
+    "config": 78,
+    "params": {
+      "name": "IWF",
+      "method": "fit",
+      "freq": "m",
+      "w": 0.55,
+      "safe": "TLT",
+      "n": 200,
+      "keep": 0.25
+    }
+  },
+  {
+    "uid": "LF08",
+    "start": "1996",
+    "group": "etf",
+    "rank": 8,
+    "asset": "MDY",
+    "config": 279,
+    "params": {
+      "name": "MDY",
+      "method": "fit",
+      "freq": "q",
+      "w": 0.45,
+      "safe": "IEF",
+      "n": 90,
+      "keep": 0.25
+    }
+  },
+  {
+    "uid": "LF09",
+    "start": "1996",
+    "group": "etf",
+    "rank": 9,
+    "asset": "XLI",
+    "config": 279,
+    "params": {
+      "name": "XLI",
+      "method": "fit",
+      "freq": "q",
+      "w": 0.45,
+      "safe": "IEF",
+      "n": 90,
+      "keep": 0.25
+    }
+  },
+  {
+    "uid": "LF10",
+    "start": "1996",
+    "group": "etf",
+    "rank": 10,
+    "asset": "XLP",
+    "config": 343,
+    "params": {
+      "name": "XLP",
+      "method": "fit",
+      "freq": "q",
+      "w": 0.55,
+      "safe": "TLT",
+      "n": 90,
+      "keep": 0.6
+    }
+  },
+  {
+    "uid": "LF11",
+    "start": "1996",
+    "group": "etf",
+    "rank": 11,
+    "asset": "XLK",
+    "config": 285,
+    "params": {
+      "name": "XLK",
+      "method": "fit",
+      "freq": "q",
+      "w": 0.45,
+      "safe": "IEF",
+      "n": 200,
+      "keep": 0.25
+    }
+  },
+  {
+    "uid": "LF12",
+    "start": "1996",
+    "group": "etf",
+    "rank": 12,
+    "asset": "IWM",
+    "config": 292,
+    "params": {
+      "name": "IWM",
+      "method": "fit",
+      "freq": "q",
+      "w": 0.45,
+      "safe": "TLT",
+      "n": 150,
+      "keep": 0.6
+    }
+  },
+  {
+    "uid": "LF13",
+    "start": "1996",
+    "group": "etf",
+    "rank": 13,
+    "asset": "IGV",
+    "config": 295,
+    "params": {
+      "name": "IGV",
+      "method": "fit",
+      "freq": "q",
+      "w": 0.45,
+      "safe": "TLT",
+      "n": 200,
+      "keep": 0.6
+    }
+  },
+  {
+    "uid": "LF14",
+    "start": "1996",
+    "group": "etf",
+    "rank": 14,
+    "asset": "XLF",
+    "config": 291,
+    "params": {
+      "name": "XLF",
+      "method": "fit",
+      "freq": "q",
+      "w": 0.45,
+      "safe": "TLT",
+      "n": 150,
+      "keep": 0.25
+    }
+  },
+  {
+    "uid": "LF15",
+    "start": "1996",
+    "group": "etf",
+    "rank": 15,
+    "asset": "XLU",
+    "config": 15,
+    "params": {
+      "name": "XLU",
+      "method": "fit",
+      "freq": "m",
+      "w": 0.45,
+      "safe": "IEF",
+      "n": 200,
+      "keep": 0.25
+    }
+  },
+  {
+    "uid": "LF16",
+    "start": "1996",
+    "group": "etf",
+    "rank": 16,
+    "asset": "all",
+    "config": 45,
+    "params": {
+      "name": "all",
+      "method": "rotation",
+      "freq": "m",
+      "w": 0.5,
+      "safe": "barbell",
+      "n": 150,
+      "keep": 0.4,
+      "look": 250,
+      "count": 1
+    }
+  },
+  {
+    "uid": "LF17",
+    "start": "1996",
+    "group": "etf",
+    "rank": 17,
+    "asset": "growth",
+    "config": 47,
+    "params": {
+      "name": "growth",
+      "method": "rotation",
+      "freq": "m",
+      "w": 0.5,
+      "safe": "barbell",
+      "n": 150,
+      "keep": 0.4,
+      "look": 250,
+      "count": 3
+    }
+  },
+  {
+    "uid": "LF18",
+    "start": "1996",
+    "group": "etf",
+    "rank": 18,
+    "asset": "VNQ",
+    "config": 12,
+    "params": {
+      "name": "VNQ",
+      "method": "fit",
+      "freq": "m",
+      "w": 0.45,
+      "safe": "IEF",
+      "n": 150,
+      "keep": 0.25
+    }
+  },
+  {
+    "uid": "LF19",
+    "start": "1996",
+    "group": "etf",
+    "rank": 19,
+    "asset": "XLB",
+    "config": 289,
+    "params": {
+      "name": "XLB",
+      "method": "fit",
+      "freq": "q",
+      "w": 0.45,
+      "safe": "TLT",
+      "n": 90,
+      "keep": 0.6
+    }
+  },
+  {
+    "uid": "LF20",
+    "start": "1996",
+    "group": "etf",
+    "rank": 20,
+    "asset": "EFA",
+    "config": 348,
+    "params": {
+      "name": "EFA",
+      "method": "fit",
+      "freq": "q",
+      "w": 0.55,
+      "safe": "TLT",
+      "n": 200,
+      "keep": 0.25
+    }
+  },
+  {
+    "uid": "LF21",
+    "start": "1996",
+    "group": "etf",
+    "rank": 21,
+    "asset": "growth",
+    "config": 44,
+    "params": {
+      "name": "growth",
+      "method": "mix",
+      "freq": "m",
+      "w": 0.5,
+      "safe": "barbell",
+      "n": 150,
+      "keep": 0.4,
+      "look": 189,
+      "count": 3
+    }
+  },
+  {
+    "uid": "LF22",
+    "start": "1996",
+    "group": "etf",
+    "rank": 22,
+    "asset": "SOXX",
+    "config": 24,
+    "params": {
+      "name": "SOXX",
+      "method": "fit",
+      "freq": "m",
+      "w": 0.45,
+      "safe": "TLT",
+      "n": 200,
+      "keep": 0.25
+    }
+  },
+  {
+    "uid": "LF23",
+    "start": "1996",
+    "group": "etf",
+    "rank": 23,
+    "asset": "growth",
+    "config": 284,
+    "params": {
+      "name": "growth",
+      "method": "risk",
+      "freq": "q",
+      "w": 0.5,
+      "safe": "barbell",
+      "n": 150,
+      "keep": 0.4,
+      "look": 189,
+      "count": 3
+    }
+  },
+  {
+    "uid": "LF24",
+    "start": "1996",
+    "group": "etf",
+    "rank": 24,
+    "asset": "all",
+    "config": 41,
+    "params": {
+      "name": "all",
+      "method": "risk",
+      "freq": "m",
+      "w": 0.5,
+      "safe": "barbell",
+      "n": 150,
+      "keep": 0.4,
+      "look": 189,
+      "count": 3
+    }
+  },
+  {
+    "uid": "LF25",
+    "start": "1996",
+    "group": "etf",
+    "rank": 25,
+    "asset": "sectors",
+    "config": 272,
+    "params": {
+      "name": "sectors",
+      "method": "rotation",
+      "freq": "q",
+      "w": 0.5,
+      "safe": "barbell",
+      "n": 150,
+      "keep": 0.4,
+      "look": 126,
+      "count": 3
+    }
+  },
+  {
+    "uid": "LF26",
+    "start": "1996",
+    "group": "etf",
+    "rank": 26,
+    "asset": "sectors",
+    "config": 59,
+    "params": {
+      "name": "sectors",
+      "method": "risk",
+      "freq": "m",
+      "w": 0.5,
+      "safe": "adaptive",
+      "n": 150,
+      "keep": 0.4,
+      "look": 126,
+      "count": 3
+    }
+  },
+  {
+    "uid": "LF27",
+    "start": "1996",
+    "group": "etf",
+    "rank": 27,
+    "asset": "XLE",
+    "config": 288,
+    "params": {
+      "name": "XLE",
+      "method": "fit",
+      "freq": "q",
+      "w": 0.45,
+      "safe": "TLT",
+      "n": 90,
+      "keep": 0.25
+    }
+  },
+  {
+    "uid": "LF28",
+    "start": "1996",
+    "group": "etf",
+    "rank": 28,
+    "asset": "sectors",
+    "config": 62,
+    "params": {
+      "name": "sectors",
+      "method": "mix",
+      "freq": "m",
+      "w": 0.5,
+      "safe": "adaptive",
+      "n": 150,
+      "keep": 0.4,
+      "look": 126,
+      "count": 3
+    }
+  },
+  {
+    "uid": "LF29",
+    "start": "1996",
+    "group": "etf",
+    "rank": 29,
+    "asset": "all",
+    "config": 287,
+    "params": {
+      "name": "all",
+      "method": "mix",
+      "freq": "q",
+      "w": 0.5,
+      "safe": "barbell",
+      "n": 150,
+      "keep": 0.4,
+      "look": 189,
+      "count": 3
+    }
+  },
+  {
+    "uid": "LF30",
+    "start": "1996",
+    "group": "etf",
+    "rank": 30,
+    "asset": "EEM",
+    "config": 294,
+    "params": {
+      "name": "EEM",
+      "method": "fit",
+      "freq": "q",
+      "w": 0.45,
+      "safe": "TLT",
+      "n": 200,
+      "keep": 0.25
+    }
+  },
+  {
+    "uid": "LE01",
+    "start": "1996",
+    "group": "stock",
+    "rank": 1,
+    "asset": "GILD",
+    "config": 2,
+    "params": {
+      "name": "GILD",
+      "method": "budget",
+      "freq": "w",
+      "w": 0.65,
+      "safe": "GLD",
+      "n": 63,
+      "limit": 0.18
+    },
+    "prior": "S197C"
+  },
+  {
+    "uid": "LE02",
+    "start": "1996",
+    "group": "stock",
+    "rank": 2,
+    "asset": "MNST",
+    "config": 2,
+    "params": {
+      "name": "MNST",
+      "method": "budget",
+      "freq": "w",
+      "w": 0.65,
+      "safe": "GLD",
+      "n": 63,
+      "limit": 0.18
+    },
+    "prior": "S306C"
+  },
+  {
+    "uid": "LE03",
+    "start": "1996",
+    "group": "stock",
+    "rank": 3,
+    "asset": "ORLY",
+    "config": 2,
+    "params": {
+      "name": "ORLY",
+      "method": "budget",
+      "freq": "w",
+      "w": 0.65,
+      "safe": "GLD",
+      "n": 63,
+      "limit": 0.18
+    },
+    "prior": "S346C"
+  },
+  {
+    "uid": "SF01",
+    "start": "2006",
+    "group": "etf",
+    "rank": 1,
+    "asset": "IBB",
+    "config": 290,
+    "params": {
+      "name": "IBB",
+      "method": "fit",
+      "freq": "q",
+      "w": 0.45,
+      "safe": "TLT",
+      "n": 90,
+      "keep": 1.0
+    }
+  },
+  {
+    "uid": "SF02",
+    "start": "2006",
+    "group": "etf",
+    "rank": 2,
+    "asset": "XLY",
+    "config": 342,
+    "params": {
+      "name": "XLY",
+      "method": "fit",
+      "freq": "q",
+      "w": 0.55,
+      "safe": "TLT",
+      "n": 90,
+      "keep": 0.25
+    }
+  },
+  {
+    "uid": "SF03",
+    "start": "2006",
+    "group": "etf",
+    "rank": 3,
+    "asset": "XLV",
+    "config": 78,
+    "params": {
+      "name": "XLV",
+      "method": "fit",
+      "freq": "m",
+      "w": 0.55,
+      "safe": "TLT",
+      "n": 200,
+      "keep": 0.25
+    }
+  },
+  {
+    "uid": "SF04",
+    "start": "2006",
+    "group": "etf",
+    "rank": 4,
+    "asset": "IWF",
+    "config": 342,
+    "params": {
+      "name": "IWF",
+      "method": "fit",
+      "freq": "q",
+      "w": 0.55,
+      "safe": "TLT",
+      "n": 90,
+      "keep": 0.25
+    }
+  },
+  {
+    "uid": "SF05",
+    "start": "2006",
+    "group": "etf",
+    "rank": 5,
+    "asset": "QQQ",
+    "config": 279,
+    "params": {
+      "name": "QQQ",
+      "method": "fit",
+      "freq": "q",
+      "w": 0.45,
+      "safe": "IEF",
+      "n": 90,
+      "keep": 0.25
+    }
+  },
+  {
+    "uid": "SF06",
+    "start": "2006",
+    "group": "etf",
+    "rank": 6,
+    "asset": "SPY",
+    "config": 345,
+    "params": {
+      "name": "SPY",
+      "method": "fit",
+      "freq": "q",
+      "w": 0.55,
+      "safe": "TLT",
+      "n": 150,
+      "keep": 0.25
+    }
+  },
+  {
+    "uid": "SF07",
+    "start": "2006",
+    "group": "etf",
+    "rank": 7,
+    "asset": "XLI",
+    "config": 345,
+    "params": {
+      "name": "XLI",
+      "method": "fit",
+      "freq": "q",
+      "w": 0.55,
+      "safe": "TLT",
+      "n": 150,
+      "keep": 0.25
+    }
+  },
+  {
+    "uid": "SF08",
+    "start": "2006",
+    "group": "etf",
+    "rank": 8,
+    "asset": "MDY",
+    "config": 342,
+    "params": {
+      "name": "MDY",
+      "method": "fit",
+      "freq": "q",
+      "w": 0.55,
+      "safe": "TLT",
+      "n": 90,
+      "keep": 0.25
+    }
+  },
+  {
+    "uid": "SF09",
+    "start": "2006",
+    "group": "etf",
+    "rank": 9,
+    "asset": "IWD",
+    "config": 342,
+    "params": {
+      "name": "IWD",
+      "method": "fit",
+      "freq": "q",
+      "w": 0.55,
+      "safe": "TLT",
+      "n": 90,
+      "keep": 0.25
+    }
+  },
+  {
+    "uid": "SF10",
+    "start": "2006",
+    "group": "etf",
+    "rank": 10,
+    "asset": "growth",
+    "config": 274,
+    "params": {
+      "name": "growth",
+      "method": "risk",
+      "freq": "q",
+      "w": 0.5,
+      "safe": "barbell",
+      "n": 150,
+      "keep": 0.4,
+      "look": 126,
+      "count": 2
+    }
+  },
+  {
+    "uid": "SF11",
+    "start": "2006",
+    "group": "etf",
+    "rank": 11,
+    "asset": "growth",
+    "config": 281,
+    "params": {
+      "name": "growth",
+      "method": "rotation",
+      "freq": "q",
+      "w": 0.5,
+      "safe": "barbell",
+      "n": 150,
+      "keep": 0.4,
+      "look": 189,
+      "count": 3
+    }
+  },
+  {
+    "uid": "SF12",
+    "start": "2006",
+    "group": "etf",
+    "rank": 12,
+    "asset": "XLK",
+    "config": 279,
+    "params": {
+      "name": "XLK",
+      "method": "fit",
+      "freq": "q",
+      "w": 0.45,
+      "safe": "IEF",
+      "n": 90,
+      "keep": 0.25
+    }
+  },
+  {
+    "uid": "SF13",
+    "start": "2006",
+    "group": "etf",
+    "rank": 13,
+    "asset": "XLP",
+    "config": 396,
+    "params": {
+      "name": "XLP",
+      "method": "fit",
+      "freq": "q",
+      "w": 0.65,
+      "safe": "TLT",
+      "n": 90,
+      "keep": 0.25
+    }
+  },
+  {
+    "uid": "SF14",
+    "start": "2006",
+    "group": "etf",
+    "rank": 14,
+    "asset": "growth",
+    "config": 71,
+    "params": {
+      "name": "growth",
+      "method": "mix",
+      "freq": "m",
+      "w": 0.5,
+      "safe": "adaptive",
+      "n": 150,
+      "keep": 0.4,
+      "look": 189,
+      "count": 3
+    }
+  },
+  {
+    "uid": "SF15",
+    "start": "2006",
+    "group": "etf",
+    "rank": 15,
+    "asset": "IGV",
+    "config": 289,
+    "params": {
+      "name": "IGV",
+      "method": "fit",
+      "freq": "q",
+      "w": 0.45,
+      "safe": "TLT",
+      "n": 90,
+      "keep": 0.6
+    }
+  },
+  {
+    "uid": "SF16",
+    "start": "2006",
+    "group": "etf",
+    "rank": 16,
+    "asset": "IWM",
+    "config": 342,
+    "params": {
+      "name": "IWM",
+      "method": "fit",
+      "freq": "q",
+      "w": 0.55,
+      "safe": "TLT",
+      "n": 90,
+      "keep": 0.25
+    }
+  },
+  {
+    "uid": "SF17",
+    "start": "2006",
+    "group": "etf",
+    "rank": 17,
+    "asset": "SOXX",
+    "config": 288,
+    "params": {
+      "name": "SOXX",
+      "method": "fit",
+      "freq": "q",
+      "w": 0.45,
+      "safe": "TLT",
+      "n": 90,
+      "keep": 0.25
+    }
+  },
+  {
+    "uid": "SF18",
+    "start": "2006",
+    "group": "etf",
+    "rank": 18,
+    "asset": "XLB",
+    "config": 288,
+    "params": {
+      "name": "XLB",
+      "method": "fit",
+      "freq": "q",
+      "w": 0.45,
+      "safe": "TLT",
+      "n": 90,
+      "keep": 0.25
+    }
+  },
+  {
+    "uid": "SF19",
+    "start": "2006",
+    "group": "etf",
+    "rank": 19,
+    "asset": "sectors",
+    "config": 65,
+    "params": {
+      "name": "sectors",
+      "method": "rotation",
+      "freq": "m",
+      "w": 0.5,
+      "safe": "adaptive",
+      "n": 150,
+      "keep": 0.4,
+      "look": 189,
+      "count": 3
+    }
+  },
+  {
+    "uid": "SF20",
+    "start": "2006",
+    "group": "etf",
+    "rank": 20,
+    "asset": "XLF",
+    "config": 282,
+    "params": {
+      "name": "XLF",
+      "method": "fit",
+      "freq": "q",
+      "w": 0.45,
+      "safe": "IEF",
+      "n": 150,
+      "keep": 0.25
+    }
+  },
+  {
+    "uid": "SF21",
+    "start": "2006",
+    "group": "etf",
+    "rank": 21,
+    "asset": "XLU",
+    "config": 15,
+    "params": {
+      "name": "XLU",
+      "method": "fit",
+      "freq": "m",
+      "w": 0.45,
+      "safe": "IEF",
+      "n": 200,
+      "keep": 0.25
+    }
+  },
+  {
+    "uid": "SF22",
+    "start": "2006",
+    "group": "etf",
+    "rank": 22,
+    "asset": "sectors",
+    "config": 68,
+    "params": {
+      "name": "sectors",
+      "method": "risk",
+      "freq": "m",
+      "w": 0.5,
+      "safe": "adaptive",
+      "n": 150,
+      "keep": 0.4,
+      "look": 189,
+      "count": 3
+    }
+  },
+  {
+    "uid": "SF23",
+    "start": "2006",
+    "group": "etf",
+    "rank": 23,
+    "asset": "VNQ",
+    "config": 12,
+    "params": {
+      "name": "VNQ",
+      "method": "fit",
+      "freq": "m",
+      "w": 0.45,
+      "safe": "IEF",
+      "n": 150,
+      "keep": 0.25
+    }
+  },
+  {
+    "uid": "SF24",
+    "start": "2006",
+    "group": "etf",
+    "rank": 24,
+    "asset": "sectors",
+    "config": 62,
+    "params": {
+      "name": "sectors",
+      "method": "mix",
+      "freq": "m",
+      "w": 0.5,
+      "safe": "adaptive",
+      "n": 150,
+      "keep": 0.4,
+      "look": 126,
+      "count": 3
+    }
+  },
+  {
+    "uid": "SF25",
+    "start": "2006",
+    "group": "etf",
+    "rank": 25,
+    "asset": "all",
+    "config": 56,
+    "params": {
+      "name": "all",
+      "method": "rotation",
+      "freq": "m",
+      "w": 0.5,
+      "safe": "adaptive",
+      "n": 150,
+      "keep": 0.4,
+      "look": 126,
+      "count": 3
+    }
+  },
+  {
+    "uid": "SF26",
+    "start": "2006",
+    "group": "etf",
+    "rank": 26,
+    "asset": "EFA",
+    "config": 279,
+    "params": {
+      "name": "EFA",
+      "method": "fit",
+      "freq": "q",
+      "w": 0.45,
+      "safe": "IEF",
+      "n": 90,
+      "keep": 0.25
+    }
+  },
+  {
+    "uid": "SF27",
+    "start": "2006",
+    "group": "etf",
+    "rank": 27,
+    "asset": "XLE",
+    "config": 288,
+    "params": {
+      "name": "XLE",
+      "method": "fit",
+      "freq": "q",
+      "w": 0.45,
+      "safe": "TLT",
+      "n": 90,
+      "keep": 0.25
+    }
+  },
+  {
+    "uid": "SF28",
+    "start": "2006",
+    "group": "etf",
+    "rank": 28,
+    "asset": "all",
+    "config": 275,
+    "params": {
+      "name": "all",
+      "method": "risk",
+      "freq": "q",
+      "w": 0.5,
+      "safe": "barbell",
+      "n": 150,
+      "keep": 0.4,
+      "look": 126,
+      "count": 3
+    }
+  },
+  {
+    "uid": "SF29",
+    "start": "2006",
+    "group": "etf",
+    "rank": 29,
+    "asset": "EEM",
+    "config": 288,
+    "params": {
+      "name": "EEM",
+      "method": "fit",
+      "freq": "q",
+      "w": 0.45,
+      "safe": "TLT",
+      "n": 90,
+      "keep": 0.25
+    }
+  },
+  {
+    "uid": "SF30",
+    "start": "2006",
+    "group": "etf",
+    "rank": 30,
+    "asset": "all",
+    "config": 60,
+    "params": {
+      "name": "all",
+      "method": "mix",
+      "freq": "m",
+      "w": 0.5,
+      "safe": "adaptive",
+      "n": 150,
+      "keep": 0.4,
+      "look": 126,
+      "count": 1
+    }
+  },
+  {
+    "uid": "SE01",
+    "start": "2006",
+    "group": "stock",
+    "rank": 1,
+    "asset": "ORLY",
+    "config": 4,
+    "params": {
+      "name": "ORLY",
+      "method": "defensive",
+      "freq": "m",
+      "w": 0.6,
+      "safe": "GLD",
+      "n": 150,
+      "keep": 0.5
+    },
+    "prior": "S346E"
+  },
+  {
+    "uid": "SE02",
+    "start": "2006",
+    "group": "stock",
+    "rank": 2,
+    "asset": "HRL",
+    "config": 4,
+    "params": {
+      "name": "HRL",
+      "method": "defensive",
+      "freq": "m",
+      "w": 0.6,
+      "safe": "GLD",
+      "n": 150,
+      "keep": 0.5
+    },
+    "prior": "S229E"
+  },
+  {
+    "uid": "SE03",
+    "start": "2006",
+    "group": "stock",
+    "rank": 3,
+    "asset": "MNST",
+    "config": 2,
+    "params": {
+      "name": "MNST",
+      "method": "budget",
+      "freq": "w",
+      "w": 0.65,
+      "safe": "GLD",
+      "n": 63,
+      "limit": 0.18
+    },
+    "prior": "S306C"
+  }
+]
