@@ -1,0 +1,36 @@
+{
+ "design": "79bbf4e8cd561fb665994ec51039d3ba60c151e8",
+ "plans": [
+  {
+   "band": 8,
+   "freq": "M",
+   "stock": "AAPL",
+   "uid": "LM"
+  },
+  {
+   "band": 6,
+   "freq": "Q",
+   "stock": "AAPL",
+   "uid": "LQ"
+  },
+  {
+   "band": 8,
+   "freq": "H",
+   "stock": "AAPL",
+   "uid": "LH"
+  }
+ ],
+ "sha256": {
+  "flow.py": "4d3304493abcd32e2f8d13d8079baacd7146cc74ce3dd9e8424d3f7f641b88e9",
+  "flow_isolated.py": "3cbf1923ecff0bc919b72c7bd13287d64fcc6d54a394ebb05ff9790b3b6f1d11",
+  "flow_test.py": "57dbe76be294d8473d29f4153b8a4bd0a658e33426d0de115466efd34ee5ddb7",
+  "freeze.json": "3d0302cc9a32127f372e1e04799b03ee7240f69a37e13789e6f08b537926534c",
+  "liquid/design.md": "6a079e54c8bdc8e365f183b9815575e25b3709ffc2b1603f3a6b580337ad9c16",
+  "liquid/dev/check.csv": "507636a6157e2d8ad72eb16e62e5dbaf576ef749a72a02aa37171e6046b47f32",
+  "liquid/dev/fit.csv": "ed65d16b599f48ec55917c62515eb4b921d2f3e8a0b58efc697b415db8a4baec",
+  "liquid/dev/plans.json": "2eaec8576f7db85921f7c7055c7f6e2bbf26da14daad1a8b8d0218df178dbcd3",
+  "liquid/dev/roster.json": "dc40f60d1060e7ea9a87a18a4ed2beaec0bf812bd0265c7401b77614ff91da78"
+ },
+ "stocksha": "e9ee8780843897cb213fd4c13ee210525051436c1cf29105a4bb367b4a56a8d0",
+ "utc": "2026-12-24T09:34:58.590144+00:00"
+}

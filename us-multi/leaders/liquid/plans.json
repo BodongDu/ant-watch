@@ -1,0 +1,20 @@
+[
+ {
+  "band": 8,
+  "freq": "M",
+  "stock": "AAPL",
+  "uid": "LM"
+ },
+ {
+  "band": 6,
+  "freq": "Q",
+  "stock": "AAPL",
+  "uid": "LQ"
+ },
+ {
+  "band": 8,
+  "freq": "H",
+  "stock": "AAPL",
+  "uid": "LH"
+ }
+]

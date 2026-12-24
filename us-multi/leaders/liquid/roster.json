@@ -1,0 +1,143 @@
+{
+ "test": {
+  "eligible": 382,
+  "pick": "AAPL",
+  "roster": "2015-12-29",
+  "top": [
+   {
+    "median": 5738493279.633331,
+    "symbol": "AAPL"
+   },
+   {
+    "median": 2143844280.1906586,
+    "symbol": "META"
+   },
+   {
+    "median": 1514715233.5567474,
+    "symbol": "AMZN"
+   },
+   {
+    "median": 1468274334.2082977,
+    "symbol": "MSFT"
+   },
+   {
+    "median": 1362217932.3387146,
+    "symbol": "NFLX"
+   },
+   {
+    "median": 1242162640.4414177,
+    "symbol": "BAC"
+   },
+   {
+    "median": 1207766060.9970093,
+    "symbol": "GOOGL"
+   },
+   {
+    "median": 1109759569.983673,
+    "symbol": "XOM"
+   },
+   {
+    "median": 1067111837.3622894,
+    "symbol": "GOOG"
+   },
+   {
+    "median": 1060994817.1955109,
+    "symbol": "GILD"
+   }
+  ]
+ },
+ "training": {
+  "eligible": 119,
+  "pick": "INTC",
+  "roster": "1996-01-02",
+  "top": [
+   {
+    "median": 543212017.4877167,
+    "symbol": "INTC"
+   },
+   {
+    "median": 349760800.0,
+    "symbol": "MSFT"
+   },
+   {
+    "median": 252050477.95329285,
+    "symbol": "IBM"
+   },
+   {
+    "median": 233339500.0,
+    "symbol": "MU"
+   },
+   {
+    "median": 197470151.4279127,
+    "symbol": "CSCO"
+   },
+   {
+    "median": 166641650.0,
+    "symbol": "AMAT"
+   },
+   {
+    "median": 139285585.5758667,
+    "symbol": "TXN"
+   },
+   {
+    "median": 129581444.02198792,
+    "symbol": "MO"
+   },
+   {
+    "median": 117708501.49734879,
+    "symbol": "MRK"
+   },
+   {
+    "median": 110487611.95530295,
+    "symbol": "ORCL"
+   }
+  ]
+ },
+ "validation": {
+  "eligible": 320,
+  "pick": "AAPL",
+  "roster": "2011-12-21",
+  "top": [
+   {
+    "median": 5640225938.618851,
+    "symbol": "AAPL"
+   },
+   {
+    "median": 1688244455.0730705,
+    "symbol": "BAC"
+   },
+   {
+    "median": 1635013677.0097733,
+    "symbol": "C"
+   },
+   {
+    "median": 1592645548.2967377,
+    "symbol": "XOM"
+   },
+   {
+    "median": 1516541863.845142,
+    "symbol": "GOOG"
+   },
+   {
+    "median": 1451458141.0737991,
+    "symbol": "MSFT"
+   },
+   {
+    "median": 1337174832.3602676,
+    "symbol": "JPM"
+   },
+   {
+    "median": 1207743944.9555397,
+    "symbol": "INTC"
+   },
+   {
+    "median": 1014264424.3108902,
+    "symbol": "GE"
+   },
+   {
+    "median": 1008802100.6796837,
+    "symbol": "CSCO"
+   }
+  ]
+ }
+}
