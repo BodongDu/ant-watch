@@ -1,4 +1,9 @@
 {
+ "auditFix": {
+  "initial": "3acc5bccaff2d13bc26049f59f9b4f486e38aed7be27709c4ba370f19c393548",
+  "scope": "Prefix audit called with full config instead of frequency. Only fix the audit argument. No changes to rules, data, execution, scoring or selections. The original run stopped before saving results.",
+  "utc": "2026-12-24T09:35:43.813105+00:00"
+ },
  "design": "79bbf4e8cd561fb665994ec51039d3ba60c151e8",
  "plans": [
   {
@@ -23,7 +28,7 @@
  "sha256": {
   "flow.py": "4d3304493abcd32e2f8d13d8079baacd7146cc74ce3dd9e8424d3f7f641b88e9",
   "flow_isolated.py": "3cbf1923ecff0bc919b72c7bd13287d64fcc6d54a394ebb05ff9790b3b6f1d11",
-  "flow_test.py": "57dbe76be294d8473d29f4153b8a4bd0a658e33426d0de115466efd34ee5ddb7",
+  "flow_test.py": "82c402259c0adacab51228d871d5144228753f4b1565d4db9261699e1f1c46b4",
   "freeze.json": "3d0302cc9a32127f372e1e04799b03ee7240f69a37e13789e6f08b537926534c",
   "liquid/design.md": "6a079e54c8bdc8e365f183b9815575e25b3709ffc2b1603f3a6b580337ad9c16",
   "liquid/dev/check.csv": "507636a6157e2d8ad72eb16e62e5dbaf576ef749a72a02aa37171e6046b47f32",
