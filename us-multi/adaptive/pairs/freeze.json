@@ -1,0 +1,31 @@
+{
+ "first": "e60106ecad64d425f552d4846ff28831ff2baec1",
+ "n": 704,
+ "primary": {
+  "asset": "GILD+MNST",
+  "chosenBy": [
+   "GILD"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 1
+  },
+  "pair": [
+   "GILD",
+   "MNST"
+  ],
+  "rank": 1,
+  "uid": "B001"
+ },
+ "sha256": {
+  "freeze.json": "e818503ada1a7ddfcf5744fdef059a2b9747a806c84946ad72dcc0bf8a325589",
+  "match.py": "c0fae2e9bec13cbffc14c8e01f021a777b5d097676c3adf1125d349827196b1c",
+  "pair_eval.py": "3a599756505382ab5d3af2dbffb3bfbb53086c10c434de4a5c24cb270f01031f",
+  "pairs/design.md": "261690d7047240f8ad937d3ac220e5a3402f8ac34a5d5d0fd57d5f1e59fe3b90",
+  "pairs/dev/list.json": "5a3071c1afe19d150a87b4d87e3d77086338529afbd4e96b3f443c8c67a37cc9",
+  "pairs/dev/train.csv": "1c65bbc32b3904e42f7d5640726f24bd769c750b91add80c2eff388c43a2ac50",
+  "pairs/dev/validation.csv": "b6b90f043cf2bf20003f4bcfe023812b96f18824ef6821d7f456ef673e52f90b",
+  "reproduce_pairs.py": "0de36181ff822d6fe508aca0efa22840dde98786af4ed931a59a565ad531a303"
+ },
+ "utc": "2026-12-24T04:35:09.820186+00:00"
+}

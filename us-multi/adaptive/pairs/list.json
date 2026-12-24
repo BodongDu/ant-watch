@@ -1,0 +1,10429 @@
+[
+ {
+  "asset": "GILD+MNST",
+  "chosenBy": [
+   "GILD"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 1
+  },
+  "pair": [
+   "GILD",
+   "MNST"
+  ],
+  "rank": 1,
+  "uid": "B001"
+ },
+ {
+  "asset": "MNST+STZ",
+  "chosenBy": [
+   "STZ"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 2
+  },
+  "pair": [
+   "MNST",
+   "STZ"
+  ],
+  "rank": 2,
+  "uid": "B002"
+ },
+ {
+  "asset": "LUV+MNST",
+  "chosenBy": [
+   "LUV"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 3
+  },
+  "pair": [
+   "LUV",
+   "MNST"
+  ],
+  "rank": 3,
+  "uid": "B003"
+ },
+ {
+  "asset": "KR+MNST",
+  "chosenBy": [
+   "KR"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 4
+  },
+  "pair": [
+   "KR",
+   "MNST"
+  ],
+  "rank": 4,
+  "uid": "B004"
+ },
+ {
+  "asset": "MNST+UHS",
+  "chosenBy": [
+   "MNST",
+   "UHS"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 5
+  },
+  "pair": [
+   "MNST",
+   "UHS"
+  ],
+  "rank": 5,
+  "uid": "B005"
+ },
+ {
+  "asset": "GILD+HD",
+  "chosenBy": [
+   "HD"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 6
+  },
+  "pair": [
+   "GILD",
+   "HD"
+  ],
+  "rank": 6,
+  "uid": "B006"
+ },
+ {
+  "asset": "MNST+ORLY",
+  "chosenBy": [
+   "ORLY"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 7
+  },
+  "pair": [
+   "MNST",
+   "ORLY"
+  ],
+  "rank": 7,
+  "uid": "B007"
+ },
+ {
+  "asset": "BIIB+MNST",
+  "chosenBy": [
+   "BIIB"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 8
+  },
+  "pair": [
+   "BIIB",
+   "MNST"
+  ],
+  "rank": 8,
+  "uid": "B008"
+ },
+ {
+  "asset": "FISV+GILD",
+  "chosenBy": [
+   "FISV"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 9
+  },
+  "pair": [
+   "FISV",
+   "GILD"
+  ],
+  "rank": 9,
+  "uid": "B009"
+ },
+ {
+  "asset": "BBWI+GILD",
+  "chosenBy": [
+   "BBWI"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 10
+  },
+  "pair": [
+   "BBWI",
+   "GILD"
+  ],
+  "rank": 10,
+  "uid": "B010"
+ },
+ {
+  "asset": "GILD+SBUX",
+  "chosenBy": [
+   "SBUX"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 11
+  },
+  "pair": [
+   "GILD",
+   "SBUX"
+  ],
+  "rank": 11,
+  "uid": "B011"
+ },
+ {
+  "asset": "GILD+RCL",
+  "chosenBy": [
+   "RCL"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 12
+  },
+  "pair": [
+   "GILD",
+   "RCL"
+  ],
+  "rank": 12,
+  "uid": "B012"
+ },
+ {
+  "asset": "MNST+SWKS",
+  "chosenBy": [
+   "SWKS"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 13
+  },
+  "pair": [
+   "MNST",
+   "SWKS"
+  ],
+  "rank": 13,
+  "uid": "B013"
+ },
+ {
+  "asset": "GILD+VLO",
+  "chosenBy": [
+   "VLO"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 14
+  },
+  "pair": [
+   "GILD",
+   "VLO"
+  ],
+  "rank": 14,
+  "uid": "B014"
+ },
+ {
+  "asset": "MNST+SNA",
+  "chosenBy": [
+   "SNA"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 15
+  },
+  "pair": [
+   "MNST",
+   "SNA"
+  ],
+  "rank": 15,
+  "uid": "B015"
+ },
+ {
+  "asset": "LOW+MNST",
+  "chosenBy": [
+   "LOW"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 16
+  },
+  "pair": [
+   "LOW",
+   "MNST"
+  ],
+  "rank": 16,
+  "uid": "B016"
+ },
+ {
+  "asset": "MNST+ROST",
+  "chosenBy": [
+   "ROST"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 17
+  },
+  "pair": [
+   "MNST",
+   "ROST"
+  ],
+  "rank": 17,
+  "uid": "B017"
+ },
+ {
+  "asset": "GILD+SIG",
+  "chosenBy": [
+   "SIG"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 18
+  },
+  "pair": [
+   "GILD",
+   "SIG"
+  ],
+  "rank": 18,
+  "uid": "B018"
+ },
+ {
+  "asset": "MNST+SHW",
+  "chosenBy": [
+   "SHW"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 19
+  },
+  "pair": [
+   "MNST",
+   "SHW"
+  ],
+  "rank": 19,
+  "uid": "B019"
+ },
+ {
+  "asset": "HRL+MNST",
+  "chosenBy": [
+   "HRL"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 20
+  },
+  "pair": [
+   "HRL",
+   "MNST"
+  ],
+  "rank": 20,
+  "uid": "B020"
+ },
+ {
+  "asset": "IBB+MNST",
+  "chosenBy": [
+   "IBB"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 21
+  },
+  "pair": [
+   "IBB",
+   "MNST"
+  ],
+  "rank": 21,
+  "uid": "B021"
+ },
+ {
+  "asset": "GILD+TJX",
+  "chosenBy": [
+   "TJX"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 22
+  },
+  "pair": [
+   "GILD",
+   "TJX"
+  ],
+  "rank": 22,
+  "uid": "B022"
+ },
+ {
+  "asset": "MNST+NOC",
+  "chosenBy": [
+   "NOC"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 23
+  },
+  "pair": [
+   "MNST",
+   "NOC"
+  ],
+  "rank": 23,
+  "uid": "B023"
+ },
+ {
+  "asset": "MNST+TSCO",
+  "chosenBy": [
+   "TSCO"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 24
+  },
+  "pair": [
+   "MNST",
+   "TSCO"
+  ],
+  "rank": 24,
+  "uid": "B024"
+ },
+ {
+  "asset": "AMGN+MNST",
+  "chosenBy": [
+   "AMGN"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 25
+  },
+  "pair": [
+   "AMGN",
+   "MNST"
+  ],
+  "rank": 25,
+  "uid": "B025"
+ },
+ {
+  "asset": "MNST+SCHW",
+  "chosenBy": [
+   "SCHW"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 26
+  },
+  "pair": [
+   "MNST",
+   "SCHW"
+  ],
+  "rank": 26,
+  "uid": "B026"
+ },
+ {
+  "asset": "EFX+GILD",
+  "chosenBy": [
+   "EFX"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 27
+  },
+  "pair": [
+   "EFX",
+   "GILD"
+  ],
+  "rank": 27,
+  "uid": "B027"
+ },
+ {
+  "asset": "GILD+MHK",
+  "chosenBy": [
+   "MHK"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 28
+  },
+  "pair": [
+   "GILD",
+   "MHK"
+  ],
+  "rank": 28,
+  "uid": "B028"
+ },
+ {
+  "asset": "MNST+WHR",
+  "chosenBy": [
+   "WHR"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 29
+  },
+  "pair": [
+   "MNST",
+   "WHR"
+  ],
+  "rank": 29,
+  "uid": "B029"
+ },
+ {
+  "asset": "CVS+GILD",
+  "chosenBy": [
+   "CVS"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 30
+  },
+  "pair": [
+   "CVS",
+   "GILD"
+  ],
+  "rank": 30,
+  "uid": "B030"
+ },
+ {
+  "asset": "COST+GILD",
+  "chosenBy": [
+   "COST"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 31
+  },
+  "pair": [
+   "COST",
+   "GILD"
+  ],
+  "rank": 31,
+  "uid": "B031"
+ },
+ {
+  "asset": "GILD+MSFT",
+  "chosenBy": [
+   "MSFT"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 32
+  },
+  "pair": [
+   "GILD",
+   "MSFT"
+  ],
+  "rank": 32,
+  "uid": "B032"
+ },
+ {
+  "asset": "CI+GILD",
+  "chosenBy": [
+   "CI"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 33
+  },
+  "pair": [
+   "CI",
+   "GILD"
+  ],
+  "rank": 33,
+  "uid": "B033"
+ },
+ {
+  "asset": "MNST+NKE",
+  "chosenBy": [
+   "NKE"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 34
+  },
+  "pair": [
+   "MNST",
+   "NKE"
+  ],
+  "rank": 34,
+  "uid": "B034"
+ },
+ {
+  "asset": "LMT+MNST",
+  "chosenBy": [
+   "LMT"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 35
+  },
+  "pair": [
+   "LMT",
+   "MNST"
+  ],
+  "rank": 35,
+  "uid": "B035"
+ },
+ {
+  "asset": "ADBE+MNST",
+  "chosenBy": [
+   "ADBE"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 36
+  },
+  "pair": [
+   "ADBE",
+   "MNST"
+  ],
+  "rank": 36,
+  "uid": "B036"
+ },
+ {
+  "asset": "GILD+MCO",
+  "chosenBy": [
+   "MCO"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 37
+  },
+  "pair": [
+   "GILD",
+   "MCO"
+  ],
+  "rank": 37,
+  "uid": "B037"
+ },
+ {
+  "asset": "CTAS+GILD",
+  "chosenBy": [
+   "CTAS"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 38
+  },
+  "pair": [
+   "CTAS",
+   "GILD"
+  ],
+  "rank": 38,
+  "uid": "B038"
+ },
+ {
+  "asset": "ECL+GILD",
+  "chosenBy": [
+   "ECL"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 39
+  },
+  "pair": [
+   "ECL",
+   "GILD"
+  ],
+  "rank": 39,
+  "uid": "B039"
+ },
+ {
+  "asset": "MNST+MO",
+  "chosenBy": [
+   "MO"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 40
+  },
+  "pair": [
+   "MNST",
+   "MO"
+  ],
+  "rank": 40,
+  "uid": "B040"
+ },
+ {
+  "asset": "CLX+GILD",
+  "chosenBy": [
+   "CLX"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 41
+  },
+  "pair": [
+   "CLX",
+   "GILD"
+  ],
+  "rank": 41,
+  "uid": "B041"
+ },
+ {
+  "asset": "MNST+TMO",
+  "chosenBy": [
+   "TMO"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 42
+  },
+  "pair": [
+   "MNST",
+   "TMO"
+  ],
+  "rank": 42,
+  "uid": "B042"
+ },
+ {
+  "asset": "GD+GILD",
+  "chosenBy": [
+   "GD"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 43
+  },
+  "pair": [
+   "GD",
+   "GILD"
+  ],
+  "rank": 43,
+  "uid": "B043"
+ },
+ {
+  "asset": "BDX+GILD",
+  "chosenBy": [
+   "BDX"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 44
+  },
+  "pair": [
+   "BDX",
+   "GILD"
+  ],
+  "rank": 44,
+  "uid": "B044"
+ },
+ {
+  "asset": "CHD+MNST",
+  "chosenBy": [
+   "CHD"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 45
+  },
+  "pair": [
+   "CHD",
+   "MNST"
+  ],
+  "rank": 45,
+  "uid": "B045"
+ },
+ {
+  "asset": "BALL+GILD",
+  "chosenBy": [
+   "BALL"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 46
+  },
+  "pair": [
+   "BALL",
+   "GILD"
+  ],
+  "rank": 46,
+  "uid": "B046"
+ },
+ {
+  "asset": "APH+MNST",
+  "chosenBy": [
+   "APH"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 47
+  },
+  "pair": [
+   "APH",
+   "MNST"
+  ],
+  "rank": 47,
+  "uid": "B047"
+ },
+ {
+  "asset": "BF-B+GILD",
+  "chosenBy": [
+   "BF-B"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 48
+  },
+  "pair": [
+   "BF-B",
+   "GILD"
+  ],
+  "rank": 48,
+  "uid": "B048"
+ },
+ {
+  "asset": "CAH+GILD",
+  "chosenBy": [
+   "CAH"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 49
+  },
+  "pair": [
+   "CAH",
+   "GILD"
+  ],
+  "rank": 49,
+  "uid": "B049"
+ },
+ {
+  "asset": "MNST+PSA",
+  "chosenBy": [
+   "PSA"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 50
+  },
+  "pair": [
+   "MNST",
+   "PSA"
+  ],
+  "rank": 50,
+  "uid": "B050"
+ },
+ {
+  "asset": "BSX+MNST",
+  "chosenBy": [
+   "BSX"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 51
+  },
+  "pair": [
+   "BSX",
+   "MNST"
+  ],
+  "rank": 51,
+  "uid": "B051"
+ },
+ {
+  "asset": "DIS+MNST",
+  "chosenBy": [
+   "DIS"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 52
+  },
+  "pair": [
+   "DIS",
+   "MNST"
+  ],
+  "rank": 52,
+  "uid": "B052"
+ },
+ {
+  "asset": "HRB+MNST",
+  "chosenBy": [
+   "HRB"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 53
+  },
+  "pair": [
+   "HRB",
+   "MNST"
+  ],
+  "rank": 53,
+  "uid": "B053"
+ },
+ {
+  "asset": "GILD+SPGI",
+  "chosenBy": [
+   "SPGI"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 54
+  },
+  "pair": [
+   "GILD",
+   "SPGI"
+  ],
+  "rank": 54,
+  "uid": "B054"
+ },
+ {
+  "asset": "GILD+PHM",
+  "chosenBy": [
+   "PHM"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 55
+  },
+  "pair": [
+   "GILD",
+   "PHM"
+  ],
+  "rank": 55,
+  "uid": "B055"
+ },
+ {
+  "asset": "GILD+VMC",
+  "chosenBy": [
+   "VMC"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 56
+  },
+  "pair": [
+   "GILD",
+   "VMC"
+  ],
+  "rank": 56,
+  "uid": "B056"
+ },
+ {
+  "asset": "GILD+MCK",
+  "chosenBy": [
+   "MCK"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 57
+  },
+  "pair": [
+   "GILD",
+   "MCK"
+  ],
+  "rank": 57,
+  "uid": "B057"
+ },
+ {
+  "asset": "GILD+NI",
+  "chosenBy": [
+   "NI"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 58
+  },
+  "pair": [
+   "GILD",
+   "NI"
+  ],
+  "rank": 58,
+  "uid": "B058"
+ },
+ {
+  "asset": "BMY+GILD",
+  "chosenBy": [
+   "BMY"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 59
+  },
+  "pair": [
+   "BMY",
+   "GILD"
+  ],
+  "rank": 59,
+  "uid": "B059"
+ },
+ {
+  "asset": "GILD+XLV",
+  "chosenBy": [
+   "XLV"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 60
+  },
+  "pair": [
+   "GILD",
+   "XLV"
+  ],
+  "rank": 60,
+  "uid": "B060"
+ },
+ {
+  "asset": "AAPL+MNST",
+  "chosenBy": [
+   "AAPL"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 61
+  },
+  "pair": [
+   "AAPL",
+   "MNST"
+  ],
+  "rank": 61,
+  "uid": "B061"
+ },
+ {
+  "asset": "GILD+VFC",
+  "chosenBy": [
+   "VFC"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 62
+  },
+  "pair": [
+   "GILD",
+   "VFC"
+  ],
+  "rank": 62,
+  "uid": "B062"
+ },
+ {
+  "asset": "GILD+LLY",
+  "chosenBy": [
+   "LLY"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 63
+  },
+  "pair": [
+   "GILD",
+   "LLY"
+  ],
+  "rank": 63,
+  "uid": "B063"
+ },
+ {
+  "asset": "AVY+GILD",
+  "chosenBy": [
+   "AVY"
+  ],
+  "family": "pair",
+  "groups": {
+   "matched": 2,
+   "selected": 64
+  },
+  "pair": [
+   "AVY",
+   "GILD"
+  ],
+  "rank": 2,
+  "uid": "B064"
+ },
+ {
+  "asset": "GILD+MAS",
+  "chosenBy": [
+   "MAS"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 65
+  },
+  "pair": [
+   "GILD",
+   "MAS"
+  ],
+  "rank": 65,
+  "uid": "B065"
+ },
+ {
+  "asset": "GILD+PPG",
+  "chosenBy": [
+   "PPG"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 66
+  },
+  "pair": [
+   "GILD",
+   "PPG"
+  ],
+  "rank": 66,
+  "uid": "B066"
+ },
+ {
+  "asset": "ADP+GILD",
+  "chosenBy": [
+   "ADP"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 67
+  },
+  "pair": [
+   "ADP",
+   "GILD"
+  ],
+  "rank": 67,
+  "uid": "B067"
+ },
+ {
+  "asset": "MNST+WFC",
+  "chosenBy": [
+   "WFC"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 68
+  },
+  "pair": [
+   "MNST",
+   "WFC"
+  ],
+  "rank": 68,
+  "uid": "B068"
+ },
+ {
+  "asset": "GILD+NEE",
+  "chosenBy": [
+   "NEE"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 69
+  },
+  "pair": [
+   "GILD",
+   "NEE"
+  ],
+  "rank": 69,
+  "uid": "B069"
+ },
+ {
+  "asset": "GILD+NWL",
+  "chosenBy": [
+   "NWL"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 70
+  },
+  "pair": [
+   "GILD",
+   "NWL"
+  ],
+  "rank": 70,
+  "uid": "B070"
+ },
+ {
+  "asset": "GILD+MDT",
+  "chosenBy": [
+   "MDT"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 71
+  },
+  "pair": [
+   "GILD",
+   "MDT"
+  ],
+  "rank": 71,
+  "uid": "B071"
+ },
+ {
+  "asset": "MNST+WDC",
+  "chosenBy": [
+   "WDC"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 72
+  },
+  "pair": [
+   "MNST",
+   "WDC"
+  ],
+  "rank": 72,
+  "uid": "B072"
+ },
+ {
+  "asset": "MNST+TAP",
+  "chosenBy": [
+   "TAP"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 73
+  },
+  "pair": [
+   "MNST",
+   "TAP"
+  ],
+  "rank": 73,
+  "uid": "B073"
+ },
+ {
+  "asset": "DHI+GILD",
+  "chosenBy": [
+   "DHI"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 74
+  },
+  "pair": [
+   "DHI",
+   "GILD"
+  ],
+  "rank": 74,
+  "uid": "B074"
+ },
+ {
+  "asset": "GILD+HAS",
+  "chosenBy": [
+   "HAS"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 75
+  },
+  "pair": [
+   "GILD",
+   "HAS"
+  ],
+  "rank": 75,
+  "uid": "B075"
+ },
+ {
+  "asset": "GILD+XLY",
+  "chosenBy": [
+   "XLY"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 76
+  },
+  "pair": [
+   "GILD",
+   "XLY"
+  ],
+  "rank": 76,
+  "uid": "B076"
+ },
+ {
+  "asset": "AZO+MNST",
+  "chosenBy": [
+   "AZO"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 77
+  },
+  "pair": [
+   "AZO",
+   "MNST"
+  ],
+  "rank": 77,
+  "uid": "B077"
+ },
+ {
+  "asset": "LHX+MNST",
+  "chosenBy": [
+   "LHX"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 78
+  },
+  "pair": [
+   "LHX",
+   "MNST"
+  ],
+  "rank": 78,
+  "uid": "B078"
+ },
+ {
+  "asset": "GILD+TSN",
+  "chosenBy": [
+   "TSN"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 79
+  },
+  "pair": [
+   "GILD",
+   "TSN"
+  ],
+  "rank": 79,
+  "uid": "B079"
+ },
+ {
+  "asset": "BBY+GILD",
+  "chosenBy": [
+   "BBY"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 80
+  },
+  "pair": [
+   "BBY",
+   "GILD"
+  ],
+  "rank": 80,
+  "uid": "B080"
+ },
+ {
+  "asset": "GILD+IFF",
+  "chosenBy": [
+   "IFF"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 81
+  },
+  "pair": [
+   "GILD",
+   "IFF"
+  ],
+  "rank": 81,
+  "uid": "B081"
+ },
+ {
+  "asset": "CMCSA+MNST",
+  "chosenBy": [
+   "CMCSA"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 82
+  },
+  "pair": [
+   "CMCSA",
+   "MNST"
+  ],
+  "rank": 82,
+  "uid": "B082"
+ },
+ {
+  "asset": "GILD+ITW",
+  "chosenBy": [
+   "ITW"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 83
+  },
+  "pair": [
+   "GILD",
+   "ITW"
+  ],
+  "rank": 83,
+  "uid": "B083"
+ },
+ {
+  "asset": "ALL+GILD",
+  "chosenBy": [
+   "ALL"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 84
+  },
+  "pair": [
+   "ALL",
+   "GILD"
+  ],
+  "rank": 84,
+  "uid": "B084"
+ },
+ {
+  "asset": "MNST+ROP",
+  "chosenBy": [
+   "ROP"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 85
+  },
+  "pair": [
+   "MNST",
+   "ROP"
+  ],
+  "rank": 85,
+  "uid": "B085"
+ },
+ {
+  "asset": "GILD+OMC",
+  "chosenBy": [
+   "OMC"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 86
+  },
+  "pair": [
+   "GILD",
+   "OMC"
+  ],
+  "rank": 86,
+  "uid": "B086"
+ },
+ {
+  "asset": "GILD+MKC",
+  "chosenBy": [
+   "MKC"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 87
+  },
+  "pair": [
+   "GILD",
+   "MKC"
+  ],
+  "rank": 87,
+  "uid": "B087"
+ },
+ {
+  "asset": "GILD+GL",
+  "chosenBy": [
+   "GL"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 88
+  },
+  "pair": [
+   "GILD",
+   "GL"
+  ],
+  "rank": 88,
+  "uid": "B088"
+ },
+ {
+  "asset": "GILD+SPG",
+  "chosenBy": [
+   "SPG"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 89
+  },
+  "pair": [
+   "GILD",
+   "SPG"
+  ],
+  "rank": 89,
+  "uid": "B089"
+ },
+ {
+  "asset": "ESS+MNST",
+  "chosenBy": [
+   "ESS"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 90
+  },
+  "pair": [
+   "ESS",
+   "MNST"
+  ],
+  "rank": 90,
+  "uid": "B090"
+ },
+ {
+  "asset": "DHR+MNST",
+  "chosenBy": [
+   "DHR"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 91
+  },
+  "pair": [
+   "DHR",
+   "MNST"
+  ],
+  "rank": 91,
+  "uid": "B091"
+ },
+ {
+  "asset": "MNST+RVTY",
+  "chosenBy": [
+   "RVTY"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 92
+  },
+  "pair": [
+   "MNST",
+   "RVTY"
+  ],
+  "rank": 92,
+  "uid": "B092"
+ },
+ {
+  "asset": "ABT+MNST",
+  "chosenBy": [
+   "ABT"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 93
+  },
+  "pair": [
+   "ABT",
+   "MNST"
+  ],
+  "rank": 93,
+  "uid": "B093"
+ },
+ {
+  "asset": "BAC+GILD",
+  "chosenBy": [
+   "BAC"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 94
+  },
+  "pair": [
+   "BAC",
+   "GILD"
+  ],
+  "rank": 94,
+  "uid": "B094"
+ },
+ {
+  "asset": "JNJ+MNST",
+  "chosenBy": [
+   "JNJ"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 95
+  },
+  "pair": [
+   "JNJ",
+   "MNST"
+  ],
+  "rank": 95,
+  "uid": "B095"
+ },
+ {
+  "asset": "GILD+O",
+  "chosenBy": [
+   "O"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 96
+  },
+  "pair": [
+   "GILD",
+   "O"
+  ],
+  "rank": 96,
+  "uid": "B096"
+ },
+ {
+  "asset": "AON+MNST",
+  "chosenBy": [
+   "AON"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 97
+  },
+  "pair": [
+   "AON",
+   "MNST"
+  ],
+  "rank": 97,
+  "uid": "B097"
+ },
+ {
+  "asset": "MNST+UNH",
+  "chosenBy": [
+   "UNH"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 98
+  },
+  "pair": [
+   "MNST",
+   "UNH"
+  ],
+  "rank": 98,
+  "uid": "B098"
+ },
+ {
+  "asset": "GILD+LEN",
+  "chosenBy": [
+   "LEN"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 99
+  },
+  "pair": [
+   "GILD",
+   "LEN"
+  ],
+  "rank": 99,
+  "uid": "B099"
+ },
+ {
+  "asset": "KMB+MNST",
+  "chosenBy": [
+   "KMB"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 100
+  },
+  "pair": [
+   "KMB",
+   "MNST"
+  ],
+  "rank": 100,
+  "uid": "B100"
+ },
+ {
+  "asset": "AME+MNST",
+  "chosenBy": [
+   "AME"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 101
+  },
+  "pair": [
+   "AME",
+   "MNST"
+  ],
+  "rank": 101,
+  "uid": "B101"
+ },
+ {
+  "asset": "GILD+MLM",
+  "chosenBy": [
+   "MLM"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 102
+  },
+  "pair": [
+   "GILD",
+   "MLM"
+  ],
+  "rank": 102,
+  "uid": "B102"
+ },
+ {
+  "asset": "MNST+SYK",
+  "chosenBy": [
+   "SYK"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 103
+  },
+  "pair": [
+   "MNST",
+   "SYK"
+  ],
+  "rank": 103,
+  "uid": "B103"
+ },
+ {
+  "asset": "MNST+TRV",
+  "chosenBy": [
+   "TRV"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 104
+  },
+  "pair": [
+   "MNST",
+   "TRV"
+  ],
+  "rank": 104,
+  "uid": "B104"
+ },
+ {
+  "asset": "JPM+MNST",
+  "chosenBy": [
+   "JPM"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 105
+  },
+  "pair": [
+   "JPM",
+   "MNST"
+  ],
+  "rank": 105,
+  "uid": "B105"
+ },
+ {
+  "asset": "GILD+PGR",
+  "chosenBy": [
+   "PGR"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 106
+  },
+  "pair": [
+   "GILD",
+   "PGR"
+  ],
+  "rank": 106,
+  "uid": "B106"
+ },
+ {
+  "asset": "CB+MNST",
+  "chosenBy": [
+   "CB"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 107
+  },
+  "pair": [
+   "CB",
+   "MNST"
+  ],
+  "rank": 107,
+  "uid": "B107"
+ },
+ {
+  "asset": "GILD+WM",
+  "chosenBy": [
+   "WM"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 108
+  },
+  "pair": [
+   "GILD",
+   "WM"
+  ],
+  "rank": 108,
+  "uid": "B108"
+ },
+ {
+  "asset": "GILD+MAC",
+  "chosenBy": [
+   "MAC"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 109
+  },
+  "pair": [
+   "GILD",
+   "MAC"
+  ],
+  "rank": 109,
+  "uid": "B109"
+ },
+ {
+  "asset": "MNST+WELL",
+  "chosenBy": [
+   "WELL"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 110
+  },
+  "pair": [
+   "MNST",
+   "WELL"
+  ],
+  "rank": 110,
+  "uid": "B110"
+ },
+ {
+  "asset": "MNST+UNP",
+  "chosenBy": [
+   "UNP"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 111
+  },
+  "pair": [
+   "MNST",
+   "UNP"
+  ],
+  "rank": 111,
+  "uid": "B111"
+ },
+ {
+  "asset": "GILD+TGT",
+  "chosenBy": [
+   "TGT"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 112
+  },
+  "pair": [
+   "GILD",
+   "TGT"
+  ],
+  "rank": 112,
+  "uid": "B112"
+ },
+ {
+  "asset": "MNST+USB",
+  "chosenBy": [
+   "USB"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 113
+  },
+  "pair": [
+   "MNST",
+   "USB"
+  ],
+  "rank": 113,
+  "uid": "B113"
+ },
+ {
+  "asset": "GILD+HSY",
+  "chosenBy": [
+   "HSY"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 114
+  },
+  "pair": [
+   "GILD",
+   "HSY"
+  ],
+  "rank": 114,
+  "uid": "B114"
+ },
+ {
+  "asset": "AIV+GILD",
+  "chosenBy": [
+   "AIV"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 115
+  },
+  "pair": [
+   "AIV",
+   "GILD"
+  ],
+  "rank": 115,
+  "uid": "B115"
+ },
+ {
+  "asset": "GILD+HON",
+  "chosenBy": [
+   "HON"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 116
+  },
+  "pair": [
+   "GILD",
+   "HON"
+  ],
+  "rank": 116,
+  "uid": "B116"
+ },
+ {
+  "asset": "MMM+MNST",
+  "chosenBy": [
+   "MMM"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 117
+  },
+  "pair": [
+   "MMM",
+   "MNST"
+  ],
+  "rank": 117,
+  "uid": "B117"
+ },
+ {
+  "asset": "MNST+SJM",
+  "chosenBy": [
+   "SJM"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 118
+  },
+  "pair": [
+   "MNST",
+   "SJM"
+  ],
+  "rank": 118,
+  "uid": "B118"
+ },
+ {
+  "asset": "GIS+MNST",
+  "chosenBy": [
+   "GIS"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 119
+  },
+  "pair": [
+   "GIS",
+   "MNST"
+  ],
+  "rank": 119,
+  "uid": "B119"
+ },
+ {
+  "asset": "GILD+MTB",
+  "chosenBy": [
+   "MTB"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 120
+  },
+  "pair": [
+   "GILD",
+   "MTB"
+  ],
+  "rank": 120,
+  "uid": "B120"
+ },
+ {
+  "asset": "CINF+MNST",
+  "chosenBy": [
+   "CINF"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 121
+  },
+  "pair": [
+   "CINF",
+   "MNST"
+  ],
+  "rank": 121,
+  "uid": "B121"
+ },
+ {
+  "asset": "BAX+MNST",
+  "chosenBy": [
+   "BAX"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 122
+  },
+  "pair": [
+   "BAX",
+   "MNST"
+  ],
+  "rank": 122,
+  "uid": "B122"
+ },
+ {
+  "asset": "JBHT+MNST",
+  "chosenBy": [
+   "JBHT"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 123
+  },
+  "pair": [
+   "JBHT",
+   "MNST"
+  ],
+  "rank": 123,
+  "uid": "B123"
+ },
+ {
+  "asset": "D+GILD",
+  "chosenBy": [
+   "D"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 124
+  },
+  "pair": [
+   "D",
+   "GILD"
+  ],
+  "rank": 124,
+  "uid": "B124"
+ },
+ {
+  "asset": "MNST+PAYX",
+  "chosenBy": [
+   "PAYX"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 125
+  },
+  "pair": [
+   "MNST",
+   "PAYX"
+  ],
+  "rank": 125,
+  "uid": "B125"
+ },
+ {
+  "asset": "GILD+NTRS",
+  "chosenBy": [
+   "NTRS"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 126
+  },
+  "pair": [
+   "GILD",
+   "NTRS"
+  ],
+  "rank": 126,
+  "uid": "B126"
+ },
+ {
+  "asset": "AEP+GILD",
+  "chosenBy": [
+   "AEP"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 127
+  },
+  "pair": [
+   "AEP",
+   "GILD"
+  ],
+  "rank": 127,
+  "uid": "B127"
+ },
+ {
+  "asset": "LNC+MNST",
+  "chosenBy": [
+   "LNC"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 128
+  },
+  "pair": [
+   "LNC",
+   "MNST"
+  ],
+  "rank": 128,
+  "uid": "B128"
+ },
+ {
+  "asset": "GILD+GPC",
+  "chosenBy": [
+   "GPC"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 129
+  },
+  "pair": [
+   "GILD",
+   "GPC"
+  ],
+  "rank": 129,
+  "uid": "B129"
+ },
+ {
+  "asset": "CCL+GILD",
+  "chosenBy": [
+   "CCL"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 130
+  },
+  "pair": [
+   "CCL",
+   "GILD"
+  ],
+  "rank": 130,
+  "uid": "B130"
+ },
+ {
+  "asset": "MNST+TXN",
+  "chosenBy": [
+   "TXN"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 131
+  },
+  "pair": [
+   "MNST",
+   "TXN"
+  ],
+  "rank": 131,
+  "uid": "B131"
+ },
+ {
+  "asset": "CL+MNST",
+  "chosenBy": [
+   "CL"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 132
+  },
+  "pair": [
+   "CL",
+   "MNST"
+  ],
+  "rank": 132,
+  "uid": "B132"
+ },
+ {
+  "asset": "COF+GILD",
+  "chosenBy": [
+   "COF"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 133
+  },
+  "pair": [
+   "COF",
+   "GILD"
+  ],
+  "rank": 133,
+  "uid": "B133"
+ },
+ {
+  "asset": "GILD+PNW",
+  "chosenBy": [
+   "PNW"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 134
+  },
+  "pair": [
+   "GILD",
+   "PNW"
+  ],
+  "rank": 134,
+  "uid": "B134"
+ },
+ {
+  "asset": "GILD+SPY",
+  "chosenBy": [
+   "SPY"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 135
+  },
+  "pair": [
+   "GILD",
+   "SPY"
+  ],
+  "rank": 135,
+  "uid": "B135"
+ },
+ {
+  "asset": "CPB+MNST",
+  "chosenBy": [
+   "CPB"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 136
+  },
+  "pair": [
+   "CPB",
+   "MNST"
+  ],
+  "rank": 136,
+  "uid": "B136"
+ },
+ {
+  "asset": "CMS+GILD",
+  "chosenBy": [
+   "CMS"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 137
+  },
+  "pair": [
+   "CMS",
+   "GILD"
+  ],
+  "rank": 137,
+  "uid": "B137"
+ },
+ {
+  "asset": "HUM+MNST",
+  "chosenBy": [
+   "HUM"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 138
+  },
+  "pair": [
+   "HUM",
+   "MNST"
+  ],
+  "rank": 138,
+  "uid": "B138"
+ },
+ {
+  "asset": "MNST+PRGO",
+  "chosenBy": [
+   "PRGO"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 139
+  },
+  "pair": [
+   "MNST",
+   "PRGO"
+  ],
+  "rank": 139,
+  "uid": "B139"
+ },
+ {
+  "asset": "GILD+VNO",
+  "chosenBy": [
+   "VNO"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 140
+  },
+  "pair": [
+   "GILD",
+   "VNO"
+  ],
+  "rank": 140,
+  "uid": "B140"
+ },
+ {
+  "asset": "LRCX+MNST",
+  "chosenBy": [
+   "LRCX"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 141
+  },
+  "pair": [
+   "LRCX",
+   "MNST"
+  ],
+  "rank": 141,
+  "uid": "B141"
+ },
+ {
+  "asset": "GEN+MNST",
+  "chosenBy": [
+   "GEN"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 142
+  },
+  "pair": [
+   "GEN",
+   "MNST"
+  ],
+  "rank": 142,
+  "uid": "B142"
+ },
+ {
+  "asset": "MNST+QQQ",
+  "chosenBy": [
+   "QQQ"
+  ],
+  "family": "pair",
+  "groups": {
+   "control": 2,
+   "selected": 143
+  },
+  "pair": [
+   "MNST",
+   "QQQ"
+  ],
+  "rank": 2,
+  "uid": "B143"
+ },
+ {
+  "asset": "GILD+KIM",
+  "chosenBy": [
+   "KIM"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 144
+  },
+  "pair": [
+   "GILD",
+   "KIM"
+  ],
+  "rank": 144,
+  "uid": "B144"
+ },
+ {
+  "asset": "KLAC+MNST",
+  "chosenBy": [
+   "KLAC"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 145
+  },
+  "pair": [
+   "KLAC",
+   "MNST"
+  ],
+  "rank": 145,
+  "uid": "B145"
+ },
+ {
+  "asset": "MNST+WEC",
+  "chosenBy": [
+   "WEC"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 146
+  },
+  "pair": [
+   "MNST",
+   "WEC"
+  ],
+  "rank": 146,
+  "uid": "B146"
+ },
+ {
+  "asset": "EOG+MNST",
+  "chosenBy": [
+   "EOG"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 147
+  },
+  "pair": [
+   "EOG",
+   "MNST"
+  ],
+  "rank": 147,
+  "uid": "B147"
+ },
+ {
+  "asset": "CAG+MNST",
+  "chosenBy": [
+   "CAG"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 148
+  },
+  "pair": [
+   "CAG",
+   "MNST"
+  ],
+  "rank": 148,
+  "uid": "B148"
+ },
+ {
+  "asset": "MNST+PNC",
+  "chosenBy": [
+   "PNC"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 149
+  },
+  "pair": [
+   "MNST",
+   "PNC"
+  ],
+  "rank": 149,
+  "uid": "B149"
+ },
+ {
+  "asset": "MNST+TFC",
+  "chosenBy": [
+   "TFC"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 150
+  },
+  "pair": [
+   "MNST",
+   "TFC"
+  ],
+  "rank": 150,
+  "uid": "B150"
+ },
+ {
+  "asset": "APD+GILD",
+  "chosenBy": [
+   "APD"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 151
+  },
+  "pair": [
+   "APD",
+   "GILD"
+  ],
+  "rank": 151,
+  "uid": "B151"
+ },
+ {
+  "asset": "MNST+XRAY",
+  "chosenBy": [
+   "XRAY"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 152
+  },
+  "pair": [
+   "MNST",
+   "XRAY"
+  ],
+  "rank": 152,
+  "uid": "B152"
+ },
+ {
+  "asset": "MNST+PFE",
+  "chosenBy": [
+   "PFE"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 153
+  },
+  "pair": [
+   "MNST",
+   "PFE"
+  ],
+  "rank": 153,
+  "uid": "B153"
+ },
+ {
+  "asset": "GILD+PEG",
+  "chosenBy": [
+   "PEG"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 154
+  },
+  "pair": [
+   "GILD",
+   "PEG"
+  ],
+  "rank": 154,
+  "uid": "B154"
+ },
+ {
+  "asset": "GILD+IWD",
+  "chosenBy": [
+   "IWD"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 155
+  },
+  "pair": [
+   "GILD",
+   "IWD"
+  ],
+  "rank": 155,
+  "uid": "B155"
+ },
+ {
+  "asset": "MNST+XLP",
+  "chosenBy": [
+   "XLP"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 156
+  },
+  "pair": [
+   "MNST",
+   "XLP"
+  ],
+  "rank": 156,
+  "uid": "B156"
+ },
+ {
+  "asset": "MNST+SWK",
+  "chosenBy": [
+   "SWK"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 157
+  },
+  "pair": [
+   "MNST",
+   "SWK"
+  ],
+  "rank": 157,
+  "uid": "B157"
+ },
+ {
+  "asset": "AFL+MNST",
+  "chosenBy": [
+   "AFL"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 158
+  },
+  "pair": [
+   "AFL",
+   "MNST"
+  ],
+  "rank": 158,
+  "uid": "B158"
+ },
+ {
+  "asset": "IGV+MNST",
+  "chosenBy": [
+   "IGV"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 159
+  },
+  "pair": [
+   "IGV",
+   "MNST"
+  ],
+  "rank": 159,
+  "uid": "B159"
+ },
+ {
+  "asset": "GILD+MDY",
+  "chosenBy": [
+   "MDY"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 160
+  },
+  "pair": [
+   "GILD",
+   "MDY"
+  ],
+  "rank": 160,
+  "uid": "B160"
+ },
+ {
+  "asset": "ADSK+MNST",
+  "chosenBy": [
+   "ADSK"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 161
+  },
+  "pair": [
+   "ADSK",
+   "MNST"
+  ],
+  "rank": 161,
+  "uid": "B161"
+ },
+ {
+  "asset": "ADI+MNST",
+  "chosenBy": [
+   "ADI"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 162
+  },
+  "pair": [
+   "ADI",
+   "MNST"
+  ],
+  "rank": 162,
+  "uid": "B162"
+ },
+ {
+  "asset": "FDX+MNST",
+  "chosenBy": [
+   "FDX"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 163
+  },
+  "pair": [
+   "FDX",
+   "MNST"
+  ],
+  "rank": 163,
+  "uid": "B163"
+ },
+ {
+  "asset": "MNST+SYY",
+  "chosenBy": [
+   "SYY"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 164
+  },
+  "pair": [
+   "MNST",
+   "SYY"
+  ],
+  "rank": 164,
+  "uid": "B164"
+ },
+ {
+  "asset": "DTE+MNST",
+  "chosenBy": [
+   "DTE"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 165
+  },
+  "pair": [
+   "DTE",
+   "MNST"
+  ],
+  "rank": 165,
+  "uid": "B165"
+ },
+ {
+  "asset": "BA+MNST",
+  "chosenBy": [
+   "BA"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 166
+  },
+  "pair": [
+   "BA",
+   "MNST"
+  ],
+  "rank": 166,
+  "uid": "B166"
+ },
+ {
+  "asset": "AMAT+MNST",
+  "chosenBy": [
+   "AMAT"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 167
+  },
+  "pair": [
+   "AMAT",
+   "MNST"
+  ],
+  "rank": 167,
+  "uid": "B167"
+ },
+ {
+  "asset": "GILD+VNQ",
+  "chosenBy": [
+   "VNQ"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 168
+  },
+  "pair": [
+   "GILD",
+   "VNQ"
+  ],
+  "rank": 168,
+  "uid": "B168"
+ },
+ {
+  "asset": "MNST+PG",
+  "chosenBy": [
+   "PG"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 169
+  },
+  "pair": [
+   "MNST",
+   "PG"
+  ],
+  "rank": 169,
+  "uid": "B169"
+ },
+ {
+  "asset": "MNST+PEP",
+  "chosenBy": [
+   "PEP"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 170
+  },
+  "pair": [
+   "MNST",
+   "PEP"
+  ],
+  "rank": 170,
+  "uid": "B170"
+ },
+ {
+  "asset": "MNST+PNR",
+  "chosenBy": [
+   "PNR"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 171
+  },
+  "pair": [
+   "MNST",
+   "PNR"
+  ],
+  "rank": 171,
+  "uid": "B171"
+ },
+ {
+  "asset": "MCD+MNST",
+  "chosenBy": [
+   "MCD"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 172
+  },
+  "pair": [
+   "MCD",
+   "MNST"
+  ],
+  "rank": 172,
+  "uid": "B172"
+ },
+ {
+  "asset": "GILD+XLF",
+  "chosenBy": [
+   "XLF"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 173
+  },
+  "pair": [
+   "GILD",
+   "XLF"
+  ],
+  "rank": 173,
+  "uid": "B173"
+ },
+ {
+  "asset": "MNST+ORCL",
+  "chosenBy": [
+   "ORCL"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 174
+  },
+  "pair": [
+   "MNST",
+   "ORCL"
+  ],
+  "rank": 174,
+  "uid": "B174"
+ },
+ {
+  "asset": "EMN+MNST",
+  "chosenBy": [
+   "EMN"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 175
+  },
+  "pair": [
+   "EMN",
+   "MNST"
+  ],
+  "rank": 175,
+  "uid": "B175"
+ },
+ {
+  "asset": "MNST+RHI",
+  "chosenBy": [
+   "RHI"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 176
+  },
+  "pair": [
+   "MNST",
+   "RHI"
+  ],
+  "rank": 176,
+  "uid": "B176"
+ },
+ {
+  "asset": "GILD+XLU",
+  "chosenBy": [
+   "XLU"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 177
+  },
+  "pair": [
+   "GILD",
+   "XLU"
+  ],
+  "rank": 177,
+  "uid": "B177"
+ },
+ {
+  "asset": "GILD+ROK",
+  "chosenBy": [
+   "ROK"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 178
+  },
+  "pair": [
+   "GILD",
+   "ROK"
+  ],
+  "rank": 178,
+  "uid": "B178"
+ },
+ {
+  "asset": "MNST+RTX",
+  "chosenBy": [
+   "RTX"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 179
+  },
+  "pair": [
+   "MNST",
+   "RTX"
+  ],
+  "rank": 179,
+  "uid": "B179"
+ },
+ {
+  "asset": "GILD+XLI",
+  "chosenBy": [
+   "XLI"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 180
+  },
+  "pair": [
+   "GILD",
+   "XLI"
+  ],
+  "rank": 180,
+  "uid": "B180"
+ },
+ {
+  "asset": "MNST+PPL",
+  "chosenBy": [
+   "PPL"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 181
+  },
+  "pair": [
+   "MNST",
+   "PPL"
+  ],
+  "rank": 181,
+  "uid": "B181"
+ },
+ {
+  "asset": "GILD+GT",
+  "chosenBy": [
+   "GT"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 182
+  },
+  "pair": [
+   "GILD",
+   "GT"
+  ],
+  "rank": 182,
+  "uid": "B182"
+ },
+ {
+  "asset": "GILD+STT",
+  "chosenBy": [
+   "STT"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 183
+  },
+  "pair": [
+   "GILD",
+   "STT"
+  ],
+  "rank": 183,
+  "uid": "B183"
+ },
+ {
+  "asset": "GE+GILD",
+  "chosenBy": [
+   "GE"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 184
+  },
+  "pair": [
+   "GE",
+   "GILD"
+  ],
+  "rank": 184,
+  "uid": "B184"
+ },
+ {
+  "asset": "MNST+PCAR",
+  "chosenBy": [
+   "PCAR"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 185
+  },
+  "pair": [
+   "MNST",
+   "PCAR"
+  ],
+  "rank": 185,
+  "uid": "B185"
+ },
+ {
+  "asset": "MNST+QCOM",
+  "chosenBy": [
+   "QCOM"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 186
+  },
+  "pair": [
+   "MNST",
+   "QCOM"
+  ],
+  "rank": 186,
+  "uid": "B186"
+ },
+ {
+  "asset": "MCHP+MNST",
+  "chosenBy": [
+   "MCHP"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 187
+  },
+  "pair": [
+   "MCHP",
+   "MNST"
+  ],
+  "rank": 187,
+  "uid": "B187"
+ },
+ {
+  "asset": "MNST+THC",
+  "chosenBy": [
+   "THC"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 188
+  },
+  "pair": [
+   "MNST",
+   "THC"
+  ],
+  "rank": 188,
+  "uid": "B188"
+ },
+ {
+  "asset": "GILD+MRK",
+  "chosenBy": [
+   "MRK"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 189
+  },
+  "pair": [
+   "GILD",
+   "MRK"
+  ],
+  "rank": 189,
+  "uid": "B189"
+ },
+ {
+  "asset": "GILD+TROW",
+  "chosenBy": [
+   "TROW"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 190
+  },
+  "pair": [
+   "GILD",
+   "TROW"
+  ],
+  "rank": 190,
+  "uid": "B190"
+ },
+ {
+  "asset": "MNST+WMT",
+  "chosenBy": [
+   "WMT"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 191
+  },
+  "pair": [
+   "MNST",
+   "WMT"
+  ],
+  "rank": 191,
+  "uid": "B191"
+ },
+ {
+  "asset": "DUK+GILD",
+  "chosenBy": [
+   "DUK"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 192
+  },
+  "pair": [
+   "DUK",
+   "GILD"
+  ],
+  "rank": 192,
+  "uid": "B192"
+ },
+ {
+  "asset": "INTU+MNST",
+  "chosenBy": [
+   "INTU"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 193
+  },
+  "pair": [
+   "INTU",
+   "MNST"
+  ],
+  "rank": 193,
+  "uid": "B193"
+ },
+ {
+  "asset": "FLS+MNST",
+  "chosenBy": [
+   "FLS"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 194
+  },
+  "pair": [
+   "FLS",
+   "MNST"
+  ],
+  "rank": 194,
+  "uid": "B194"
+ },
+ {
+  "asset": "HP+MNST",
+  "chosenBy": [
+   "HP"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 195
+  },
+  "pair": [
+   "HP",
+   "MNST"
+  ],
+  "rank": 195,
+  "uid": "B195"
+ },
+ {
+  "asset": "MNST+XEL",
+  "chosenBy": [
+   "XEL"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 196
+  },
+  "pair": [
+   "MNST",
+   "XEL"
+  ],
+  "rank": 196,
+  "uid": "B196"
+ },
+ {
+  "asset": "CSCO+MNST",
+  "chosenBy": [
+   "CSCO"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 197
+  },
+  "pair": [
+   "CSCO",
+   "MNST"
+  ],
+  "rank": 197,
+  "uid": "B197"
+ },
+ {
+  "asset": "IWF+MNST",
+  "chosenBy": [
+   "IWF"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 198
+  },
+  "pair": [
+   "IWF",
+   "MNST"
+  ],
+  "rank": 198,
+  "uid": "B198"
+ },
+ {
+  "asset": "CSX+MNST",
+  "chosenBy": [
+   "CSX"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 199
+  },
+  "pair": [
+   "CSX",
+   "MNST"
+  ],
+  "rank": 199,
+  "uid": "B199"
+ },
+ {
+  "asset": "GILD+HBAN",
+  "chosenBy": [
+   "HBAN"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 200
+  },
+  "pair": [
+   "GILD",
+   "HBAN"
+  ],
+  "rank": 200,
+  "uid": "B200"
+ },
+ {
+  "asset": "MNST+SO",
+  "chosenBy": [
+   "SO"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 201
+  },
+  "pair": [
+   "MNST",
+   "SO"
+  ],
+  "rank": 201,
+  "uid": "B201"
+ },
+ {
+  "asset": "GILD+WY",
+  "chosenBy": [
+   "WY"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 202
+  },
+  "pair": [
+   "GILD",
+   "WY"
+  ],
+  "rank": 202,
+  "uid": "B202"
+ },
+ {
+  "asset": "MNST+MU",
+  "chosenBy": [
+   "MU"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 203
+  },
+  "pair": [
+   "MNST",
+   "MU"
+  ],
+  "rank": 203,
+  "uid": "B203"
+ },
+ {
+  "asset": "GWW+MNST",
+  "chosenBy": [
+   "GWW"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 204
+  },
+  "pair": [
+   "GWW",
+   "MNST"
+  ],
+  "rank": 204,
+  "uid": "B204"
+ },
+ {
+  "asset": "GILD+T",
+  "chosenBy": [
+   "T"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 205
+  },
+  "pair": [
+   "GILD",
+   "T"
+  ],
+  "rank": 205,
+  "uid": "B205"
+ },
+ {
+  "asset": "ETN+MNST",
+  "chosenBy": [
+   "ETN"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 206
+  },
+  "pair": [
+   "ETN",
+   "MNST"
+  ],
+  "rank": 206,
+  "uid": "B206"
+ },
+ {
+  "asset": "MNST+SOXX",
+  "chosenBy": [
+   "SOXX"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 207
+  },
+  "pair": [
+   "MNST",
+   "SOXX"
+  ],
+  "rank": 207,
+  "uid": "B207"
+ },
+ {
+  "asset": "GILD+TXT",
+  "chosenBy": [
+   "TXT"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 208
+  },
+  "pair": [
+   "GILD",
+   "TXT"
+  ],
+  "rank": 208,
+  "uid": "B208"
+ },
+ {
+  "asset": "AXP+GILD",
+  "chosenBy": [
+   "AXP"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 209
+  },
+  "pair": [
+   "AXP",
+   "GILD"
+  ],
+  "rank": 209,
+  "uid": "B209"
+ },
+ {
+  "asset": "ED+MNST",
+  "chosenBy": [
+   "ED"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 210
+  },
+  "pair": [
+   "ED",
+   "MNST"
+  ],
+  "rank": 210,
+  "uid": "B210"
+ },
+ {
+  "asset": "BWA+GILD",
+  "chosenBy": [
+   "BWA"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 211
+  },
+  "pair": [
+   "BWA",
+   "GILD"
+  ],
+  "rank": 211,
+  "uid": "B211"
+ },
+ {
+  "asset": "MNST+NSC",
+  "chosenBy": [
+   "NSC"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 212
+  },
+  "pair": [
+   "MNST",
+   "NSC"
+  ],
+  "rank": 212,
+  "uid": "B212"
+ },
+ {
+  "asset": "EXPD+MNST",
+  "chosenBy": [
+   "EXPD"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 213
+  },
+  "pair": [
+   "EXPD",
+   "MNST"
+  ],
+  "rank": 213,
+  "uid": "B213"
+ },
+ {
+  "asset": "ES+MNST",
+  "chosenBy": [
+   "ES"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 214
+  },
+  "pair": [
+   "ES",
+   "MNST"
+  ],
+  "rank": 214,
+  "uid": "B214"
+ },
+ {
+  "asset": "EIX+MNST",
+  "chosenBy": [
+   "EIX"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 215
+  },
+  "pair": [
+   "EIX",
+   "MNST"
+  ],
+  "rank": 215,
+  "uid": "B215"
+ },
+ {
+  "asset": "INTC+MNST",
+  "chosenBy": [
+   "INTC"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 216
+  },
+  "pair": [
+   "INTC",
+   "MNST"
+  ],
+  "rank": 216,
+  "uid": "B216"
+ },
+ {
+  "asset": "DOV+MNST",
+  "chosenBy": [
+   "DOV"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 217
+  },
+  "pair": [
+   "DOV",
+   "MNST"
+  ],
+  "rank": 217,
+  "uid": "B217"
+ },
+ {
+  "asset": "MNST+XLK",
+  "chosenBy": [
+   "XLK"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 218
+  },
+  "pair": [
+   "MNST",
+   "XLK"
+  ],
+  "rank": 218,
+  "uid": "B218"
+ },
+ {
+  "asset": "MNST+R",
+  "chosenBy": [
+   "R"
+  ],
+  "family": "pair",
+  "groups": {
+   "matched": 7,
+   "selected": 219
+  },
+  "pair": [
+   "MNST",
+   "R"
+  ],
+  "rank": 7,
+  "uid": "B219"
+ },
+ {
+  "asset": "IWM+MNST",
+  "chosenBy": [
+   "IWM"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 220
+  },
+  "pair": [
+   "IWM",
+   "MNST"
+  ],
+  "rank": 220,
+  "uid": "B220"
+ },
+ {
+  "asset": "GILD+KO",
+  "chosenBy": [
+   "KO"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 221
+  },
+  "pair": [
+   "GILD",
+   "KO"
+  ],
+  "rank": 221,
+  "uid": "B221"
+ },
+ {
+  "asset": "GILD+KSS",
+  "chosenBy": [
+   "KSS"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 222
+  },
+  "pair": [
+   "GILD",
+   "KSS"
+  ],
+  "rank": 222,
+  "uid": "B222"
+ },
+ {
+  "asset": "GILD+UNM",
+  "chosenBy": [
+   "UNM"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 223
+  },
+  "pair": [
+   "GILD",
+   "UNM"
+  ],
+  "rank": 223,
+  "uid": "B223"
+ },
+ {
+  "asset": "GILD+RF",
+  "chosenBy": [
+   "RF"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 224
+  },
+  "pair": [
+   "GILD",
+   "RF"
+  ],
+  "rank": 224,
+  "uid": "B224"
+ },
+ {
+  "asset": "ETR+GILD",
+  "chosenBy": [
+   "ETR"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 225
+  },
+  "pair": [
+   "ETR",
+   "GILD"
+  ],
+  "rank": 225,
+  "uid": "B225"
+ },
+ {
+  "asset": "MNST+PH",
+  "chosenBy": [
+   "PH"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 226
+  },
+  "pair": [
+   "MNST",
+   "PH"
+  ],
+  "rank": 226,
+  "uid": "B226"
+ },
+ {
+  "asset": "FAST+MNST",
+  "chosenBy": [
+   "FAST"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 227
+  },
+  "pair": [
+   "FAST",
+   "MNST"
+  ],
+  "rank": 227,
+  "uid": "B227"
+ },
+ {
+  "asset": "DOC+MNST",
+  "chosenBy": [
+   "DOC"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 228
+  },
+  "pair": [
+   "DOC",
+   "MNST"
+  ],
+  "rank": 228,
+  "uid": "B228"
+ },
+ {
+  "asset": "JCI+MNST",
+  "chosenBy": [
+   "JCI"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 229
+  },
+  "pair": [
+   "JCI",
+   "MNST"
+  ],
+  "rank": 229,
+  "uid": "B229"
+ },
+ {
+  "asset": "GILD+HOG",
+  "chosenBy": [
+   "HOG"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 230
+  },
+  "pair": [
+   "GILD",
+   "HOG"
+  ],
+  "rank": 230,
+  "uid": "B230"
+ },
+ {
+  "asset": "MNST+VZ",
+  "chosenBy": [
+   "VZ"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 231
+  },
+  "pair": [
+   "MNST",
+   "VZ"
+  ],
+  "rank": 231,
+  "uid": "B231"
+ },
+ {
+  "asset": "GILD+PBI",
+  "chosenBy": [
+   "PBI"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 232
+  },
+  "pair": [
+   "GILD",
+   "PBI"
+  ],
+  "rank": 232,
+  "uid": "B232"
+ },
+ {
+  "asset": "GILD+KEY",
+  "chosenBy": [
+   "KEY"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 233
+  },
+  "pair": [
+   "GILD",
+   "KEY"
+  ],
+  "rank": 233,
+  "uid": "B233"
+ },
+ {
+  "asset": "EQT+MNST",
+  "chosenBy": [
+   "EQT"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 234
+  },
+  "pair": [
+   "EQT",
+   "MNST"
+  ],
+  "rank": 234,
+  "uid": "B234"
+ },
+ {
+  "asset": "EFA+GILD",
+  "chosenBy": [
+   "EFA"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 235
+  },
+  "pair": [
+   "EFA",
+   "GILD"
+  ],
+  "rank": 235,
+  "uid": "B235"
+ },
+ {
+  "asset": "CMI+MNST",
+  "chosenBy": [
+   "CMI"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 236
+  },
+  "pair": [
+   "CMI",
+   "MNST"
+  ],
+  "rank": 236,
+  "uid": "B236"
+ },
+ {
+  "asset": "BEN+MNST",
+  "chosenBy": [
+   "BEN"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 237
+  },
+  "pair": [
+   "BEN",
+   "MNST"
+  ],
+  "rank": 237,
+  "uid": "B237"
+ },
+ {
+  "asset": "MNST+ZION",
+  "chosenBy": [
+   "ZION"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 238
+  },
+  "pair": [
+   "MNST",
+   "ZION"
+  ],
+  "rank": 238,
+  "uid": "B238"
+ },
+ {
+  "asset": "MNST+XOM",
+  "chosenBy": [
+   "XOM"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 239
+  },
+  "pair": [
+   "MNST",
+   "XOM"
+  ],
+  "rank": 239,
+  "uid": "B239"
+ },
+ {
+  "asset": "HAL+MNST",
+  "chosenBy": [
+   "HAL"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 240
+  },
+  "pair": [
+   "HAL",
+   "MNST"
+  ],
+  "rank": 240,
+  "uid": "B240"
+ },
+ {
+  "asset": "F+GILD",
+  "chosenBy": [
+   "F"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 241
+  },
+  "pair": [
+   "F",
+   "GILD"
+  ],
+  "rank": 241,
+  "uid": "B241"
+ },
+ {
+  "asset": "ADM+MNST",
+  "chosenBy": [
+   "ADM"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 242
+  },
+  "pair": [
+   "ADM",
+   "MNST"
+  ],
+  "rank": 242,
+  "uid": "B242"
+ },
+ {
+  "asset": "CVX+MNST",
+  "chosenBy": [
+   "CVX"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 243
+  },
+  "pair": [
+   "CVX",
+   "MNST"
+  ],
+  "rank": 243,
+  "uid": "B243"
+ },
+ {
+  "asset": "MNST+XLB",
+  "chosenBy": [
+   "XLB"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 244
+  },
+  "pair": [
+   "MNST",
+   "XLB"
+  ],
+  "rank": 244,
+  "uid": "B244"
+ },
+ {
+  "asset": "MAT+MNST",
+  "chosenBy": [
+   "MAT"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 245
+  },
+  "pair": [
+   "MAT",
+   "MNST"
+  ],
+  "rank": 245,
+  "uid": "B245"
+ },
+ {
+  "asset": "MNST+PCG",
+  "chosenBy": [
+   "PCG"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 246
+  },
+  "pair": [
+   "MNST",
+   "PCG"
+  ],
+  "rank": 246,
+  "uid": "B246"
+ },
+ {
+  "asset": "MNST+NUE",
+  "chosenBy": [
+   "NUE"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 247
+  },
+  "pair": [
+   "MNST",
+   "NUE"
+  ],
+  "rank": 247,
+  "uid": "B247"
+ },
+ {
+  "asset": "MNST+PVH",
+  "chosenBy": [
+   "PVH"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 248
+  },
+  "pair": [
+   "MNST",
+   "PVH"
+  ],
+  "rank": 248,
+  "uid": "B248"
+ },
+ {
+  "asset": "EMR+MNST",
+  "chosenBy": [
+   "EMR"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 249
+  },
+  "pair": [
+   "EMR",
+   "MNST"
+  ],
+  "rank": 249,
+  "uid": "B249"
+ },
+ {
+  "asset": "MNST+URBN",
+  "chosenBy": [
+   "URBN"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 250
+  },
+  "pair": [
+   "MNST",
+   "URBN"
+  ],
+  "rank": 250,
+  "uid": "B250"
+ },
+ {
+  "asset": "IP+MNST",
+  "chosenBy": [
+   "IP"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 251
+  },
+  "pair": [
+   "IP",
+   "MNST"
+  ],
+  "rank": 251,
+  "uid": "B251"
+ },
+ {
+  "asset": "COP+MNST",
+  "chosenBy": [
+   "COP"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 252
+  },
+  "pair": [
+   "COP",
+   "MNST"
+  ],
+  "rank": 252,
+  "uid": "B252"
+ },
+ {
+  "asset": "MNST+SLB",
+  "chosenBy": [
+   "SLB"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 253
+  },
+  "pair": [
+   "MNST",
+   "SLB"
+  ],
+  "rank": 253,
+  "uid": "B253"
+ },
+ {
+  "asset": "LH+MNST",
+  "chosenBy": [
+   "LH"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 254
+  },
+  "pair": [
+   "LH",
+   "MNST"
+  ],
+  "rank": 254,
+  "uid": "B254"
+ },
+ {
+  "asset": "MNST+OXY",
+  "chosenBy": [
+   "OXY"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 255
+  },
+  "pair": [
+   "MNST",
+   "OXY"
+  ],
+  "rank": 255,
+  "uid": "B255"
+ },
+ {
+  "asset": "IBM+MNST",
+  "chosenBy": [
+   "IBM"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 256
+  },
+  "pair": [
+   "IBM",
+   "MNST"
+  ],
+  "rank": 256,
+  "uid": "B256"
+ },
+ {
+  "asset": "FMC+MNST",
+  "chosenBy": [
+   "FMC"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 257
+  },
+  "pair": [
+   "FMC",
+   "MNST"
+  ],
+  "rank": 257,
+  "uid": "B257"
+ },
+ {
+  "asset": "GILD+M",
+  "chosenBy": [
+   "M"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 258
+  },
+  "pair": [
+   "GILD",
+   "M"
+  ],
+  "rank": 258,
+  "uid": "B258"
+ },
+ {
+  "asset": "DE+MNST",
+  "chosenBy": [
+   "DE"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 259
+  },
+  "pair": [
+   "DE",
+   "MNST"
+  ],
+  "rank": 259,
+  "uid": "B259"
+ },
+ {
+  "asset": "C+GILD",
+  "chosenBy": [
+   "C"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 260
+  },
+  "pair": [
+   "C",
+   "GILD"
+  ],
+  "rank": 260,
+  "uid": "B260"
+ },
+ {
+  "asset": "MNST+OKE",
+  "chosenBy": [
+   "OKE"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 261
+  },
+  "pair": [
+   "MNST",
+   "OKE"
+  ],
+  "rank": 261,
+  "uid": "B261"
+ },
+ {
+  "asset": "MNST+XLE",
+  "chosenBy": [
+   "XLE"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 262
+  },
+  "pair": [
+   "MNST",
+   "XLE"
+  ],
+  "rank": 262,
+  "uid": "B262"
+ },
+ {
+  "asset": "L+MNST",
+  "chosenBy": [
+   "L"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 263
+  },
+  "pair": [
+   "L",
+   "MNST"
+  ],
+  "rank": 263,
+  "uid": "B263"
+ },
+ {
+  "asset": "HPQ+MNST",
+  "chosenBy": [
+   "HPQ"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 264
+  },
+  "pair": [
+   "HPQ",
+   "MNST"
+  ],
+  "rank": 264,
+  "uid": "B264"
+ },
+ {
+  "asset": "GILD+LUMN",
+  "chosenBy": [
+   "LUMN"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 265
+  },
+  "pair": [
+   "GILD",
+   "LUMN"
+  ],
+  "rank": 265,
+  "uid": "B265"
+ },
+ {
+  "asset": "J+MNST",
+  "chosenBy": [
+   "J"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 266
+  },
+  "pair": [
+   "J",
+   "MNST"
+  ],
+  "rank": 266,
+  "uid": "B266"
+ },
+ {
+  "asset": "GILD+MSI",
+  "chosenBy": [
+   "MSI"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 267
+  },
+  "pair": [
+   "GILD",
+   "MSI"
+  ],
+  "rank": 267,
+  "uid": "B267"
+ },
+ {
+  "asset": "CAT+MNST",
+  "chosenBy": [
+   "CAT"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 268
+  },
+  "pair": [
+   "CAT",
+   "MNST"
+  ],
+  "rank": 268,
+  "uid": "B268"
+ },
+ {
+  "asset": "HST+MNST",
+  "chosenBy": [
+   "HST"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 269
+  },
+  "pair": [
+   "HST",
+   "MNST"
+  ],
+  "rank": 269,
+  "uid": "B269"
+ },
+ {
+  "asset": "JEF+MNST",
+  "chosenBy": [
+   "JEF"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 270
+  },
+  "pair": [
+   "JEF",
+   "MNST"
+  ],
+  "rank": 270,
+  "uid": "B270"
+ },
+ {
+  "asset": "EXC+MNST",
+  "chosenBy": [
+   "EXC"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 271
+  },
+  "pair": [
+   "EXC",
+   "MNST"
+  ],
+  "rank": 271,
+  "uid": "B271"
+ },
+ {
+  "asset": "GLW+MNST",
+  "chosenBy": [
+   "GLW"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 272
+  },
+  "pair": [
+   "GLW",
+   "MNST"
+  ],
+  "rank": 272,
+  "uid": "B272"
+ },
+ {
+  "asset": "FOSL+MNST",
+  "chosenBy": [
+   "FOSL"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 273
+  },
+  "pair": [
+   "FOSL",
+   "MNST"
+  ],
+  "rank": 273,
+  "uid": "B273"
+ },
+ {
+  "asset": "EEM+MNST",
+  "chosenBy": [
+   "EEM"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 274
+  },
+  "pair": [
+   "EEM",
+   "MNST"
+  ],
+  "rank": 274,
+  "uid": "B274"
+ },
+ {
+  "asset": "MNST+XRX",
+  "chosenBy": [
+   "XRX"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 275
+  },
+  "pair": [
+   "MNST",
+   "XRX"
+  ],
+  "rank": 275,
+  "uid": "B275"
+ },
+ {
+  "asset": "MNST+MUR",
+  "chosenBy": [
+   "MUR"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 276
+  },
+  "pair": [
+   "MNST",
+   "MUR"
+  ],
+  "rank": 276,
+  "uid": "B276"
+ },
+ {
+  "asset": "DVN+MNST",
+  "chosenBy": [
+   "DVN"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 277
+  },
+  "pair": [
+   "DVN",
+   "MNST"
+  ],
+  "rank": 277,
+  "uid": "B277"
+ },
+ {
+  "asset": "APA+MNST",
+  "chosenBy": [
+   "APA"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 278
+  },
+  "pair": [
+   "APA",
+   "MNST"
+  ],
+  "rank": 278,
+  "uid": "B278"
+ },
+ {
+  "asset": "MNST+OI",
+  "chosenBy": [
+   "OI"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 279
+  },
+  "pair": [
+   "MNST",
+   "OI"
+  ],
+  "rank": 279,
+  "uid": "B279"
+ },
+ {
+  "asset": "MNST+RRC",
+  "chosenBy": [
+   "RRC"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 280
+  },
+  "pair": [
+   "MNST",
+   "RRC"
+  ],
+  "rank": 280,
+  "uid": "B280"
+ },
+ {
+  "asset": "MNST+MOS",
+  "chosenBy": [
+   "MOS"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 281
+  },
+  "pair": [
+   "MNST",
+   "MOS"
+  ],
+  "rank": 281,
+  "uid": "B281"
+ },
+ {
+  "asset": "MNST+RIG",
+  "chosenBy": [
+   "RIG"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 282
+  },
+  "pair": [
+   "MNST",
+   "RIG"
+  ],
+  "rank": 282,
+  "uid": "B282"
+ },
+ {
+  "asset": "MNST+NEM",
+  "chosenBy": [
+   "NEM"
+  ],
+  "family": "pair",
+  "groups": {
+   "selected": 283
+  },
+  "pair": [
+   "MNST",
+   "NEM"
+  ],
+  "rank": 283,
+  "uid": "B283"
+ },
+ {
+  "asset": "LMT+SWKS",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 1
+  },
+  "pair": [
+   "LMT",
+   "SWKS"
+  ],
+  "rank": 1,
+  "uid": "B284"
+ },
+ {
+  "asset": "SPG+STZ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 3
+  },
+  "pair": [
+   "SPG",
+   "STZ"
+  ],
+  "rank": 3,
+  "uid": "B285"
+ },
+ {
+  "asset": "NOC+SCHW",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 4
+  },
+  "pair": [
+   "NOC",
+   "SCHW"
+  ],
+  "rank": 4,
+  "uid": "B286"
+ },
+ {
+  "asset": "CHD+SBUX",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 5
+  },
+  "pair": [
+   "CHD",
+   "SBUX"
+  ],
+  "rank": 5,
+  "uid": "B287"
+ },
+ {
+  "asset": "LUV+MLM",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 6
+  },
+  "pair": [
+   "LUV",
+   "MLM"
+  ],
+  "rank": 6,
+  "uid": "B288"
+ },
+ {
+  "asset": "BIIB+NI",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 8
+  },
+  "pair": [
+   "BIIB",
+   "NI"
+  ],
+  "rank": 8,
+  "uid": "B289"
+ },
+ {
+  "asset": "KR+OMC",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 9
+  },
+  "pair": [
+   "KR",
+   "OMC"
+  ],
+  "rank": 9,
+  "uid": "B290"
+ },
+ {
+  "asset": "HAS+VLO",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 10
+  },
+  "pair": [
+   "HAS",
+   "VLO"
+  ],
+  "rank": 10,
+  "uid": "B291"
+ },
+ {
+  "asset": "AFL+ORLY",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 11
+  },
+  "pair": [
+   "AFL",
+   "ORLY"
+  ],
+  "rank": 11,
+  "uid": "B292"
+ },
+ {
+  "asset": "IGV+SHW",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 12
+  },
+  "pair": [
+   "IGV",
+   "SHW"
+  ],
+  "rank": 12,
+  "uid": "B293"
+ },
+ {
+  "asset": "IBB+ITW",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 13
+  },
+  "pair": [
+   "IBB",
+   "ITW"
+  ],
+  "rank": 13,
+  "uid": "B294"
+ },
+ {
+  "asset": "CPB+FISV",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 14
+  },
+  "pair": [
+   "CPB",
+   "FISV"
+  ],
+  "rank": 14,
+  "uid": "B295"
+ },
+ {
+  "asset": "DHR+DIS",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 15
+  },
+  "pair": [
+   "DHR",
+   "DIS"
+  ],
+  "rank": 15,
+  "uid": "B296"
+ },
+ {
+  "asset": "INTU+SNA",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 16
+  },
+  "pair": [
+   "INTU",
+   "SNA"
+  ],
+  "rank": 16,
+  "uid": "B297"
+ },
+ {
+  "asset": "AON+MHK",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 17
+  },
+  "pair": [
+   "AON",
+   "MHK"
+  ],
+  "rank": 17,
+  "uid": "B298"
+ },
+ {
+  "asset": "COST+TRV",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 18
+  },
+  "pair": [
+   "COST",
+   "TRV"
+  ],
+  "rank": 18,
+  "uid": "B299"
+ },
+ {
+  "asset": "AEP+LOW",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 19
+  },
+  "pair": [
+   "AEP",
+   "LOW"
+  ],
+  "rank": 19,
+  "uid": "B300"
+ },
+ {
+  "asset": "AME+MSFT",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 20
+  },
+  "pair": [
+   "AME",
+   "MSFT"
+  ],
+  "rank": 20,
+  "uid": "B301"
+ },
+ {
+  "asset": "GE+ROST",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 21
+  },
+  "pair": [
+   "GE",
+   "ROST"
+  ],
+  "rank": 21,
+  "uid": "B302"
+ },
+ {
+  "asset": "BBWI+XRAY",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 22
+  },
+  "pair": [
+   "BBWI",
+   "XRAY"
+  ],
+  "rank": 22,
+  "uid": "B303"
+ },
+ {
+  "asset": "IFF+RVTY",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 23
+  },
+  "pair": [
+   "IFF",
+   "RVTY"
+  ],
+  "rank": 23,
+  "uid": "B304"
+ },
+ {
+  "asset": "AAPL+SYY",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 24
+  },
+  "pair": [
+   "AAPL",
+   "SYY"
+  ],
+  "rank": 24,
+  "uid": "B305"
+ },
+ {
+  "asset": "APH+GPC",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 25
+  },
+  "pair": [
+   "APH",
+   "GPC"
+  ],
+  "rank": 25,
+  "uid": "B306"
+ },
+ {
+  "asset": "LLY+PPG",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 26
+  },
+  "pair": [
+   "LLY",
+   "PPG"
+  ],
+  "rank": 26,
+  "uid": "B307"
+ },
+ {
+  "asset": "CMCSA+PEP",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 27
+  },
+  "pair": [
+   "CMCSA",
+   "PEP"
+  ],
+  "rank": 27,
+  "uid": "B308"
+ },
+ {
+  "asset": "NKE+SPY",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 28
+  },
+  "pair": [
+   "NKE",
+   "SPY"
+  ],
+  "rank": 28,
+  "uid": "B309"
+ },
+ {
+  "asset": "JPM+NEE",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 29
+  },
+  "pair": [
+   "JPM",
+   "NEE"
+  ],
+  "rank": 29,
+  "uid": "B310"
+ },
+ {
+  "asset": "DHI+GD",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 30
+  },
+  "pair": [
+   "DHI",
+   "GD"
+  ],
+  "rank": 30,
+  "uid": "B311"
+ },
+ {
+  "asset": "CVS+SWK",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 31
+  },
+  "pair": [
+   "CVS",
+   "SWK"
+  ],
+  "rank": 31,
+  "uid": "B312"
+ },
+ {
+  "asset": "AMGN+BWA",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 32
+  },
+  "pair": [
+   "AMGN",
+   "BWA"
+  ],
+  "rank": 32,
+  "uid": "B313"
+ },
+ {
+  "asset": "GL+ROP",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 33
+  },
+  "pair": [
+   "GL",
+   "ROP"
+  ],
+  "rank": 33,
+  "uid": "B314"
+ },
+ {
+  "asset": "AXP+HRL",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 34
+  },
+  "pair": [
+   "AXP",
+   "HRL"
+  ],
+  "rank": 34,
+  "uid": "B315"
+ },
+ {
+  "asset": "ADBE+KO",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 35
+  },
+  "pair": [
+   "ADBE",
+   "KO"
+  ],
+  "rank": 35,
+  "uid": "B316"
+ },
+ {
+  "asset": "LRCX+MCK",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 36
+  },
+  "pair": [
+   "LRCX",
+   "MCK"
+  ],
+  "rank": 36,
+  "uid": "B317"
+ },
+ {
+  "asset": "BBY+GIS",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 37
+  },
+  "pair": [
+   "BBY",
+   "GIS"
+  ],
+  "rank": 37,
+  "uid": "B318"
+ },
+ {
+  "asset": "PSA+XLK",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 38
+  },
+  "pair": [
+   "PSA",
+   "XLK"
+  ],
+  "rank": 38,
+  "uid": "B319"
+ },
+ {
+  "asset": "FDX+VFC",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 39
+  },
+  "pair": [
+   "FDX",
+   "VFC"
+  ],
+  "rank": 39,
+  "uid": "B320"
+ },
+ {
+  "asset": "BDX+VNO",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 40
+  },
+  "pair": [
+   "BDX",
+   "VNO"
+  ],
+  "rank": 40,
+  "uid": "B321"
+ },
+ {
+  "asset": "MMM+NTRS",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 41
+  },
+  "pair": [
+   "MMM",
+   "NTRS"
+  ],
+  "rank": 41,
+  "uid": "B322"
+ },
+ {
+  "asset": "LHX+TFC",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 42
+  },
+  "pair": [
+   "LHX",
+   "TFC"
+  ],
+  "rank": 42,
+  "uid": "B323"
+ },
+ {
+  "asset": "TJX+TXT",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 43
+  },
+  "pair": [
+   "TJX",
+   "TXT"
+  ],
+  "rank": 43,
+  "uid": "B324"
+ },
+ {
+  "asset": "BMY+MCHP",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 44
+  },
+  "pair": [
+   "BMY",
+   "MCHP"
+  ],
+  "rank": 44,
+  "uid": "B325"
+ },
+ {
+  "asset": "ESS+IWF",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 45
+  },
+  "pair": [
+   "ESS",
+   "IWF"
+  ],
+  "rank": 45,
+  "uid": "B326"
+ },
+ {
+  "asset": "BA+PGR",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 46
+  },
+  "pair": [
+   "BA",
+   "PGR"
+  ],
+  "rank": 46,
+  "uid": "B327"
+ },
+ {
+  "asset": "KMB+MDY",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 47
+  },
+  "pair": [
+   "KMB",
+   "MDY"
+  ],
+  "rank": 47,
+  "uid": "B328"
+ },
+ {
+  "asset": "AZO+ZION",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 48
+  },
+  "pair": [
+   "AZO",
+   "ZION"
+  ],
+  "rank": 48,
+  "uid": "B329"
+ },
+ {
+  "asset": "HOG+MO",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 49
+  },
+  "pair": [
+   "HOG",
+   "MO"
+  ],
+  "rank": 49,
+  "uid": "B330"
+ },
+ {
+  "asset": "MCO+XLI",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 50
+  },
+  "pair": [
+   "MCO",
+   "XLI"
+  ],
+  "rank": 50,
+  "uid": "B331"
+ },
+ {
+  "asset": "TGT+WEC",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 51
+  },
+  "pair": [
+   "TGT",
+   "WEC"
+  ],
+  "rank": 51,
+  "uid": "B332"
+ },
+ {
+  "asset": "J+TSCO",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 52
+  },
+  "pair": [
+   "J",
+   "TSCO"
+  ],
+  "rank": 52,
+  "uid": "B333"
+ },
+ {
+  "asset": "LNC+MKC",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 53
+  },
+  "pair": [
+   "LNC",
+   "MKC"
+  ],
+  "rank": 53,
+  "uid": "B334"
+ },
+ {
+  "asset": "CI+NSC",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 54
+  },
+  "pair": [
+   "CI",
+   "NSC"
+  ],
+  "rank": 54,
+  "uid": "B335"
+ },
+ {
+  "asset": "CLX+FLS",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 55
+  },
+  "pair": [
+   "CLX",
+   "FLS"
+  ],
+  "rank": 55,
+  "uid": "B336"
+ },
+ {
+  "asset": "JNJ+PCAR",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 56
+  },
+  "pair": [
+   "JNJ",
+   "PCAR"
+  ],
+  "rank": 56,
+  "uid": "B337"
+ },
+ {
+  "asset": "TROW+XLV",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 57
+  },
+  "pair": [
+   "TROW",
+   "XLV"
+  ],
+  "rank": 57,
+  "uid": "B338"
+ },
+ {
+  "asset": "SO+TXN",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 58
+  },
+  "pair": [
+   "SO",
+   "TXN"
+  ],
+  "rank": 58,
+  "uid": "B339"
+ },
+ {
+  "asset": "ALL+MCD",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 59
+  },
+  "pair": [
+   "ALL",
+   "MCD"
+  ],
+  "rank": 59,
+  "uid": "B340"
+ },
+ {
+  "asset": "JBHT+MRK",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 60
+  },
+  "pair": [
+   "JBHT",
+   "MRK"
+  ],
+  "rank": 60,
+  "uid": "B341"
+ },
+ {
+  "asset": "SOXX+WM",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 61
+  },
+  "pair": [
+   "SOXX",
+   "WM"
+  ],
+  "rank": 61,
+  "uid": "B342"
+ },
+ {
+  "asset": "CINF+GWW",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 62
+  },
+  "pair": [
+   "CINF",
+   "GWW"
+  ],
+  "rank": 62,
+  "uid": "B343"
+ },
+ {
+  "asset": "PNC+TSN",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 63
+  },
+  "pair": [
+   "PNC",
+   "TSN"
+  ],
+  "rank": 63,
+  "uid": "B344"
+ },
+ {
+  "asset": "ADM+WFC",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 64
+  },
+  "pair": [
+   "ADM",
+   "WFC"
+  ],
+  "rank": 64,
+  "uid": "B345"
+ },
+ {
+  "asset": "ADI+DTE",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 65
+  },
+  "pair": [
+   "ADI",
+   "DTE"
+  ],
+  "rank": 65,
+  "uid": "B346"
+ },
+ {
+  "asset": "EFX+HPQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 66
+  },
+  "pair": [
+   "EFX",
+   "HPQ"
+  ],
+  "rank": 66,
+  "uid": "B347"
+ },
+ {
+  "asset": "HRB+XLF",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 67
+  },
+  "pair": [
+   "HRB",
+   "XLF"
+  ],
+  "rank": 67,
+  "uid": "B348"
+ },
+ {
+  "asset": "UHS+XRX",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 68
+  },
+  "pair": [
+   "UHS",
+   "XRX"
+  ],
+  "rank": 68,
+  "uid": "B349"
+ },
+ {
+  "asset": "CSCO+WELL",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 69
+  },
+  "pair": [
+   "CSCO",
+   "WELL"
+  ],
+  "rank": 69,
+  "uid": "B350"
+ },
+ {
+  "asset": "CSX+UNH",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 70
+  },
+  "pair": [
+   "CSX",
+   "UNH"
+  ],
+  "rank": 70,
+  "uid": "B351"
+ },
+ {
+  "asset": "EIX+XLY",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 71
+  },
+  "pair": [
+   "EIX",
+   "XLY"
+  ],
+  "rank": 71,
+  "uid": "B352"
+ },
+ {
+  "asset": "ADSK+CAG",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 72
+  },
+  "pair": [
+   "ADSK",
+   "CAG"
+  ],
+  "rank": 72,
+  "uid": "B353"
+ },
+ {
+  "asset": "RF+TMO",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 73
+  },
+  "pair": [
+   "RF",
+   "TMO"
+  ],
+  "rank": 73,
+  "uid": "B354"
+ },
+ {
+  "asset": "KLAC+XLP",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 74
+  },
+  "pair": [
+   "KLAC",
+   "XLP"
+  ],
+  "rank": 74,
+  "uid": "B355"
+ },
+ {
+  "asset": "ADP+WY",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 75
+  },
+  "pair": [
+   "ADP",
+   "WY"
+  ],
+  "rank": 75,
+  "uid": "B356"
+ },
+ {
+  "asset": "ES+WDC",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 76
+  },
+  "pair": [
+   "ES",
+   "WDC"
+  ],
+  "rank": 76,
+  "uid": "B357"
+ },
+ {
+  "asset": "ETN+PHM",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 77
+  },
+  "pair": [
+   "ETN",
+   "PHM"
+  ],
+  "rank": 77,
+  "uid": "B358"
+ },
+ {
+  "asset": "ABT+BEN",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 78
+  },
+  "pair": [
+   "ABT",
+   "BEN"
+  ],
+  "rank": 78,
+  "uid": "B359"
+ },
+ {
+  "asset": "COP+CTAS",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 79
+  },
+  "pair": [
+   "COP",
+   "CTAS"
+  ],
+  "rank": 79,
+  "uid": "B360"
+ },
+ {
+  "asset": "BF-B+GT",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 80
+  },
+  "pair": [
+   "BF-B",
+   "GT"
+  ],
+  "rank": 80,
+  "uid": "B361"
+ },
+ {
+  "asset": "APD+USB",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 81
+  },
+  "pair": [
+   "APD",
+   "USB"
+  ],
+  "rank": 81,
+  "uid": "B362"
+ },
+ {
+  "asset": "DOV+SYK",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 82
+  },
+  "pair": [
+   "DOV",
+   "SYK"
+  ],
+  "rank": 82,
+  "uid": "B363"
+ },
+ {
+  "asset": "AMAT+D",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 83
+  },
+  "pair": [
+   "AMAT",
+   "D"
+  ],
+  "rank": 83,
+  "uid": "B364"
+ },
+ {
+  "asset": "O+PH",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 84
+  },
+  "pair": [
+   "O",
+   "PH"
+  ],
+  "rank": 84,
+  "uid": "B365"
+ },
+ {
+  "asset": "BAX+ROK",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 85
+  },
+  "pair": [
+   "BAX",
+   "ROK"
+  ],
+  "rank": 85,
+  "uid": "B366"
+ },
+ {
+  "asset": "MAC+XEL",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 86
+  },
+  "pair": [
+   "MAC",
+   "XEL"
+  ],
+  "rank": 86,
+  "uid": "B367"
+ },
+ {
+  "asset": "MTB+QCOM",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 87
+  },
+  "pair": [
+   "MTB",
+   "QCOM"
+  ],
+  "rank": 87,
+  "uid": "B368"
+ },
+ {
+  "asset": "PAYX+XLB",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 88
+  },
+  "pair": [
+   "PAYX",
+   "XLB"
+  ],
+  "rank": 88,
+  "uid": "B369"
+ },
+ {
+  "asset": "M+TAP",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 89
+  },
+  "pair": [
+   "M",
+   "TAP"
+  ],
+  "rank": 89,
+  "uid": "B370"
+ },
+ {
+  "asset": "ED+GEN",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 90
+  },
+  "pair": [
+   "ED",
+   "GEN"
+  ],
+  "rank": 90,
+  "uid": "B371"
+ },
+ {
+  "asset": "CMS+KIM",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 91
+  },
+  "pair": [
+   "CMS",
+   "KIM"
+  ],
+  "rank": 91,
+  "uid": "B372"
+ },
+ {
+  "asset": "DUK+EXPD",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 92
+  },
+  "pair": [
+   "DUK",
+   "EXPD"
+  ],
+  "rank": 92,
+  "uid": "B373"
+ },
+ {
+  "asset": "EXC+RCL",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 93
+  },
+  "pair": [
+   "EXC",
+   "RCL"
+  ],
+  "rank": 93,
+  "uid": "B374"
+ },
+ {
+  "asset": "HON+VNQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 94
+  },
+  "pair": [
+   "HON",
+   "VNQ"
+  ],
+  "rank": 94,
+  "uid": "B375"
+ },
+ {
+  "asset": "ETR+RHI",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 95
+  },
+  "pair": [
+   "ETR",
+   "RHI"
+  ],
+  "rank": 95,
+  "uid": "B376"
+ },
+ {
+  "asset": "CB+PBI",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 96
+  },
+  "pair": [
+   "CB",
+   "PBI"
+  ],
+  "rank": 96,
+  "uid": "B377"
+ },
+ {
+  "asset": "AIV+VZ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 97
+  },
+  "pair": [
+   "AIV",
+   "VZ"
+  ],
+  "rank": 97,
+  "uid": "B378"
+ },
+ {
+  "asset": "BALL+IP",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 98
+  },
+  "pair": [
+   "BALL",
+   "IP"
+  ],
+  "rank": 98,
+  "uid": "B379"
+ },
+ {
+  "asset": "IWM+RTX",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 99
+  },
+  "pair": [
+   "IWM",
+   "RTX"
+  ],
+  "rank": 99,
+  "uid": "B380"
+ },
+ {
+  "asset": "BSX+EMR",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 100
+  },
+  "pair": [
+   "BSX",
+   "EMR"
+  ],
+  "rank": 100,
+  "uid": "B381"
+ },
+ {
+  "asset": "IWD+PNR",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 101
+  },
+  "pair": [
+   "IWD",
+   "PNR"
+  ],
+  "rank": 101,
+  "uid": "B382"
+ },
+ {
+  "asset": "WHR+XLE",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 102
+  },
+  "pair": [
+   "WHR",
+   "XLE"
+  ],
+  "rank": 102,
+  "uid": "B383"
+ },
+ {
+  "asset": "MAT+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 211,
+   "matched": 103
+  },
+  "pair": [
+   "MAT",
+   "QQQ"
+  ],
+  "rank": 103,
+  "uid": "B384"
+ },
+ {
+  "asset": "APA+HD",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 104
+  },
+  "pair": [
+   "APA",
+   "HD"
+  ],
+  "rank": 104,
+  "uid": "B385"
+ },
+ {
+  "asset": "ECL+HST",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 105
+  },
+  "pair": [
+   "ECL",
+   "HST"
+  ],
+  "rank": 105,
+  "uid": "B386"
+ },
+ {
+  "asset": "DOC+ORCL",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 106
+  },
+  "pair": [
+   "DOC",
+   "ORCL"
+  ],
+  "rank": 106,
+  "uid": "B387"
+ },
+ {
+  "asset": "HSY+SLB",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 107
+  },
+  "pair": [
+   "HSY",
+   "SLB"
+  ],
+  "rank": 107,
+  "uid": "B388"
+ },
+ {
+  "asset": "IBM+MAS",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 108
+  },
+  "pair": [
+   "IBM",
+   "MAS"
+  ],
+  "rank": 108,
+  "uid": "B389"
+ },
+ {
+  "asset": "FAST+PEG",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 109
+  },
+  "pair": [
+   "FAST",
+   "PEG"
+  ],
+  "rank": 109,
+  "uid": "B390"
+ },
+ {
+  "asset": "HP+HUM",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 110
+  },
+  "pair": [
+   "HP",
+   "HUM"
+  ],
+  "rank": 110,
+  "uid": "B391"
+ },
+ {
+  "asset": "MU+PRGO",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 111
+  },
+  "pair": [
+   "MU",
+   "PRGO"
+  ],
+  "rank": 111,
+  "uid": "B392"
+ },
+ {
+  "asset": "HAL+SJM",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 112
+  },
+  "pair": [
+   "HAL",
+   "SJM"
+  ],
+  "rank": 112,
+  "uid": "B393"
+ },
+ {
+  "asset": "NUE+NWL",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 113
+  },
+  "pair": [
+   "NUE",
+   "NWL"
+  ],
+  "rank": 113,
+  "uid": "B394"
+ },
+ {
+  "asset": "CAH+CAT",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 114
+  },
+  "pair": [
+   "CAH",
+   "CAT"
+  ],
+  "rank": 114,
+  "uid": "B395"
+ },
+ {
+  "asset": "DE+VMC",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 115
+  },
+  "pair": [
+   "DE",
+   "VMC"
+  ],
+  "rank": 115,
+  "uid": "B396"
+ },
+ {
+  "asset": "CCL+CVX",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 116
+  },
+  "pair": [
+   "CCL",
+   "CVX"
+  ],
+  "rank": 116,
+  "uid": "B397"
+ },
+ {
+  "asset": "CMI+PNW",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 117
+  },
+  "pair": [
+   "CMI",
+   "PNW"
+  ],
+  "rank": 117,
+  "uid": "B398"
+ },
+ {
+  "asset": "CL+L",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 118
+  },
+  "pair": [
+   "CL",
+   "L"
+  ],
+  "rank": 118,
+  "uid": "B399"
+ },
+ {
+  "asset": "JCI+UNP",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 119
+  },
+  "pair": [
+   "JCI",
+   "UNP"
+  ],
+  "rank": 119,
+  "uid": "B400"
+ },
+ {
+  "asset": "F+PPL",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 120
+  },
+  "pair": [
+   "F",
+   "PPL"
+  ],
+  "rank": 120,
+  "uid": "B401"
+ },
+ {
+  "asset": "KEY+XLU",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 121
+  },
+  "pair": [
+   "KEY",
+   "XLU"
+  ],
+  "rank": 121,
+  "uid": "B402"
+ },
+ {
+  "asset": "EEM+MDT",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 122
+  },
+  "pair": [
+   "EEM",
+   "MDT"
+  ],
+  "rank": 122,
+  "uid": "B403"
+ },
+ {
+  "asset": "KSS+XOM",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 123
+  },
+  "pair": [
+   "KSS",
+   "XOM"
+  ],
+  "rank": 123,
+  "uid": "B404"
+ },
+ {
+  "asset": "FMC+PFE",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 124
+  },
+  "pair": [
+   "FMC",
+   "PFE"
+  ],
+  "rank": 124,
+  "uid": "B405"
+ },
+ {
+  "asset": "T+URBN",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 125
+  },
+  "pair": [
+   "T",
+   "URBN"
+  ],
+  "rank": 125,
+  "uid": "B406"
+ },
+ {
+  "asset": "EOG+MSI",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 126
+  },
+  "pair": [
+   "EOG",
+   "MSI"
+  ],
+  "rank": 126,
+  "uid": "B407"
+ },
+ {
+  "asset": "EFA+UNM",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 127
+  },
+  "pair": [
+   "EFA",
+   "UNM"
+  ],
+  "rank": 127,
+  "uid": "B408"
+ },
+ {
+  "asset": "OI+SPGI",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 128
+  },
+  "pair": [
+   "OI",
+   "SPGI"
+  ],
+  "rank": 128,
+  "uid": "B409"
+ },
+ {
+  "asset": "EQT+HBAN",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 129
+  },
+  "pair": [
+   "EQT",
+   "HBAN"
+  ],
+  "rank": 129,
+  "uid": "B410"
+ },
+ {
+  "asset": "PVH+STT",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 130
+  },
+  "pair": [
+   "PVH",
+   "STT"
+  ],
+  "rank": 130,
+  "uid": "B411"
+ },
+ {
+  "asset": "EMN+LUMN",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 131
+  },
+  "pair": [
+   "EMN",
+   "LUMN"
+  ],
+  "rank": 131,
+  "uid": "B412"
+ },
+ {
+  "asset": "JEF+PCG",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 132
+  },
+  "pair": [
+   "JEF",
+   "PCG"
+  ],
+  "rank": 132,
+  "uid": "B413"
+ },
+ {
+  "asset": "GLW+THC",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 133
+  },
+  "pair": [
+   "GLW",
+   "THC"
+  ],
+  "rank": 133,
+  "uid": "B414"
+ },
+ {
+  "asset": "INTC+OKE",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 134
+  },
+  "pair": [
+   "INTC",
+   "OKE"
+  ],
+  "rank": 134,
+  "uid": "B415"
+ },
+ {
+  "asset": "MOS+SIG",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 135
+  },
+  "pair": [
+   "MOS",
+   "SIG"
+  ],
+  "rank": 135,
+  "uid": "B416"
+ },
+ {
+  "asset": "FOSL+LH",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 136
+  },
+  "pair": [
+   "FOSL",
+   "LH"
+  ],
+  "rank": 136,
+  "uid": "B417"
+ },
+ {
+  "asset": "DVN+LEN",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 137
+  },
+  "pair": [
+   "DVN",
+   "LEN"
+  ],
+  "rank": 137,
+  "uid": "B418"
+ },
+ {
+  "asset": "C+OXY",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 138
+  },
+  "pair": [
+   "C",
+   "OXY"
+  ],
+  "rank": 138,
+  "uid": "B419"
+ },
+ {
+  "asset": "COF+MUR",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 139
+  },
+  "pair": [
+   "COF",
+   "MUR"
+  ],
+  "rank": 139,
+  "uid": "B420"
+ },
+ {
+  "asset": "BAC+NEM",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 140
+  },
+  "pair": [
+   "BAC",
+   "NEM"
+  ],
+  "rank": 140,
+  "uid": "B421"
+ },
+ {
+  "asset": "RRC+WMT",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 141
+  },
+  "pair": [
+   "RRC",
+   "WMT"
+  ],
+  "rank": 141,
+  "uid": "B422"
+ },
+ {
+  "asset": "PG+RIG",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "matched": 142
+  },
+  "pair": [
+   "PG",
+   "RIG"
+  ],
+  "rank": 142,
+  "uid": "B423"
+ },
+ {
+  "asset": "QQQ+STZ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 1
+  },
+  "pair": [
+   "QQQ",
+   "STZ"
+  ],
+  "rank": 1,
+  "uid": "B424"
+ },
+ {
+  "asset": "GILD+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 3
+  },
+  "pair": [
+   "GILD",
+   "QQQ"
+  ],
+  "rank": 3,
+  "uid": "B425"
+ },
+ {
+  "asset": "LUV+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 4
+  },
+  "pair": [
+   "LUV",
+   "QQQ"
+  ],
+  "rank": 4,
+  "uid": "B426"
+ },
+ {
+  "asset": "ORLY+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 5
+  },
+  "pair": [
+   "ORLY",
+   "QQQ"
+  ],
+  "rank": 5,
+  "uid": "B427"
+ },
+ {
+  "asset": "LOW+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 6
+  },
+  "pair": [
+   "LOW",
+   "QQQ"
+  ],
+  "rank": 6,
+  "uid": "B428"
+ },
+ {
+  "asset": "QQQ+UHS",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 7
+  },
+  "pair": [
+   "QQQ",
+   "UHS"
+  ],
+  "rank": 7,
+  "uid": "B429"
+ },
+ {
+  "asset": "HRL+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 8
+  },
+  "pair": [
+   "HRL",
+   "QQQ"
+  ],
+  "rank": 8,
+  "uid": "B430"
+ },
+ {
+  "asset": "QQQ+ROST",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 9
+  },
+  "pair": [
+   "QQQ",
+   "ROST"
+  ],
+  "rank": 9,
+  "uid": "B431"
+ },
+ {
+  "asset": "QQQ+SHW",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 10
+  },
+  "pair": [
+   "QQQ",
+   "SHW"
+  ],
+  "rank": 10,
+  "uid": "B432"
+ },
+ {
+  "asset": "MO+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 11
+  },
+  "pair": [
+   "MO",
+   "QQQ"
+  ],
+  "rank": 11,
+  "uid": "B433"
+ },
+ {
+  "asset": "LMT+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 12
+  },
+  "pair": [
+   "LMT",
+   "QQQ"
+  ],
+  "rank": 12,
+  "uid": "B434"
+ },
+ {
+  "asset": "QQQ+TJX",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 13
+  },
+  "pair": [
+   "QQQ",
+   "TJX"
+  ],
+  "rank": 13,
+  "uid": "B435"
+ },
+ {
+  "asset": "QQQ+TSCO",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 14
+  },
+  "pair": [
+   "QQQ",
+   "TSCO"
+  ],
+  "rank": 14,
+  "uid": "B436"
+ },
+ {
+  "asset": "CHD+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 15
+  },
+  "pair": [
+   "CHD",
+   "QQQ"
+  ],
+  "rank": 15,
+  "uid": "B437"
+ },
+ {
+  "asset": "NOC+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 16
+  },
+  "pair": [
+   "NOC",
+   "QQQ"
+  ],
+  "rank": 16,
+  "uid": "B438"
+ },
+ {
+  "asset": "QQQ+SNA",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 17
+  },
+  "pair": [
+   "QQQ",
+   "SNA"
+  ],
+  "rank": 17,
+  "uid": "B439"
+ },
+ {
+  "asset": "AZO+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 18
+  },
+  "pair": [
+   "AZO",
+   "QQQ"
+  ],
+  "rank": 18,
+  "uid": "B440"
+ },
+ {
+  "asset": "KR+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 19
+  },
+  "pair": [
+   "KR",
+   "QQQ"
+  ],
+  "rank": 19,
+  "uid": "B441"
+ },
+ {
+  "asset": "NKE+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 20
+  },
+  "pair": [
+   "NKE",
+   "QQQ"
+  ],
+  "rank": 20,
+  "uid": "B442"
+ },
+ {
+  "asset": "EFX+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 21
+  },
+  "pair": [
+   "EFX",
+   "QQQ"
+  ],
+  "rank": 21,
+  "uid": "B443"
+ },
+ {
+  "asset": "BIIB+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 22
+  },
+  "pair": [
+   "BIIB",
+   "QQQ"
+  ],
+  "rank": 22,
+  "uid": "B444"
+ },
+ {
+  "asset": "QQQ+VLO",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 23
+  },
+  "pair": [
+   "QQQ",
+   "VLO"
+  ],
+  "rank": 23,
+  "uid": "B445"
+ },
+ {
+  "asset": "PSA+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 24
+  },
+  "pair": [
+   "PSA",
+   "QQQ"
+  ],
+  "rank": 24,
+  "uid": "B446"
+ },
+ {
+  "asset": "FISV+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 25
+  },
+  "pair": [
+   "FISV",
+   "QQQ"
+  ],
+  "rank": 25,
+  "uid": "B447"
+ },
+ {
+  "asset": "MHK+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 26
+  },
+  "pair": [
+   "MHK",
+   "QQQ"
+  ],
+  "rank": 26,
+  "uid": "B448"
+ },
+ {
+  "asset": "MCO+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 27
+  },
+  "pair": [
+   "MCO",
+   "QQQ"
+  ],
+  "rank": 27,
+  "uid": "B449"
+ },
+ {
+  "asset": "CVS+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 28
+  },
+  "pair": [
+   "CVS",
+   "QQQ"
+  ],
+  "rank": 28,
+  "uid": "B450"
+ },
+ {
+  "asset": "ECL+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 29
+  },
+  "pair": [
+   "ECL",
+   "QQQ"
+  ],
+  "rank": 29,
+  "uid": "B451"
+ },
+ {
+  "asset": "QQQ+SBUX",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 30
+  },
+  "pair": [
+   "QQQ",
+   "SBUX"
+  ],
+  "rank": 30,
+  "uid": "B452"
+ },
+ {
+  "asset": "QQQ+TAP",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 31
+  },
+  "pair": [
+   "QQQ",
+   "TAP"
+  ],
+  "rank": 31,
+  "uid": "B453"
+ },
+ {
+  "asset": "CI+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 32
+  },
+  "pair": [
+   "CI",
+   "QQQ"
+  ],
+  "rank": 32,
+  "uid": "B454"
+ },
+ {
+  "asset": "QQQ+SIG",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 33
+  },
+  "pair": [
+   "QQQ",
+   "SIG"
+  ],
+  "rank": 33,
+  "uid": "B455"
+ },
+ {
+  "asset": "CTAS+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 34
+  },
+  "pair": [
+   "CTAS",
+   "QQQ"
+  ],
+  "rank": 34,
+  "uid": "B456"
+ },
+ {
+  "asset": "BBWI+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 35
+  },
+  "pair": [
+   "BBWI",
+   "QQQ"
+  ],
+  "rank": 35,
+  "uid": "B457"
+ },
+ {
+  "asset": "BF-B+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 36
+  },
+  "pair": [
+   "BF-B",
+   "QQQ"
+  ],
+  "rank": 36,
+  "uid": "B458"
+ },
+ {
+  "asset": "HRB+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 37
+  },
+  "pair": [
+   "HRB",
+   "QQQ"
+  ],
+  "rank": 37,
+  "uid": "B459"
+ },
+ {
+  "asset": "MCK+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 38
+  },
+  "pair": [
+   "MCK",
+   "QQQ"
+  ],
+  "rank": 38,
+  "uid": "B460"
+ },
+ {
+  "asset": "QQQ+TMO",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 39
+  },
+  "pair": [
+   "QQQ",
+   "TMO"
+  ],
+  "rank": 39,
+  "uid": "B461"
+ },
+ {
+  "asset": "QQQ+WHR",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 40
+  },
+  "pair": [
+   "QQQ",
+   "WHR"
+  ],
+  "rank": 40,
+  "uid": "B462"
+ },
+ {
+  "asset": "QQQ+RCL",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 41
+  },
+  "pair": [
+   "QQQ",
+   "RCL"
+  ],
+  "rank": 41,
+  "uid": "B463"
+ },
+ {
+  "asset": "BDX+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 42
+  },
+  "pair": [
+   "BDX",
+   "QQQ"
+  ],
+  "rank": 42,
+  "uid": "B464"
+ },
+ {
+  "asset": "ESS+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 43
+  },
+  "pair": [
+   "ESS",
+   "QQQ"
+  ],
+  "rank": 43,
+  "uid": "B465"
+ },
+ {
+  "asset": "BALL+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 44
+  },
+  "pair": [
+   "BALL",
+   "QQQ"
+  ],
+  "rank": 44,
+  "uid": "B466"
+ },
+ {
+  "asset": "DHR+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 45
+  },
+  "pair": [
+   "DHR",
+   "QQQ"
+  ],
+  "rank": 45,
+  "uid": "B467"
+ },
+ {
+  "asset": "QQQ+ROP",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 46
+  },
+  "pair": [
+   "QQQ",
+   "ROP"
+  ],
+  "rank": 46,
+  "uid": "B468"
+ },
+ {
+  "asset": "MKC+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 47
+  },
+  "pair": [
+   "MKC",
+   "QQQ"
+  ],
+  "rank": 47,
+  "uid": "B469"
+ },
+ {
+  "asset": "CLX+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 48
+  },
+  "pair": [
+   "CLX",
+   "QQQ"
+  ],
+  "rank": 48,
+  "uid": "B470"
+ },
+ {
+  "asset": "QQQ+VFC",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 49
+  },
+  "pair": [
+   "QQQ",
+   "VFC"
+  ],
+  "rank": 49,
+  "uid": "B471"
+ },
+ {
+  "asset": "GD+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 50
+  },
+  "pair": [
+   "GD",
+   "QQQ"
+  ],
+  "rank": 50,
+  "uid": "B472"
+ },
+ {
+  "asset": "QQQ+SJM",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 51
+  },
+  "pair": [
+   "QQQ",
+   "SJM"
+  ],
+  "rank": 51,
+  "uid": "B473"
+ },
+ {
+  "asset": "HD+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 52
+  },
+  "pair": [
+   "HD",
+   "QQQ"
+  ],
+  "rank": 52,
+  "uid": "B474"
+ },
+ {
+  "asset": "CINF+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 53
+  },
+  "pair": [
+   "CINF",
+   "QQQ"
+  ],
+  "rank": 53,
+  "uid": "B475"
+ },
+ {
+  "asset": "PPG+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 54
+  },
+  "pair": [
+   "PPG",
+   "QQQ"
+  ],
+  "rank": 54,
+  "uid": "B476"
+ },
+ {
+  "asset": "AME+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 55
+  },
+  "pair": [
+   "AME",
+   "QQQ"
+  ],
+  "rank": 55,
+  "uid": "B477"
+ },
+ {
+  "asset": "QQQ+UNH",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 56
+  },
+  "pair": [
+   "QQQ",
+   "UNH"
+  ],
+  "rank": 56,
+  "uid": "B478"
+ },
+ {
+  "asset": "CAH+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 57
+  },
+  "pair": [
+   "CAH",
+   "QQQ"
+  ],
+  "rank": 57,
+  "uid": "B479"
+ },
+ {
+  "asset": "NEE+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 58
+  },
+  "pair": [
+   "NEE",
+   "QQQ"
+  ],
+  "rank": 58,
+  "uid": "B480"
+ },
+ {
+  "asset": "QQQ+WM",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 59
+  },
+  "pair": [
+   "QQQ",
+   "WM"
+  ],
+  "rank": 59,
+  "uid": "B481"
+ },
+ {
+  "asset": "PHM+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 60
+  },
+  "pair": [
+   "PHM",
+   "QQQ"
+  ],
+  "rank": 60,
+  "uid": "B482"
+ },
+ {
+  "asset": "QQQ+WFC",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 61
+  },
+  "pair": [
+   "QQQ",
+   "WFC"
+  ],
+  "rank": 61,
+  "uid": "B483"
+ },
+ {
+  "asset": "QQQ+SPGI",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 62
+  },
+  "pair": [
+   "QQQ",
+   "SPGI"
+  ],
+  "rank": 62,
+  "uid": "B484"
+ },
+ {
+  "asset": "KMB+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 63
+  },
+  "pair": [
+   "KMB",
+   "QQQ"
+  ],
+  "rank": 63,
+  "uid": "B485"
+ },
+ {
+  "asset": "QQQ+SYK",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 64
+  },
+  "pair": [
+   "QQQ",
+   "SYK"
+  ],
+  "rank": 64,
+  "uid": "B486"
+ },
+ {
+  "asset": "HSY+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 65
+  },
+  "pair": [
+   "HSY",
+   "QQQ"
+  ],
+  "rank": 65,
+  "uid": "B487"
+ },
+ {
+  "asset": "JNJ+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 66
+  },
+  "pair": [
+   "JNJ",
+   "QQQ"
+  ],
+  "rank": 66,
+  "uid": "B488"
+ },
+ {
+  "asset": "O+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 67
+  },
+  "pair": [
+   "O",
+   "QQQ"
+  ],
+  "rank": 67,
+  "uid": "B489"
+ },
+ {
+  "asset": "JBHT+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 68
+  },
+  "pair": [
+   "JBHT",
+   "QQQ"
+  ],
+  "rank": 68,
+  "uid": "B490"
+ },
+ {
+  "asset": "PGR+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 69
+  },
+  "pair": [
+   "PGR",
+   "QQQ"
+  ],
+  "rank": 69,
+  "uid": "B491"
+ },
+ {
+  "asset": "MMM+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 70
+  },
+  "pair": [
+   "MMM",
+   "QQQ"
+  ],
+  "rank": 70,
+  "uid": "B492"
+ },
+ {
+  "asset": "COST+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 71
+  },
+  "pair": [
+   "COST",
+   "QQQ"
+  ],
+  "rank": 71,
+  "uid": "B493"
+ },
+ {
+  "asset": "NI+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 72
+  },
+  "pair": [
+   "NI",
+   "QQQ"
+  ],
+  "rank": 72,
+  "uid": "B494"
+ },
+ {
+  "asset": "QQQ+WEC",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 73
+  },
+  "pair": [
+   "QQQ",
+   "WEC"
+  ],
+  "rank": 73,
+  "uid": "B495"
+ },
+ {
+  "asset": "BSX+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 74
+  },
+  "pair": [
+   "BSX",
+   "QQQ"
+  ],
+  "rank": 74,
+  "uid": "B496"
+ },
+ {
+  "asset": "LHX+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 75
+  },
+  "pair": [
+   "LHX",
+   "QQQ"
+  ],
+  "rank": 75,
+  "uid": "B497"
+ },
+ {
+  "asset": "GIS+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 76
+  },
+  "pair": [
+   "GIS",
+   "QQQ"
+  ],
+  "rank": 76,
+  "uid": "B498"
+ },
+ {
+  "asset": "ITW+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 77
+  },
+  "pair": [
+   "ITW",
+   "QQQ"
+  ],
+  "rank": 77,
+  "uid": "B499"
+ },
+ {
+  "asset": "AMGN+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 78
+  },
+  "pair": [
+   "AMGN",
+   "QQQ"
+  ],
+  "rank": 78,
+  "uid": "B500"
+ },
+ {
+  "asset": "QQQ+WELL",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 79
+  },
+  "pair": [
+   "QQQ",
+   "WELL"
+  ],
+  "rank": 79,
+  "uid": "B501"
+ },
+ {
+  "asset": "DHI+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 80
+  },
+  "pair": [
+   "DHI",
+   "QQQ"
+  ],
+  "rank": 80,
+  "uid": "B502"
+ },
+ {
+  "asset": "QQQ+VMC",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 81
+  },
+  "pair": [
+   "QQQ",
+   "VMC"
+  ],
+  "rank": 81,
+  "uid": "B503"
+ },
+ {
+  "asset": "QQQ+SPG",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 82
+  },
+  "pair": [
+   "QQQ",
+   "SPG"
+  ],
+  "rank": 82,
+  "uid": "B504"
+ },
+ {
+  "asset": "IFF+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 83
+  },
+  "pair": [
+   "IFF",
+   "QQQ"
+  ],
+  "rank": 83,
+  "uid": "B505"
+ },
+ {
+  "asset": "APH+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 84
+  },
+  "pair": [
+   "APH",
+   "QQQ"
+  ],
+  "rank": 84,
+  "uid": "B506"
+ },
+ {
+  "asset": "ALL+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 85
+  },
+  "pair": [
+   "ALL",
+   "QQQ"
+  ],
+  "rank": 85,
+  "uid": "B507"
+ },
+ {
+  "asset": "CB+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 86
+  },
+  "pair": [
+   "CB",
+   "QQQ"
+  ],
+  "rank": 86,
+  "uid": "B508"
+ },
+ {
+  "asset": "ADBE+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 87
+  },
+  "pair": [
+   "ADBE",
+   "QQQ"
+  ],
+  "rank": 87,
+  "uid": "B509"
+ },
+ {
+  "asset": "DTE+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 88
+  },
+  "pair": [
+   "DTE",
+   "QQQ"
+  ],
+  "rank": 88,
+  "uid": "B510"
+ },
+ {
+  "asset": "GL+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 89
+  },
+  "pair": [
+   "GL",
+   "QQQ"
+  ],
+  "rank": 89,
+  "uid": "B511"
+ },
+ {
+  "asset": "HAS+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 90
+  },
+  "pair": [
+   "HAS",
+   "QQQ"
+  ],
+  "rank": 90,
+  "uid": "B512"
+ },
+ {
+  "asset": "ABT+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 91
+  },
+  "pair": [
+   "ABT",
+   "QQQ"
+  ],
+  "rank": 91,
+  "uid": "B513"
+ },
+ {
+  "asset": "QQQ+TSN",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 92
+  },
+  "pair": [
+   "QQQ",
+   "TSN"
+  ],
+  "rank": 92,
+  "uid": "B514"
+ },
+ {
+  "asset": "QQQ+XRAY",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 93
+  },
+  "pair": [
+   "QQQ",
+   "XRAY"
+  ],
+  "rank": 93,
+  "uid": "B515"
+ },
+ {
+  "asset": "AVY+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 94
+  },
+  "pair": [
+   "AVY",
+   "QQQ"
+  ],
+  "rank": 94,
+  "uid": "B516"
+ },
+ {
+  "asset": "NWL+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 95
+  },
+  "pair": [
+   "NWL",
+   "QQQ"
+  ],
+  "rank": 95,
+  "uid": "B517"
+ },
+ {
+  "asset": "PRGO+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 96
+  },
+  "pair": [
+   "PRGO",
+   "QQQ"
+  ],
+  "rank": 96,
+  "uid": "B518"
+ },
+ {
+  "asset": "QQQ+XLV",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 97
+  },
+  "pair": [
+   "QQQ",
+   "XLV"
+  ],
+  "rank": 97,
+  "uid": "B519"
+ },
+ {
+  "asset": "MAS+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 98
+  },
+  "pair": [
+   "MAS",
+   "QQQ"
+  ],
+  "rank": 98,
+  "uid": "B520"
+ },
+ {
+  "asset": "CL+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 99
+  },
+  "pair": [
+   "CL",
+   "QQQ"
+  ],
+  "rank": 99,
+  "uid": "B521"
+ },
+ {
+  "asset": "QQQ+SYY",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 100
+  },
+  "pair": [
+   "QQQ",
+   "SYY"
+  ],
+  "rank": 100,
+  "uid": "B522"
+ },
+ {
+  "asset": "GPC+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 101
+  },
+  "pair": [
+   "GPC",
+   "QQQ"
+  ],
+  "rank": 101,
+  "uid": "B523"
+ },
+ {
+  "asset": "QQQ+SWKS",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 102
+  },
+  "pair": [
+   "QQQ",
+   "SWKS"
+  ],
+  "rank": 102,
+  "uid": "B524"
+ },
+ {
+  "asset": "QQQ+TRV",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 103
+  },
+  "pair": [
+   "QQQ",
+   "TRV"
+  ],
+  "rank": 103,
+  "uid": "B525"
+ },
+ {
+  "asset": "CAG+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 104
+  },
+  "pair": [
+   "CAG",
+   "QQQ"
+  ],
+  "rank": 104,
+  "uid": "B526"
+ },
+ {
+  "asset": "QQQ+SO",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 105
+  },
+  "pair": [
+   "QQQ",
+   "SO"
+  ],
+  "rank": 105,
+  "uid": "B527"
+ },
+ {
+  "asset": "PEP+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 106
+  },
+  "pair": [
+   "PEP",
+   "QQQ"
+  ],
+  "rank": 106,
+  "uid": "B528"
+ },
+ {
+  "asset": "MTB+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 107
+  },
+  "pair": [
+   "MTB",
+   "QQQ"
+  ],
+  "rank": 107,
+  "uid": "B529"
+ },
+ {
+  "asset": "MDT+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 108
+  },
+  "pair": [
+   "MDT",
+   "QQQ"
+  ],
+  "rank": 108,
+  "uid": "B530"
+ },
+ {
+  "asset": "LLY+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 109
+  },
+  "pair": [
+   "LLY",
+   "QQQ"
+  ],
+  "rank": 109,
+  "uid": "B531"
+ },
+ {
+  "asset": "QQQ+XLY",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 110
+  },
+  "pair": [
+   "QQQ",
+   "XLY"
+  ],
+  "rank": 110,
+  "uid": "B532"
+ },
+ {
+  "asset": "HUM+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 111
+  },
+  "pair": [
+   "HUM",
+   "QQQ"
+  ],
+  "rank": 111,
+  "uid": "B533"
+ },
+ {
+  "asset": "FDX+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 112
+  },
+  "pair": [
+   "FDX",
+   "QQQ"
+  ],
+  "rank": 112,
+  "uid": "B534"
+ },
+ {
+  "asset": "QQQ+TGT",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 113
+  },
+  "pair": [
+   "QQQ",
+   "TGT"
+  ],
+  "rank": 113,
+  "uid": "B535"
+ },
+ {
+  "asset": "IBB+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 114
+  },
+  "pair": [
+   "IBB",
+   "QQQ"
+  ],
+  "rank": 114,
+  "uid": "B536"
+ },
+ {
+  "asset": "DIS+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 115
+  },
+  "pair": [
+   "DIS",
+   "QQQ"
+  ],
+  "rank": 115,
+  "uid": "B537"
+ },
+ {
+  "asset": "QQQ+UNP",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 116
+  },
+  "pair": [
+   "QQQ",
+   "UNP"
+  ],
+  "rank": 116,
+  "uid": "B538"
+ },
+ {
+  "asset": "PPL+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 117
+  },
+  "pair": [
+   "PPL",
+   "QQQ"
+  ],
+  "rank": 117,
+  "uid": "B539"
+ },
+ {
+  "asset": "BA+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 118
+  },
+  "pair": [
+   "BA",
+   "QQQ"
+  ],
+  "rank": 118,
+  "uid": "B540"
+ },
+ {
+  "asset": "QQQ+USB",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 119
+  },
+  "pair": [
+   "QQQ",
+   "USB"
+  ],
+  "rank": 119,
+  "uid": "B541"
+ },
+ {
+  "asset": "QQQ+XLP",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 120
+  },
+  "pair": [
+   "QQQ",
+   "XLP"
+  ],
+  "rank": 120,
+  "uid": "B542"
+ },
+ {
+  "asset": "QQQ+TFC",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 121
+  },
+  "pair": [
+   "QQQ",
+   "TFC"
+  ],
+  "rank": 121,
+  "uid": "B543"
+ },
+ {
+  "asset": "D+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 122
+  },
+  "pair": [
+   "D",
+   "QQQ"
+  ],
+  "rank": 122,
+  "uid": "B544"
+ },
+ {
+  "asset": "QQQ+VNO",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 123
+  },
+  "pair": [
+   "QQQ",
+   "VNO"
+  ],
+  "rank": 123,
+  "uid": "B545"
+ },
+ {
+  "asset": "AON+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 124
+  },
+  "pair": [
+   "AON",
+   "QQQ"
+  ],
+  "rank": 124,
+  "uid": "B546"
+ },
+ {
+  "asset": "MAC+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 125
+  },
+  "pair": [
+   "MAC",
+   "QQQ"
+  ],
+  "rank": 125,
+  "uid": "B547"
+ },
+ {
+  "asset": "ED+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 126
+  },
+  "pair": [
+   "ED",
+   "QQQ"
+  ],
+  "rank": 126,
+  "uid": "B548"
+ },
+ {
+  "asset": "ADP+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 127
+  },
+  "pair": [
+   "ADP",
+   "QQQ"
+  ],
+  "rank": 127,
+  "uid": "B549"
+ },
+ {
+  "asset": "BAC+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 128
+  },
+  "pair": [
+   "BAC",
+   "QQQ"
+  ],
+  "rank": 128,
+  "uid": "B550"
+ },
+ {
+  "asset": "PAYX+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 129
+  },
+  "pair": [
+   "PAYX",
+   "QQQ"
+  ],
+  "rank": 129,
+  "uid": "B551"
+ },
+ {
+  "asset": "MSFT+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 130
+  },
+  "pair": [
+   "MSFT",
+   "QQQ"
+  ],
+  "rank": 130,
+  "uid": "B552"
+ },
+ {
+  "asset": "CMCSA+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 131
+  },
+  "pair": [
+   "CMCSA",
+   "QQQ"
+  ],
+  "rank": 131,
+  "uid": "B553"
+ },
+ {
+  "asset": "OMC+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 132
+  },
+  "pair": [
+   "OMC",
+   "QQQ"
+  ],
+  "rank": 132,
+  "uid": "B554"
+ },
+ {
+  "asset": "AIV+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 133
+  },
+  "pair": [
+   "AIV",
+   "QQQ"
+  ],
+  "rank": 133,
+  "uid": "B555"
+ },
+ {
+  "asset": "QQQ+SWK",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 134
+  },
+  "pair": [
+   "QQQ",
+   "SWK"
+  ],
+  "rank": 134,
+  "uid": "B556"
+ },
+ {
+  "asset": "BMY+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 135
+  },
+  "pair": [
+   "BMY",
+   "QQQ"
+  ],
+  "rank": 135,
+  "uid": "B557"
+ },
+ {
+  "asset": "PNC+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 136
+  },
+  "pair": [
+   "PNC",
+   "QQQ"
+  ],
+  "rank": 136,
+  "uid": "B558"
+ },
+ {
+  "asset": "BBY+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 137
+  },
+  "pair": [
+   "BBY",
+   "QQQ"
+  ],
+  "rank": 137,
+  "uid": "B559"
+ },
+ {
+  "asset": "MLM+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 138
+  },
+  "pair": [
+   "MLM",
+   "QQQ"
+  ],
+  "rank": 138,
+  "uid": "B560"
+ },
+ {
+  "asset": "LEN+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 139
+  },
+  "pair": [
+   "LEN",
+   "QQQ"
+  ],
+  "rank": 139,
+  "uid": "B561"
+ },
+ {
+  "asset": "CPB+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 140
+  },
+  "pair": [
+   "CPB",
+   "QQQ"
+  ],
+  "rank": 140,
+  "uid": "B562"
+ },
+ {
+  "asset": "QQQ+RTX",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 141
+  },
+  "pair": [
+   "QQQ",
+   "RTX"
+  ],
+  "rank": 141,
+  "uid": "B563"
+ },
+ {
+  "asset": "KIM+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 142
+  },
+  "pair": [
+   "KIM",
+   "QQQ"
+  ],
+  "rank": 142,
+  "uid": "B564"
+ },
+ {
+  "asset": "PCAR+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 143
+  },
+  "pair": [
+   "PCAR",
+   "QQQ"
+  ],
+  "rank": 143,
+  "uid": "B565"
+ },
+ {
+  "asset": "QQQ+WDC",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 144
+  },
+  "pair": [
+   "QQQ",
+   "WDC"
+  ],
+  "rank": 144,
+  "uid": "B566"
+ },
+ {
+  "asset": "CCL+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 145
+  },
+  "pair": [
+   "CCL",
+   "QQQ"
+  ],
+  "rank": 145,
+  "uid": "B567"
+ },
+ {
+  "asset": "LH+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 146
+  },
+  "pair": [
+   "LH",
+   "QQQ"
+  ],
+  "rank": 146,
+  "uid": "B568"
+ },
+ {
+  "asset": "APD+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 147
+  },
+  "pair": [
+   "APD",
+   "QQQ"
+  ],
+  "rank": 147,
+  "uid": "B569"
+ },
+ {
+  "asset": "BAX+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 148
+  },
+  "pair": [
+   "BAX",
+   "QQQ"
+  ],
+  "rank": 148,
+  "uid": "B570"
+ },
+ {
+  "asset": "QQQ+VNQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 149
+  },
+  "pair": [
+   "QQQ",
+   "VNQ"
+  ],
+  "rank": 149,
+  "uid": "B571"
+ },
+ {
+  "asset": "AAPL+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 150
+  },
+  "pair": [
+   "AAPL",
+   "QQQ"
+  ],
+  "rank": 150,
+  "uid": "B572"
+ },
+ {
+  "asset": "EOG+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 151
+  },
+  "pair": [
+   "EOG",
+   "QQQ"
+  ],
+  "rank": 151,
+  "uid": "B573"
+ },
+ {
+  "asset": "EXPD+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 152
+  },
+  "pair": [
+   "EXPD",
+   "QQQ"
+  ],
+  "rank": 152,
+  "uid": "B574"
+ },
+ {
+  "asset": "PFE+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 153
+  },
+  "pair": [
+   "PFE",
+   "QQQ"
+  ],
+  "rank": 153,
+  "uid": "B575"
+ },
+ {
+  "asset": "MDY+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 154
+  },
+  "pair": [
+   "MDY",
+   "QQQ"
+  ],
+  "rank": 154,
+  "uid": "B576"
+ },
+ {
+  "asset": "QQQ+SCHW",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 155
+  },
+  "pair": [
+   "QQQ",
+   "SCHW"
+  ],
+  "rank": 155,
+  "uid": "B577"
+ },
+ {
+  "asset": "PNR+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 156
+  },
+  "pair": [
+   "PNR",
+   "QQQ"
+  ],
+  "rank": 156,
+  "uid": "B578"
+ },
+ {
+  "asset": "PEG+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 157
+  },
+  "pair": [
+   "PEG",
+   "QQQ"
+  ],
+  "rank": 157,
+  "uid": "B579"
+ },
+ {
+  "asset": "LNC+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 158
+  },
+  "pair": [
+   "LNC",
+   "QQQ"
+  ],
+  "rank": 158,
+  "uid": "B580"
+ },
+ {
+  "asset": "HON+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 159
+  },
+  "pair": [
+   "HON",
+   "QQQ"
+  ],
+  "rank": 159,
+  "uid": "B581"
+ },
+ {
+  "asset": "COF+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 160
+  },
+  "pair": [
+   "COF",
+   "QQQ"
+  ],
+  "rank": 160,
+  "uid": "B582"
+ },
+ {
+  "asset": "AEP+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 161
+  },
+  "pair": [
+   "AEP",
+   "QQQ"
+  ],
+  "rank": 161,
+  "uid": "B583"
+ },
+ {
+  "asset": "QQQ+ROK",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 162
+  },
+  "pair": [
+   "QQQ",
+   "ROK"
+  ],
+  "rank": 162,
+  "uid": "B584"
+ },
+ {
+  "asset": "PG+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 163
+  },
+  "pair": [
+   "PG",
+   "QQQ"
+  ],
+  "rank": 163,
+  "uid": "B585"
+ },
+ {
+  "asset": "AFL+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 164
+  },
+  "pair": [
+   "AFL",
+   "QQQ"
+  ],
+  "rank": 164,
+  "uid": "B586"
+ },
+ {
+  "asset": "PNW+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 165
+  },
+  "pair": [
+   "PNW",
+   "QQQ"
+  ],
+  "rank": 165,
+  "uid": "B587"
+ },
+ {
+  "asset": "IWD+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 166
+  },
+  "pair": [
+   "IWD",
+   "QQQ"
+  ],
+  "rank": 166,
+  "uid": "B588"
+ },
+ {
+  "asset": "KO+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 167
+  },
+  "pair": [
+   "KO",
+   "QQQ"
+  ],
+  "rank": 167,
+  "uid": "B589"
+ },
+ {
+  "asset": "QQQ+WY",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 168
+  },
+  "pair": [
+   "QQQ",
+   "WY"
+  ],
+  "rank": 168,
+  "uid": "B590"
+ },
+ {
+  "asset": "EMN+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 169
+  },
+  "pair": [
+   "EMN",
+   "QQQ"
+  ],
+  "rank": 169,
+  "uid": "B591"
+ },
+ {
+  "asset": "QQQ+RVTY",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 170
+  },
+  "pair": [
+   "QQQ",
+   "RVTY"
+  ],
+  "rank": 170,
+  "uid": "B592"
+ },
+ {
+  "asset": "ES+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 171
+  },
+  "pair": [
+   "ES",
+   "QQQ"
+  ],
+  "rank": 171,
+  "uid": "B593"
+ },
+ {
+  "asset": "NTRS+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 172
+  },
+  "pair": [
+   "NTRS",
+   "QQQ"
+  ],
+  "rank": 172,
+  "uid": "B594"
+ },
+ {
+  "asset": "ADSK+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 173
+  },
+  "pair": [
+   "ADSK",
+   "QQQ"
+  ],
+  "rank": 173,
+  "uid": "B595"
+ },
+ {
+  "asset": "QQQ+STT",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 174
+  },
+  "pair": [
+   "QQQ",
+   "STT"
+  ],
+  "rank": 174,
+  "uid": "B596"
+ },
+ {
+  "asset": "ETN+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 175
+  },
+  "pair": [
+   "ETN",
+   "QQQ"
+  ],
+  "rank": 175,
+  "uid": "B597"
+ },
+ {
+  "asset": "NSC+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 176
+  },
+  "pair": [
+   "NSC",
+   "QQQ"
+  ],
+  "rank": 176,
+  "uid": "B598"
+ },
+ {
+  "asset": "DOC+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 177
+  },
+  "pair": [
+   "DOC",
+   "QQQ"
+  ],
+  "rank": 177,
+  "uid": "B599"
+ },
+ {
+  "asset": "ETR+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 178
+  },
+  "pair": [
+   "ETR",
+   "QQQ"
+  ],
+  "rank": 178,
+  "uid": "B600"
+ },
+ {
+  "asset": "MRK+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 179
+  },
+  "pair": [
+   "MRK",
+   "QQQ"
+  ],
+  "rank": 179,
+  "uid": "B601"
+ },
+ {
+  "asset": "ADM+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 180
+  },
+  "pair": [
+   "ADM",
+   "QQQ"
+  ],
+  "rank": 180,
+  "uid": "B602"
+ },
+ {
+  "asset": "QQQ+XLF",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 181
+  },
+  "pair": [
+   "QQQ",
+   "XLF"
+  ],
+  "rank": 181,
+  "uid": "B603"
+ },
+ {
+  "asset": "QQQ+XLI",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 182
+  },
+  "pair": [
+   "QQQ",
+   "XLI"
+  ],
+  "rank": 182,
+  "uid": "B604"
+ },
+ {
+  "asset": "QQQ+RHI",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 183
+  },
+  "pair": [
+   "QQQ",
+   "RHI"
+  ],
+  "rank": 183,
+  "uid": "B605"
+ },
+ {
+  "asset": "QQQ+TROW",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 184
+  },
+  "pair": [
+   "QQQ",
+   "TROW"
+  ],
+  "rank": 184,
+  "uid": "B606"
+ },
+ {
+  "asset": "BWA+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 185
+  },
+  "pair": [
+   "BWA",
+   "QQQ"
+  ],
+  "rank": 185,
+  "uid": "B607"
+ },
+ {
+  "asset": "PH+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 186
+  },
+  "pair": [
+   "PH",
+   "QQQ"
+  ],
+  "rank": 186,
+  "uid": "B608"
+ },
+ {
+  "asset": "HBAN+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 187
+  },
+  "pair": [
+   "HBAN",
+   "QQQ"
+  ],
+  "rank": 187,
+  "uid": "B609"
+ },
+ {
+  "asset": "GE+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 188
+  },
+  "pair": [
+   "GE",
+   "QQQ"
+  ],
+  "rank": 188,
+  "uid": "B610"
+ },
+ {
+  "asset": "CSX+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 189
+  },
+  "pair": [
+   "CSX",
+   "QQQ"
+  ],
+  "rank": 189,
+  "uid": "B611"
+ },
+ {
+  "asset": "GWW+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 190
+  },
+  "pair": [
+   "GWW",
+   "QQQ"
+  ],
+  "rank": 190,
+  "uid": "B612"
+ },
+ {
+  "asset": "QQQ+XLU",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 191
+  },
+  "pair": [
+   "QQQ",
+   "XLU"
+  ],
+  "rank": 191,
+  "uid": "B613"
+ },
+ {
+  "asset": "INTU+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 192
+  },
+  "pair": [
+   "INTU",
+   "QQQ"
+  ],
+  "rank": 192,
+  "uid": "B614"
+ },
+ {
+  "asset": "JPM+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 193
+  },
+  "pair": [
+   "JPM",
+   "QQQ"
+  ],
+  "rank": 193,
+  "uid": "B615"
+ },
+ {
+  "asset": "QQQ+SPY",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 194
+  },
+  "pair": [
+   "QQQ",
+   "SPY"
+  ],
+  "rank": 194,
+  "uid": "B616"
+ },
+ {
+  "asset": "FAST+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 195
+  },
+  "pair": [
+   "FAST",
+   "QQQ"
+  ],
+  "rank": 195,
+  "uid": "B617"
+ },
+ {
+  "asset": "CMS+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 196
+  },
+  "pair": [
+   "CMS",
+   "QQQ"
+  ],
+  "rank": 196,
+  "uid": "B618"
+ },
+ {
+  "asset": "BEN+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 197
+  },
+  "pair": [
+   "BEN",
+   "QQQ"
+  ],
+  "rank": 197,
+  "uid": "B619"
+ },
+ {
+  "asset": "KSS+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 198
+  },
+  "pair": [
+   "KSS",
+   "QQQ"
+  ],
+  "rank": 198,
+  "uid": "B620"
+ },
+ {
+  "asset": "AXP+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 199
+  },
+  "pair": [
+   "AXP",
+   "QQQ"
+  ],
+  "rank": 199,
+  "uid": "B621"
+ },
+ {
+  "asset": "QQQ+TXT",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 200
+  },
+  "pair": [
+   "QQQ",
+   "TXT"
+  ],
+  "rank": 200,
+  "uid": "B622"
+ },
+ {
+  "asset": "IWM+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 201
+  },
+  "pair": [
+   "IWM",
+   "QQQ"
+  ],
+  "rank": 201,
+  "uid": "B623"
+ },
+ {
+  "asset": "KLAC+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 202
+  },
+  "pair": [
+   "KLAC",
+   "QQQ"
+  ],
+  "rank": 202,
+  "uid": "B624"
+ },
+ {
+  "asset": "GT+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 203
+  },
+  "pair": [
+   "GT",
+   "QQQ"
+  ],
+  "rank": 203,
+  "uid": "B625"
+ },
+ {
+  "asset": "QQQ+RF",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 204
+  },
+  "pair": [
+   "QQQ",
+   "RF"
+  ],
+  "rank": 204,
+  "uid": "B626"
+ },
+ {
+  "asset": "QQQ+WMT",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 205
+  },
+  "pair": [
+   "QQQ",
+   "WMT"
+  ],
+  "rank": 205,
+  "uid": "B627"
+ },
+ {
+  "asset": "QQQ+XEL",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 206
+  },
+  "pair": [
+   "QQQ",
+   "XEL"
+  ],
+  "rank": 206,
+  "uid": "B628"
+ },
+ {
+  "asset": "QQQ+UNM",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 207
+  },
+  "pair": [
+   "QQQ",
+   "UNM"
+  ],
+  "rank": 207,
+  "uid": "B629"
+ },
+ {
+  "asset": "QQQ+T",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 208
+  },
+  "pair": [
+   "QQQ",
+   "T"
+  ],
+  "rank": 208,
+  "uid": "B630"
+ },
+ {
+  "asset": "MCD+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 209
+  },
+  "pair": [
+   "MCD",
+   "QQQ"
+  ],
+  "rank": 209,
+  "uid": "B631"
+ },
+ {
+  "asset": "EIX+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 210
+  },
+  "pair": [
+   "EIX",
+   "QQQ"
+  ],
+  "rank": 210,
+  "uid": "B632"
+ },
+ {
+  "asset": "GEN+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 212
+  },
+  "pair": [
+   "GEN",
+   "QQQ"
+  ],
+  "rank": 212,
+  "uid": "B633"
+ },
+ {
+  "asset": "QQQ+XLB",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 213
+  },
+  "pair": [
+   "QQQ",
+   "XLB"
+  ],
+  "rank": 213,
+  "uid": "B634"
+ },
+ {
+  "asset": "DUK+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 214
+  },
+  "pair": [
+   "DUK",
+   "QQQ"
+  ],
+  "rank": 214,
+  "uid": "B635"
+ },
+ {
+  "asset": "FLS+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 215
+  },
+  "pair": [
+   "FLS",
+   "QQQ"
+  ],
+  "rank": 215,
+  "uid": "B636"
+ },
+ {
+  "asset": "MCHP+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 216
+  },
+  "pair": [
+   "MCHP",
+   "QQQ"
+  ],
+  "rank": 216,
+  "uid": "B637"
+ },
+ {
+  "asset": "PVH+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 217
+  },
+  "pair": [
+   "PVH",
+   "QQQ"
+  ],
+  "rank": 217,
+  "uid": "B638"
+ },
+ {
+  "asset": "KEY+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 218
+  },
+  "pair": [
+   "KEY",
+   "QQQ"
+  ],
+  "rank": 218,
+  "uid": "B639"
+ },
+ {
+  "asset": "QQQ+XOM",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 219
+  },
+  "pair": [
+   "QQQ",
+   "XOM"
+  ],
+  "rank": 219,
+  "uid": "B640"
+ },
+ {
+  "asset": "IGV+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 220
+  },
+  "pair": [
+   "IGV",
+   "QQQ"
+  ],
+  "rank": 220,
+  "uid": "B641"
+ },
+ {
+  "asset": "QQQ+VZ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 221
+  },
+  "pair": [
+   "QQQ",
+   "VZ"
+  ],
+  "rank": 221,
+  "uid": "B642"
+ },
+ {
+  "asset": "IWF+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 222
+  },
+  "pair": [
+   "IWF",
+   "QQQ"
+  ],
+  "rank": 222,
+  "uid": "B643"
+ },
+ {
+  "asset": "QQQ+ZION",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 223
+  },
+  "pair": [
+   "QQQ",
+   "ZION"
+  ],
+  "rank": 223,
+  "uid": "B644"
+ },
+ {
+  "asset": "EMR+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 224
+  },
+  "pair": [
+   "EMR",
+   "QQQ"
+  ],
+  "rank": 224,
+  "uid": "B645"
+ },
+ {
+  "asset": "HOG+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 225
+  },
+  "pair": [
+   "HOG",
+   "QQQ"
+  ],
+  "rank": 225,
+  "uid": "B646"
+ },
+ {
+  "asset": "QQQ+THC",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 226
+  },
+  "pair": [
+   "QQQ",
+   "THC"
+  ],
+  "rank": 226,
+  "uid": "B647"
+ },
+ {
+  "asset": "PCG+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 227
+  },
+  "pair": [
+   "PCG",
+   "QQQ"
+  ],
+  "rank": 227,
+  "uid": "B648"
+ },
+ {
+  "asset": "DOV+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 228
+  },
+  "pair": [
+   "DOV",
+   "QQQ"
+  ],
+  "rank": 228,
+  "uid": "B649"
+ },
+ {
+  "asset": "LRCX+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 229
+  },
+  "pair": [
+   "LRCX",
+   "QQQ"
+  ],
+  "rank": 229,
+  "uid": "B650"
+ },
+ {
+  "asset": "QQQ+R",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 230
+  },
+  "pair": [
+   "QQQ",
+   "R"
+  ],
+  "rank": 230,
+  "uid": "B651"
+ },
+ {
+  "asset": "EQT+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 231
+  },
+  "pair": [
+   "EQT",
+   "QQQ"
+  ],
+  "rank": 231,
+  "uid": "B652"
+ },
+ {
+  "asset": "COP+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 232
+  },
+  "pair": [
+   "COP",
+   "QQQ"
+  ],
+  "rank": 232,
+  "uid": "B653"
+ },
+ {
+  "asset": "QQQ+URBN",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 233
+  },
+  "pair": [
+   "QQQ",
+   "URBN"
+  ],
+  "rank": 233,
+  "uid": "B654"
+ },
+ {
+  "asset": "CVX+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 234
+  },
+  "pair": [
+   "CVX",
+   "QQQ"
+  ],
+  "rank": 234,
+  "uid": "B655"
+ },
+ {
+  "asset": "L+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 235
+  },
+  "pair": [
+   "L",
+   "QQQ"
+  ],
+  "rank": 235,
+  "uid": "B656"
+ },
+ {
+  "asset": "CMI+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 236
+  },
+  "pair": [
+   "CMI",
+   "QQQ"
+  ],
+  "rank": 236,
+  "uid": "B657"
+ },
+ {
+  "asset": "EFA+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 237
+  },
+  "pair": [
+   "EFA",
+   "QQQ"
+  ],
+  "rank": 237,
+  "uid": "B658"
+ },
+ {
+  "asset": "DE+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 238
+  },
+  "pair": [
+   "DE",
+   "QQQ"
+  ],
+  "rank": 238,
+  "uid": "B659"
+ },
+ {
+  "asset": "QQQ+TXN",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 239
+  },
+  "pair": [
+   "QQQ",
+   "TXN"
+  ],
+  "rank": 239,
+  "uid": "B660"
+ },
+ {
+  "asset": "PBI+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 240
+  },
+  "pair": [
+   "PBI",
+   "QQQ"
+  ],
+  "rank": 240,
+  "uid": "B661"
+ },
+ {
+  "asset": "OXY+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 241
+  },
+  "pair": [
+   "OXY",
+   "QQQ"
+  ],
+  "rank": 241,
+  "uid": "B662"
+ },
+ {
+  "asset": "HP+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 242
+  },
+  "pair": [
+   "HP",
+   "QQQ"
+  ],
+  "rank": 242,
+  "uid": "B663"
+ },
+ {
+  "asset": "NUE+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 243
+  },
+  "pair": [
+   "NUE",
+   "QQQ"
+  ],
+  "rank": 243,
+  "uid": "B664"
+ },
+ {
+  "asset": "F+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 244
+  },
+  "pair": [
+   "F",
+   "QQQ"
+  ],
+  "rank": 244,
+  "uid": "B665"
+ },
+ {
+  "asset": "IP+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 245
+  },
+  "pair": [
+   "IP",
+   "QQQ"
+  ],
+  "rank": 245,
+  "uid": "B666"
+ },
+ {
+  "asset": "QQQ+XLE",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 246
+  },
+  "pair": [
+   "QQQ",
+   "XLE"
+  ],
+  "rank": 246,
+  "uid": "B667"
+ },
+ {
+  "asset": "FMC+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 247
+  },
+  "pair": [
+   "FMC",
+   "QQQ"
+  ],
+  "rank": 247,
+  "uid": "B668"
+ },
+ {
+  "asset": "EXC+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 248
+  },
+  "pair": [
+   "EXC",
+   "QQQ"
+  ],
+  "rank": 248,
+  "uid": "B669"
+ },
+ {
+  "asset": "M+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 249
+  },
+  "pair": [
+   "M",
+   "QQQ"
+  ],
+  "rank": 249,
+  "uid": "B670"
+ },
+ {
+  "asset": "HST+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 250
+  },
+  "pair": [
+   "HST",
+   "QQQ"
+  ],
+  "rank": 250,
+  "uid": "B671"
+ },
+ {
+  "asset": "CAT+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 251
+  },
+  "pair": [
+   "CAT",
+   "QQQ"
+  ],
+  "rank": 251,
+  "uid": "B672"
+ },
+ {
+  "asset": "AMAT+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 252
+  },
+  "pair": [
+   "AMAT",
+   "QQQ"
+  ],
+  "rank": 252,
+  "uid": "B673"
+ },
+ {
+  "asset": "QQQ+SOXX",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 253
+  },
+  "pair": [
+   "QQQ",
+   "SOXX"
+  ],
+  "rank": 253,
+  "uid": "B674"
+ },
+ {
+  "asset": "J+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 254
+  },
+  "pair": [
+   "J",
+   "QQQ"
+  ],
+  "rank": 254,
+  "uid": "B675"
+ },
+ {
+  "asset": "ADI+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 255
+  },
+  "pair": [
+   "ADI",
+   "QQQ"
+  ],
+  "rank": 255,
+  "uid": "B676"
+ },
+ {
+  "asset": "QQQ+SLB",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 256
+  },
+  "pair": [
+   "QQQ",
+   "SLB"
+  ],
+  "rank": 256,
+  "uid": "B677"
+ },
+ {
+  "asset": "JCI+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 257
+  },
+  "pair": [
+   "JCI",
+   "QQQ"
+  ],
+  "rank": 257,
+  "uid": "B678"
+ },
+ {
+  "asset": "INTC+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 258
+  },
+  "pair": [
+   "INTC",
+   "QQQ"
+  ],
+  "rank": 258,
+  "uid": "B679"
+ },
+ {
+  "asset": "QQQ+XLK",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 259
+  },
+  "pair": [
+   "QQQ",
+   "XLK"
+  ],
+  "rank": 259,
+  "uid": "B680"
+ },
+ {
+  "asset": "ORCL+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 260
+  },
+  "pair": [
+   "ORCL",
+   "QQQ"
+  ],
+  "rank": 260,
+  "uid": "B681"
+ },
+ {
+  "asset": "LUMN+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 261
+  },
+  "pair": [
+   "LUMN",
+   "QQQ"
+  ],
+  "rank": 261,
+  "uid": "B682"
+ },
+ {
+  "asset": "C+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 262
+  },
+  "pair": [
+   "C",
+   "QQQ"
+  ],
+  "rank": 262,
+  "uid": "B683"
+ },
+ {
+  "asset": "OKE+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 263
+  },
+  "pair": [
+   "OKE",
+   "QQQ"
+  ],
+  "rank": 263,
+  "uid": "B684"
+ },
+ {
+  "asset": "QCOM+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 264
+  },
+  "pair": [
+   "QCOM",
+   "QQQ"
+  ],
+  "rank": 264,
+  "uid": "B685"
+ },
+ {
+  "asset": "CSCO+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 265
+  },
+  "pair": [
+   "CSCO",
+   "QQQ"
+  ],
+  "rank": 265,
+  "uid": "B686"
+ },
+ {
+  "asset": "JEF+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 266
+  },
+  "pair": [
+   "JEF",
+   "QQQ"
+  ],
+  "rank": 266,
+  "uid": "B687"
+ },
+ {
+  "asset": "MU+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 267
+  },
+  "pair": [
+   "MU",
+   "QQQ"
+  ],
+  "rank": 267,
+  "uid": "B688"
+ },
+ {
+  "asset": "IBM+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 268
+  },
+  "pair": [
+   "IBM",
+   "QQQ"
+  ],
+  "rank": 268,
+  "uid": "B689"
+ },
+ {
+  "asset": "HAL+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 269
+  },
+  "pair": [
+   "HAL",
+   "QQQ"
+  ],
+  "rank": 269,
+  "uid": "B690"
+ },
+ {
+  "asset": "EEM+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 270
+  },
+  "pair": [
+   "EEM",
+   "QQQ"
+  ],
+  "rank": 270,
+  "uid": "B691"
+ },
+ {
+  "asset": "QQQ+XRX",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 271
+  },
+  "pair": [
+   "QQQ",
+   "XRX"
+  ],
+  "rank": 271,
+  "uid": "B692"
+ },
+ {
+  "asset": "MSI+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 272
+  },
+  "pair": [
+   "MSI",
+   "QQQ"
+  ],
+  "rank": 272,
+  "uid": "B693"
+ },
+ {
+  "asset": "FOSL+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 273
+  },
+  "pair": [
+   "FOSL",
+   "QQQ"
+  ],
+  "rank": 273,
+  "uid": "B694"
+ },
+ {
+  "asset": "HPQ+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 274
+  },
+  "pair": [
+   "HPQ",
+   "QQQ"
+  ],
+  "rank": 274,
+  "uid": "B695"
+ },
+ {
+  "asset": "OI+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 275
+  },
+  "pair": [
+   "OI",
+   "QQQ"
+  ],
+  "rank": 275,
+  "uid": "B696"
+ },
+ {
+  "asset": "DVN+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 276
+  },
+  "pair": [
+   "DVN",
+   "QQQ"
+  ],
+  "rank": 276,
+  "uid": "B697"
+ },
+ {
+  "asset": "MUR+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 277
+  },
+  "pair": [
+   "MUR",
+   "QQQ"
+  ],
+  "rank": 277,
+  "uid": "B698"
+ },
+ {
+  "asset": "APA+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 278
+  },
+  "pair": [
+   "APA",
+   "QQQ"
+  ],
+  "rank": 278,
+  "uid": "B699"
+ },
+ {
+  "asset": "GLW+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 279
+  },
+  "pair": [
+   "GLW",
+   "QQQ"
+  ],
+  "rank": 279,
+  "uid": "B700"
+ },
+ {
+  "asset": "QQQ+RRC",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 280
+  },
+  "pair": [
+   "QQQ",
+   "RRC"
+  ],
+  "rank": 280,
+  "uid": "B701"
+ },
+ {
+  "asset": "MOS+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 281
+  },
+  "pair": [
+   "MOS",
+   "QQQ"
+  ],
+  "rank": 281,
+  "uid": "B702"
+ },
+ {
+  "asset": "NEM+QQQ",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 282
+  },
+  "pair": [
+   "NEM",
+   "QQQ"
+  ],
+  "rank": 282,
+  "uid": "B703"
+ },
+ {
+  "asset": "QQQ+RIG",
+  "chosenBy": [],
+  "family": "pair",
+  "groups": {
+   "control": 283
+  },
+  "pair": [
+   "QQQ",
+   "RIG"
+  ],
+  "rank": 283,
+  "uid": "B704"
+ }
+]
