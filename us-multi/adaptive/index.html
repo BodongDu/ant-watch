@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-Hans"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>低波动策略复验 · 美股研究室</title>
+<link rel="icon" href="../../nasdaq/mark.svg"><link rel="stylesheet" href="../screen.css"><link rel="stylesheet" href="lab.css">
+<script defer src="catalog.js"></script><script defer src="lab.js"></script>
+</head><body>
+<header><div class="wrap top"><a class="brand" href="../"><img src="../../nasdaq/mark.svg" width="33" height="33" alt="">美股研究室</a>
+<nav><a href="#intro">结论</a><a href="#desk">测试曲线</a><a href="#review">归因</a><a href="#list">全部结果</a><a href="#evidence">证据</a></nav>
+<div class="out"><a href="../long/">上一轮 ↗</a><a href="../../">盯盘 ↗</a></div></div></header>
+<main class="wrap" id="intro">
+<div class="intro"><div><h1>美股低波动策略复验</h1><p class="subtitle">训练 1996–2011　验证 2012–2015　测试 2016.01.04 – 2026.11.30</p></div><a id="swap" href="#list">搜索 1,014 个方案 ↓</a></div>
+<section id="banner"><div><b>0 / 2</b><span>预选主方案达标</span></div><div><h2>两套主方案均落后于 QQQ</h2><p>283 组固定对照中，礼来和苹果分别搭配 QQQ、黄金的两组通过七项。两组均在查看测试成绩后发现，仍需用新数据检验。</p></div><button id="jump">看对照结果 ↓</button></section>
+<section class="box lead"><div class="heading"><h2>事前选定的主方案</h2><span class="muted">点选方案查看明细</span></div><div class="scroll" id="chosen"></div><p class="fine">自适应主组合等分四类首选，季度主方案按训练与验证综合得分排第一。剔除待核股票后，自适应主组合的诊断年化为 6.81%，结论不变。所有收益均为测试期美元税前年化或累计收益，含单边 0.10% 交易成本。</p></section>
+<div class="caption" id="findings"><h2>测试后筛出的观察组合</h2><span>三等分 · 每季再平衡</span></div>
+<div id="cards"></div>
+<section class="split" id="desk">
+<div class="box"><div class="heading"><h2 id="activeName"></h2><div class="switch plotModes"><button class="active" data-mode="gain">累计收益</button><button data-mode="fall">回撤</button><button data-mode="rolling">三年超额</button></div></div>
+<div id="legend"></div><div id="plot" tabindex="0" aria-label="收益图。用左右方向键逐日查看，Home 和 End 到首尾。"><svg id="curve" width="100%" height="100%"></svg><div id="tooltip" hidden></div></div>
+<div class="chartNote"><span id="range"></span><button id="save">下载日净值 ↓</button></div><div id="metrics"></div>
+<p id="chartCaveat" class="fine"></p></div>
+<div class="box"><div class="heading"><h2>七项联合门槛</h2><span id="score"></span></div><div id="tests"></div><div class="fine">以未舍入值判定。三年胜率为 1,988 个重叠的 756 交易日窗口中，严格跑赢 QQQ 的比例。</div></div></section>
+<section class="box" id="risk"><div class="heading"><h2>组合怎么运行</h2><span class="pill" id="category"></span></div><p id="logic"></p><div id="hold"></div>
+<div id="diagnostics"></div><div class="footnote" id="note"></div>
+<h3>提高成本或延迟下单</h3><div id="scenarios" class="scroll"></div>
+<h3>逐年表现 · 2026 年截至 11 月 30 日</h3><div id="years" class="scroll"></div><p class="fine">剔除年度按剩余日历年收益连乘。持仓沿用原始路径，仅用于识别收益集中在哪一年。初次建仓不延迟。正超额表示同成本下跑赢 QQQ，差值以百分点计。</p></section>
+<section class="box" id="review"><div class="heading"><h2>优化改进了什么</h2><a href="comparison.csv" download>下载逐项对照 ↓</a></div>
+<div class="notes"><div><b>21 / 21</b><h3>同标的 ETF 年化提高</h3><p>比较上一轮同样的 21 只固定权益 ETF，年化中位数从 3.85% 升到 9.77%，回撤幅度中位数从 26.45% 扩大到 29.30%。仅 7 组回撤缩小。</p></div>
+<div><b>0 / 283</b><h3>用模型选搭档提高了年化收益</h3><p>固定第一只资产和黄金，将训练选出的搭档换成 QQQ，全部 283 组的年化都更高。训练选搭档有 229 组回撤更小。剔除待核后仍是 0 / 274 跑赢。</p></div>
+<div><b>282 / 283</b><h3>搭档集中在两只股票</h3><p>排除以 QQQ 自身为第一只资产的情况，模型 173 次选了 MNST，109 次选了 GILD。强制搭档不重复的一一匹配组中，142 组均未通过七项。</p></div></div>
+<div class="footnote">两组达标对照都将约三分之一资金放在一只股票上。礼来组合在 2022 年跌 1.91%，同期 QQQ 跌 32.58%。剔除该年，礼来组合累计落后 73.08 个百分点，苹果组合仍领先 12.28 个百分点。苹果也是<a href="https://www.invesco.com/content/dam/invesco/us/en/product-documents/etf/fact-sheet/qqqm-invesco-nasdaq-100-etf-fact-sheet.pdf">纳斯达克 100 成分股</a>，直接持股和指数持仓存在重叠。</div></section>
+<section class="box" id="list"><div class="heading"><h2>全部测试结果</h2><a download href="all.csv">导出结果 ↓</a></div>
+<div id="filters"><input id="search" aria-label="代码或编号" placeholder="输入代码或编号，如 SOXX"><select id="kind" aria-label="策略类别"><option value="">全部类别</option><option value="primary">两个主方案</option><option value="selected">训练选搭档</option><option value="matched">一一匹配</option><option value="control">固定 QQQ 对照</option><option value="pool">全池轮动</option><option value="theme">相关股票轮动</option><option value="etf">单只 ETF</option><option value="stock">单只股票</option></select>
+<select id="sort" aria-label="排序方式"><option value="screen">联合门槛优先</option><option value="pre">组内预选顺序</option><option value="return">年化从高到低</option><option value="risk">回撤从小到大</option></select><label><input type="checkbox" id="only">仅七项通过</label></div>
+<div id="results" class="scroll"></div><div id="pages"><span id="count"></span><button id="prev">上一页</button><button id="next">下一页</button></div><p class="fine">点击表格行可切换曲线。共 1 个自适应主组合、309 个自适应子策略和 704 个去重后的季度组合。季度组的三个类别存在交集。所有组别共享行情且策略高度相关。待核表示组合曾配置过有异常记录的股票。</p></section>
+<section class="box" id="evidence"><div class="heading"><h2>研究设计与可复验资料</h2><a href="../long/">对照 16 年训练版 ↗</a></div>
+<p>1995 年预热。训练 4,030 日，验证 1,006 日，测试 2,743 日。每次开发只使用截至 2015 年的输入，独立重跑得到相同名单。前轮已查看同一历史测试期，存在研究者偏差和大量比较产生的偶然命中。历史收益不保证未来表现，不构成投资建议。</p>
+<details><summary>查看训练范围、样本限制与执行假设</summary>
+<p>自适应方案在 39,780 组参数中选 1,920 组验证。低换手方案比较 40,186 对资产，3,664 对进入验证或对照。自适应各方向采用训练稳健分 40% 与验证分 60%，季度主方案采用训练分 40% 与验证分 60%。季度固定对照没有通过训练选股。两个研究均在本轮各自的测试前登记名单。</p>
+<p>沿用 2015 年底标普成分筛出的 263 只股票和 27 只 ETF。存续和历史成分选择会带来偏差。2005 年以前有 ETF 上市前代理及收盘成交假设。测试使用复权真实行情，信号在前一收盘确定，次日开盘执行，十万美元本金，分数份额，闲资零息，不借款、不做空。夏普比率扣除前一交易日的 13 周美债年化利率除以 252。</p>
+<p>CHD、DOC、GEN、XEL 有零成交量记录。DHR、FOSL、LUMN、PBI、PCG 曾有单日复权价格变化超过 60%。保留原始模拟，另标记涉及以上股票的方案。剔除股票的敏感性结果使用了后验信息。</p></details>
+<div class="links"><a href="https://github.com/BodongDu/ant-watch/commit/ab13df901e2cf4501938468b125e340e68e40cc6">自适应登记 ↗</a><a href="https://github.com/BodongDu/ant-watch/commit/e60106ecad64d425f552d4846ff28831ff2baec1">配对研究设计 ↗</a><a href="https://github.com/BodongDu/ant-watch/commit/84c96f334139463ba2aa4c277e1a8543fa32c5f4">配对登记 ↗</a><a href="etf.csv" download>新旧 ETF 对照 ↓</a><a href="research.zip" download>代码及结果 ↓</a><a href="executions.zip" download>成交明细 ↓</a><a href="featured.zip" download>重点组合账本 ↓</a></div><p class="fine">下载包不含原始行情。主组合的成交由四个子账户按初始各 25% 汇总。统计表内的收益率与回撤均以小数记录。</p></section>
+<footer><span>美股研究室 · 历史复验</span><a href="#intro">回到顶部 ↑</a></footer></main>
+<div id="notice" role="status" hidden></div></body></html>
