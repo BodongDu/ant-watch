@@ -1,0 +1,122 @@
+[
+ {
+  "grid": 1822,
+  "kind": "trend",
+  "limit": 0.6,
+  "look": 63,
+  "period": "W-FRI",
+  "stock": "lead",
+  "uid": "G01",
+  "vol": 16
+ },
+ {
+  "grid": 1378,
+  "kind": "scale",
+  "limit": 0.5,
+  "look": 63,
+  "period": "W-FRI",
+  "stock": "lead",
+  "uid": "G02",
+  "vol": 16
+ },
+ {
+  "grid": 1586,
+  "kind": "budget",
+  "limit": 0.4,
+  "look": 126,
+  "period": "W-FRI",
+  "stock": "lead",
+  "uid": "G03",
+  "vol": 16
+ },
+ {
+  "grid": 1282,
+  "kind": "trend",
+  "limit": 0.4,
+  "look": 126,
+  "period": "Q",
+  "stock": "tilt",
+  "uid": "G04",
+  "vol": 20
+ },
+ {
+  "grid": 700,
+  "kind": "scale",
+  "limit": 0.4,
+  "look": 63,
+  "period": "W-FRI",
+  "stock": "tilt",
+  "uid": "G05",
+  "vol": 16
+ },
+ {
+  "grid": 1346,
+  "kind": "fixed",
+  "limit": 0.5,
+  "look": 0,
+  "period": "Q",
+  "stock": "lead",
+  "uid": "G06",
+  "vol": 0
+ },
+ {
+  "grid": 468,
+  "kind": "trend",
+  "limit": 0.4,
+  "look": 63,
+  "period": "W-FRI",
+  "stock": "equal",
+  "uid": "G07",
+  "vol": 20
+ },
+ {
+  "grid": 680,
+  "kind": "fixed",
+  "limit": 0.5,
+  "look": 0,
+  "period": "Q",
+  "stock": "tilt",
+  "uid": "G08",
+  "vol": 0
+ },
+ {
+  "grid": 908,
+  "kind": "budget",
+  "limit": 0.3,
+  "look": 126,
+  "period": "W-FRI",
+  "stock": "tilt",
+  "uid": "G09",
+  "vol": 16
+ },
+ {
+  "grid": 34,
+  "kind": "scale",
+  "limit": 0.4,
+  "look": 63,
+  "period": "W-FRI",
+  "stock": "equal",
+  "uid": "G10",
+  "vol": 16
+ },
+ {
+  "grid": 242,
+  "kind": "budget",
+  "limit": 0.3,
+  "look": 126,
+  "period": "W-FRI",
+  "stock": "equal",
+  "uid": "G11",
+  "vol": 16
+ },
+ {
+  "grid": 14,
+  "kind": "fixed",
+  "limit": 0.5,
+  "look": 0,
+  "period": "Q",
+  "stock": "equal",
+  "uid": "G12",
+  "vol": 0
+ }
+]

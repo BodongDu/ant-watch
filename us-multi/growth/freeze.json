@@ -1,0 +1,279 @@
+{
+ "controls": [
+  {
+   "kind": "fixed",
+   "limit": 0.3333333333333333,
+   "look": 0,
+   "period": "Q",
+   "stock": "equal",
+   "uid": "C01",
+   "vol": 0
+  },
+  {
+   "kind": "fixed",
+   "limit": 0.5,
+   "look": 0,
+   "period": "Q",
+   "stock": "equal",
+   "uid": "C02",
+   "vol": 0
+  },
+  {
+   "kind": "fixed",
+   "limit": 0.6666666666666666,
+   "look": 0,
+   "period": "Q",
+   "stock": "equal",
+   "uid": "C03",
+   "vol": 0
+  },
+  {
+   "kind": "fixed",
+   "limit": 1.0,
+   "look": 0,
+   "period": "Q",
+   "stock": "equal",
+   "uid": "C04",
+   "vol": 0
+  },
+  {
+   "kind": "fixed",
+   "limit": 0.3333333333333333,
+   "look": 0,
+   "period": "Q",
+   "stock": "tilt",
+   "uid": "C05",
+   "vol": 0
+  },
+  {
+   "kind": "fixed",
+   "limit": 0.5,
+   "look": 0,
+   "period": "Q",
+   "stock": "tilt",
+   "uid": "C06",
+   "vol": 0
+  },
+  {
+   "kind": "fixed",
+   "limit": 0.6666666666666666,
+   "look": 0,
+   "period": "Q",
+   "stock": "tilt",
+   "uid": "C07",
+   "vol": 0
+  },
+  {
+   "kind": "fixed",
+   "limit": 1.0,
+   "look": 0,
+   "period": "Q",
+   "stock": "tilt",
+   "uid": "C08",
+   "vol": 0
+  },
+  {
+   "kind": "fixed",
+   "limit": 0.3333333333333333,
+   "look": 0,
+   "period": "Q",
+   "stock": "lead",
+   "uid": "C09",
+   "vol": 0
+  },
+  {
+   "kind": "fixed",
+   "limit": 0.5,
+   "look": 0,
+   "period": "Q",
+   "stock": "lead",
+   "uid": "C10",
+   "vol": 0
+  },
+  {
+   "kind": "fixed",
+   "limit": 0.6666666666666666,
+   "look": 0,
+   "period": "Q",
+   "stock": "lead",
+   "uid": "C11",
+   "vol": 0
+  },
+  {
+   "kind": "fixed",
+   "limit": 1.0,
+   "look": 0,
+   "period": "Q",
+   "stock": "lead",
+   "uid": "C12",
+   "vol": 0
+  }
+ ],
+ "design": "9bc6536aced5f2fdc81d404bc13d9fc4bbec7b16",
+ "files": {
+  "account.py": "0b5c3d8e8175da8239efefd3aa6322903cc49920ab980e2ab66fdaf13b580858",
+  "audit_exec.py": "c485a92417679c32dbab5e6c00c9db2ccb39e3a2322da60e9a268784d2c70cb9",
+  "design.md": "db7503acaa52325b04fabe75556af02c88980ffc0d40e02f791d2f65fb78ba56",
+  "dev/controls.json": "499ecd26c304b354bff82929a31075427cc6c57c4bd9419d42c2ffbc1255942c",
+  "dev/fit.csv": "80734cf1d758bc90eba3e4b3b40c4767406863a47c163f3829333d4e5e4f07fc",
+  "dev/nominees.json": "ac722516f4ad88fbf0d5f0268ab1ee8cdcbd0f251fe0d99b7ea63999971e4b24",
+  "dev/selection.json": "0007d24aea2fb5a35eb446e43b960ae7641954be957e0a40c05078896a3d9eea",
+  "dev/validation.csv": "19737e4e77e0327df4d3129e6d7dd55f6f5324b0fa57a192779b65d88f5b0726",
+  "input/closed.json": "a884b93a1e8b38e6f16ea71b3c60013a765617d405f01cdd3831b5a3501cacc0",
+  "input/early.csv": "c5fd9cc4187b71f51f7dce21d9ce75fb3c29c2b5d81a77d53c2913dabc9cd1d1",
+  "input/equity.npz": "81d33d2719202856d4fc83d3cf2f54dd29606664f354288f20c4ee61b11a1a7c",
+  "input/members.csv": "3d4875f06c0ced1593f823860b7c762c93280ab9208eb8180c5bc8517334248c",
+  "input/proxies.csv": "3630c80554089100f330d4d5a9df0484402120f0736230b7f371f2c5eb68c4a1",
+  "input/roster.json": "112253a83fa56c1bfa82cc993cff67f2757af740a1f3347978736bf507d0532b",
+  "input/sources.json": "77062302aa066f45b225eba39daa8a73ab78725c78bdde4b2cfd37fd769ba7bd",
+  "input/train.csv": "e2cb622008d4b0fdf819da65cf6cd6d23453496c9bc0d90a2a32770af9022fb8",
+  "input/validation.csv": "649b4210a2afb24b2ca1913bdb47baebb27fc238fbe5b52dc638fcc5680dd64d",
+  "isolated.py": "5feff9fd55918903a618c1fea86d3bbe3416a8c55b4d3a45cff5075d28413fa4",
+  "model.py": "39d11e384e7d85320533f4f27a9b420dbf78a425c279a9f99b724402b799dc98",
+  "reference.json": "3d0302cc9a32127f372e1e04799b03ee7240f69a37e13789e6f08b537926534c",
+  "register.py": "b06744d7571e65216158e9f58e45ff3780592648817e753c33c52dbb398fe45a",
+  "search.py": "03379204479a2e1baf2c3eccf98b4ca760b38f56bf971523ce026b3ae23e63d5",
+  "signals.py": "fbe4a097aed4108ed35416b11c9300fbd60639deedc41ab28dde5fa18acfb006",
+  "test_set.py": "ce6b24bccc6f358ef4ed48bf619b0f2cf1242d66e2f1b427cb2f8cc2bff22696",
+  "verify.py": "254416d1276768f884ac7f15dc264161f5a19a8b857e95478ebacf5570b95d41"
+ },
+ "nominees": [
+  {
+   "grid": 1822,
+   "kind": "trend",
+   "limit": 0.6,
+   "look": 63,
+   "period": "W-FRI",
+   "stock": "lead",
+   "uid": "G01",
+   "vol": 16
+  },
+  {
+   "grid": 1378,
+   "kind": "scale",
+   "limit": 0.5,
+   "look": 63,
+   "period": "W-FRI",
+   "stock": "lead",
+   "uid": "G02",
+   "vol": 16
+  },
+  {
+   "grid": 1586,
+   "kind": "budget",
+   "limit": 0.4,
+   "look": 126,
+   "period": "W-FRI",
+   "stock": "lead",
+   "uid": "G03",
+   "vol": 16
+  },
+  {
+   "grid": 1282,
+   "kind": "trend",
+   "limit": 0.4,
+   "look": 126,
+   "period": "Q",
+   "stock": "tilt",
+   "uid": "G04",
+   "vol": 20
+  },
+  {
+   "grid": 700,
+   "kind": "scale",
+   "limit": 0.4,
+   "look": 63,
+   "period": "W-FRI",
+   "stock": "tilt",
+   "uid": "G05",
+   "vol": 16
+  },
+  {
+   "grid": 1346,
+   "kind": "fixed",
+   "limit": 0.5,
+   "look": 0,
+   "period": "Q",
+   "stock": "lead",
+   "uid": "G06",
+   "vol": 0
+  },
+  {
+   "grid": 468,
+   "kind": "trend",
+   "limit": 0.4,
+   "look": 63,
+   "period": "W-FRI",
+   "stock": "equal",
+   "uid": "G07",
+   "vol": 20
+  },
+  {
+   "grid": 680,
+   "kind": "fixed",
+   "limit": 0.5,
+   "look": 0,
+   "period": "Q",
+   "stock": "tilt",
+   "uid": "G08",
+   "vol": 0
+  },
+  {
+   "grid": 908,
+   "kind": "budget",
+   "limit": 0.3,
+   "look": 126,
+   "period": "W-FRI",
+   "stock": "tilt",
+   "uid": "G09",
+   "vol": 16
+  },
+  {
+   "grid": 34,
+   "kind": "scale",
+   "limit": 0.4,
+   "look": 63,
+   "period": "W-FRI",
+   "stock": "equal",
+   "uid": "G10",
+   "vol": 16
+  },
+  {
+   "grid": 242,
+   "kind": "budget",
+   "limit": 0.3,
+   "look": 126,
+   "period": "W-FRI",
+   "stock": "equal",
+   "uid": "G11",
+   "vol": 16
+  },
+  {
+   "grid": 14,
+   "kind": "fixed",
+   "limit": 0.5,
+   "look": 0,
+   "period": "Q",
+   "stock": "equal",
+   "uid": "G12",
+   "vol": 0
+  }
+ ],
+ "primary": {
+  "grid": 1822,
+  "kind": "trend",
+  "limit": 0.6,
+  "look": 63,
+  "period": "W-FRI",
+  "stock": "lead",
+  "uid": "G01",
+  "vol": 16
+ },
+ "testETF": "a1db6b6766f14b5051f0030c54c38dfa0374fbecbc7ae8dd1755e1e6a550b5e3",
+ "testStocks": {
+  "AVGO": "09877ba51681323a3fb6a144fac735c9bedcb338de5fc06c54d044f30c3a8ea9",
+  "MCHP": "21fbab7389a1e15978bfa0d892a8b4ff5615d18e728bcac506c41008aa85a11f",
+  "NVDA": "00d4ea56fbb46031a3e8732e5cb44c4af3e6e186a74f252587ca2380b9976d36"
+ },
+ "utc": "2026-12-24T10:06:06.781750+00:00"
+}
