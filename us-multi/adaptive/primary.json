@@ -1,0 +1,12 @@
+{
+ "asset": "four",
+ "family": "main",
+ "parts": [
+  "R001",
+  "T001",
+  "E001",
+  "S001"
+ ],
+ "split": 0.25,
+ "uid": "P000"
+}

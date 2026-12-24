@@ -1,0 +1,4946 @@
+[
+ {
+  "asset": "stocks",
+  "config": {
+   "cap": 0.9,
+   "days": 63,
+   "picks": 3,
+   "reb": "Q",
+   "risk": 0.21,
+   "signal": "fast",
+   "style": "guard"
+  },
+  "family": "pool",
+  "index": 341,
+  "rank": 1,
+  "uid": "R001"
+ },
+ {
+  "asset": "all",
+  "config": {
+   "cap": 0.95,
+   "days": 126,
+   "picks": 2,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "skip",
+   "style": "budget"
+  },
+  "family": "pool",
+  "index": 30,
+  "rank": 2,
+  "uid": "R002"
+ },
+ {
+  "asset": "growth",
+  "config": {
+   "cap": 0.95,
+   "days": 63,
+   "picks": 2,
+   "reb": "Q",
+   "risk": 0.17,
+   "signal": "smooth",
+   "style": "budget"
+  },
+  "family": "pool",
+  "index": 690,
+  "rank": 3,
+  "uid": "R003"
+ },
+ {
+  "asset": "sector",
+  "config": {
+   "cap": 0.95,
+   "days": 126,
+   "picks": 2,
+   "reb": "Q",
+   "risk": 0.17,
+   "signal": "skip",
+   "style": "budget"
+  },
+  "family": "pool",
+  "index": 75,
+  "rank": 4,
+  "uid": "R004"
+ },
+ {
+  "asset": "IBB",
+  "config": {
+   "cap": 0.95,
+   "days": 63,
+   "picks": 4,
+   "reb": "M",
+   "risk": 0.19,
+   "signal": "skip",
+   "style": "budget"
+  },
+  "family": "theme",
+  "index": 110,
+  "rank": 1,
+  "uid": "T001"
+ },
+ {
+  "asset": "XLP",
+  "config": {
+   "cap": 0.85,
+   "days": 126,
+   "picks": 2,
+   "reb": "M",
+   "risk": 0.21,
+   "signal": "durable",
+   "style": "fixed"
+  },
+  "family": "theme",
+  "index": 854,
+  "rank": 2,
+  "uid": "T002"
+ },
+ {
+  "asset": "VNQ",
+  "config": {
+   "cap": 0.95,
+   "days": 21,
+   "picks": 4,
+   "reb": "Q",
+   "risk": 0.21,
+   "signal": "smooth",
+   "style": "budget"
+  },
+  "family": "theme",
+  "index": 685,
+  "rank": 3,
+  "uid": "T003"
+ },
+ {
+  "asset": "XLV",
+  "config": {
+   "cap": 0.85,
+   "days": 126,
+   "picks": 2,
+   "reb": "Q",
+   "risk": 0.19,
+   "signal": "skip",
+   "style": "fixed"
+  },
+  "family": "theme",
+  "index": 84,
+  "rank": 4,
+  "uid": "T004"
+ },
+ {
+  "asset": "XLY",
+  "config": {
+   "cap": 0.9,
+   "days": 63,
+   "picks": 2,
+   "reb": "M",
+   "risk": 0.21,
+   "signal": "skip",
+   "style": "guard"
+  },
+  "family": "theme",
+  "index": 26,
+  "rank": 5,
+  "uid": "T005"
+ },
+ {
+  "asset": "XLI",
+  "config": {
+   "cap": 0.95,
+   "days": 63,
+   "picks": 6,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "skip",
+   "style": "budget"
+  },
+  "family": "theme",
+  "index": 195,
+  "rank": 6,
+  "uid": "T006"
+ },
+ {
+  "asset": "XLB",
+  "config": {
+   "cap": 0.95,
+   "days": 63,
+   "picks": 2,
+   "reb": "Q",
+   "risk": 0.17,
+   "signal": "durable",
+   "style": "budget"
+  },
+  "family": "theme",
+  "index": 870,
+  "rank": 7,
+  "uid": "T007"
+ },
+ {
+  "asset": "IWD",
+  "config": {
+   "cap": 0.9,
+   "days": 21,
+   "picks": 6,
+   "reb": "Q",
+   "risk": 0.21,
+   "signal": "smooth",
+   "style": "guard"
+  },
+  "family": "theme",
+  "index": 776,
+  "rank": 8,
+  "uid": "T008"
+ },
+ {
+  "asset": "MDY",
+  "config": {
+   "cap": 0.95,
+   "days": 126,
+   "picks": 6,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "durable",
+   "style": "budget"
+  },
+  "family": "theme",
+  "index": 1020,
+  "rank": 9,
+  "uid": "T009"
+ },
+ {
+  "asset": "IGV",
+  "config": {
+   "cap": 0.85,
+   "days": 63,
+   "picks": 4,
+   "reb": "Q",
+   "risk": 0.17,
+   "signal": "durable",
+   "style": "fixed"
+  },
+  "family": "theme",
+  "index": 964,
+  "rank": 10,
+  "uid": "T010"
+ },
+ {
+  "asset": "IWF",
+  "config": {
+   "cap": 0.95,
+   "days": 126,
+   "picks": 6,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "durable",
+   "style": "budget"
+  },
+  "family": "theme",
+  "index": 1020,
+  "rank": 11,
+  "uid": "T011"
+ },
+ {
+  "asset": "EFA",
+  "config": {
+   "cap": 0.95,
+   "days": 126,
+   "picks": 6,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "skip",
+   "style": "budget"
+  },
+  "family": "theme",
+  "index": 210,
+  "rank": 12,
+  "uid": "T012"
+ },
+ {
+  "asset": "XLU",
+  "config": {
+   "cap": 0.95,
+   "days": 63,
+   "picks": 4,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "smooth",
+   "style": "budget"
+  },
+  "family": "theme",
+  "index": 645,
+  "rank": 13,
+  "uid": "T013"
+ },
+ {
+  "asset": "QQQ",
+  "config": {
+   "cap": 0.95,
+   "days": 63,
+   "picks": 6,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "skip",
+   "style": "budget"
+  },
+  "family": "theme",
+  "index": 195,
+  "rank": 14,
+  "uid": "T014"
+ },
+ {
+  "asset": "IWM",
+  "config": {
+   "cap": 0.95,
+   "days": 126,
+   "picks": 6,
+   "reb": "Q",
+   "risk": 0.17,
+   "signal": "smooth",
+   "style": "budget"
+  },
+  "family": "theme",
+  "index": 795,
+  "rank": 15,
+  "uid": "T015"
+ },
+ {
+  "asset": "XLF",
+  "config": {
+   "cap": 0.95,
+   "days": 63,
+   "picks": 4,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "smooth",
+   "style": "budget"
+  },
+  "family": "theme",
+  "index": 645,
+  "rank": 16,
+  "uid": "T016"
+ },
+ {
+  "asset": "EEM",
+  "config": {
+   "cap": 0.95,
+   "days": 126,
+   "picks": 6,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "durable",
+   "style": "budget"
+  },
+  "family": "theme",
+  "index": 1020,
+  "rank": 17,
+  "uid": "T017"
+ },
+ {
+  "asset": "SPY",
+  "config": {
+   "cap": 0.95,
+   "days": 126,
+   "picks": 4,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fast",
+   "style": "budget"
+  },
+  "family": "theme",
+  "index": 390,
+  "rank": 18,
+  "uid": "T018"
+ },
+ {
+  "asset": "SOXX",
+  "config": {
+   "cap": 0.95,
+   "days": 63,
+   "picks": 6,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "skip",
+   "style": "budget"
+  },
+  "family": "theme",
+  "index": 195,
+  "rank": 19,
+  "uid": "T019"
+ },
+ {
+  "asset": "XLK",
+  "config": {
+   "cap": 0.85,
+   "days": 63,
+   "picks": 2,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "smooth",
+   "style": "fixed"
+  },
+  "family": "theme",
+  "index": 559,
+  "rank": 20,
+  "uid": "T020"
+ },
+ {
+  "asset": "XLE",
+  "config": {
+   "cap": 0.9,
+   "days": 126,
+   "picks": 6,
+   "reb": "Q",
+   "risk": 0.17,
+   "signal": "durable",
+   "style": "guard"
+  },
+  "family": "theme",
+  "index": 1066,
+  "rank": 21,
+  "uid": "T021"
+ },
+ {
+  "asset": "IBB",
+  "config": {
+   "cap": 0.85,
+   "days": 63,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "fixed"
+  },
+  "family": "etf",
+  "index": 19,
+  "rank": 1,
+  "uid": "E001"
+ },
+ {
+  "asset": "XLV",
+  "config": {
+   "cap": 0.95,
+   "days": 126,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.21,
+   "signal": "fixed",
+   "style": "budget"
+  },
+  "family": "etf",
+  "index": 40,
+  "rank": 2,
+  "uid": "E002"
+ },
+ {
+  "asset": "XLY",
+  "config": {
+   "cap": 0.95,
+   "days": 21,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "budget"
+  },
+  "family": "etf",
+  "index": 0,
+  "rank": 3,
+  "uid": "E003"
+ },
+ {
+  "asset": "QQQ",
+  "config": {
+   "cap": 0.95,
+   "days": 63,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "budget"
+  },
+  "family": "etf",
+  "index": 15,
+  "rank": 4,
+  "uid": "E004"
+ },
+ {
+  "asset": "XLP",
+  "config": {
+   "cap": 0.95,
+   "days": 126,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "budget"
+  },
+  "family": "etf",
+  "index": 30,
+  "rank": 5,
+  "uid": "E005"
+ },
+ {
+  "asset": "MDY",
+  "config": {
+   "cap": 0.95,
+   "days": 21,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.21,
+   "signal": "fixed",
+   "style": "budget"
+  },
+  "family": "etf",
+  "index": 10,
+  "rank": 6,
+  "uid": "E006"
+ },
+ {
+  "asset": "VNQ",
+  "config": {
+   "cap": 0.95,
+   "days": 21,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "budget"
+  },
+  "family": "etf",
+  "index": 0,
+  "rank": 7,
+  "uid": "E007"
+ },
+ {
+  "asset": "IGV",
+  "config": {
+   "cap": 0.95,
+   "days": 63,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "budget"
+  },
+  "family": "etf",
+  "index": 15,
+  "rank": 8,
+  "uid": "E008"
+ },
+ {
+  "asset": "IWD",
+  "config": {
+   "cap": 0.9,
+   "days": 63,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "guard"
+  },
+  "family": "etf",
+  "index": 16,
+  "rank": 9,
+  "uid": "E009"
+ },
+ {
+  "asset": "SPY",
+  "config": {
+   "cap": 0.9,
+   "days": 21,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.19,
+   "signal": "fixed",
+   "style": "guard"
+  },
+  "family": "etf",
+  "index": 6,
+  "rank": 10,
+  "uid": "E010"
+ },
+ {
+  "asset": "XLF",
+  "config": {
+   "cap": 0.95,
+   "days": 63,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "budget"
+  },
+  "family": "etf",
+  "index": 15,
+  "rank": 11,
+  "uid": "E011"
+ },
+ {
+  "asset": "IWF",
+  "config": {
+   "cap": 0.95,
+   "days": 126,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "budget"
+  },
+  "family": "etf",
+  "index": 30,
+  "rank": 12,
+  "uid": "E012"
+ },
+ {
+  "asset": "XLI",
+  "config": {
+   "cap": 0.95,
+   "days": 63,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "budget"
+  },
+  "family": "etf",
+  "index": 15,
+  "rank": 13,
+  "uid": "E013"
+ },
+ {
+  "asset": "IWM",
+  "config": {
+   "cap": 0.9,
+   "days": 63,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "guard"
+  },
+  "family": "etf",
+  "index": 16,
+  "rank": 14,
+  "uid": "E014"
+ },
+ {
+  "asset": "XLK",
+  "config": {
+   "cap": 0.95,
+   "days": 126,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "budget"
+  },
+  "family": "etf",
+  "index": 30,
+  "rank": 15,
+  "uid": "E015"
+ },
+ {
+  "asset": "XLU",
+  "config": {
+   "cap": 0.95,
+   "days": 63,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "budget"
+  },
+  "family": "etf",
+  "index": 15,
+  "rank": 16,
+  "uid": "E016"
+ },
+ {
+  "asset": "SOXX",
+  "config": {
+   "cap": 0.95,
+   "days": 63,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "budget"
+  },
+  "family": "etf",
+  "index": 15,
+  "rank": 17,
+  "uid": "E017"
+ },
+ {
+  "asset": "XLB",
+  "config": {
+   "cap": 0.95,
+   "days": 126,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "budget"
+  },
+  "family": "etf",
+  "index": 30,
+  "rank": 18,
+  "uid": "E018"
+ },
+ {
+  "asset": "EFA",
+  "config": {
+   "cap": 0.9,
+   "days": 21,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.21,
+   "signal": "fixed",
+   "style": "guard"
+  },
+  "family": "etf",
+  "index": 11,
+  "rank": 19,
+  "uid": "E019"
+ },
+ {
+  "asset": "XLE",
+  "config": {
+   "cap": 0.9,
+   "days": 63,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "guard"
+  },
+  "family": "etf",
+  "index": 16,
+  "rank": 20,
+  "uid": "E020"
+ },
+ {
+  "asset": "EEM",
+  "config": {
+   "cap": 0.55,
+   "days": 63,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.21,
+   "signal": "fixed",
+   "style": "fixed"
+  },
+  "family": "etf",
+  "index": 27,
+  "rank": 21,
+  "uid": "E021"
+ },
+ {
+  "asset": "GILD",
+  "config": {
+   "cap": 0.85,
+   "days": 63,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.19,
+   "signal": "fixed",
+   "style": "fixed"
+  },
+  "family": "stock",
+  "index": 24,
+  "rank": 1,
+  "uid": "S001"
+ },
+ {
+  "asset": "STZ",
+  "config": {
+   "cap": 0.9,
+   "days": 126,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "guard"
+  },
+  "family": "stock",
+  "index": 31,
+  "rank": 2,
+  "uid": "S002"
+ },
+ {
+  "asset": "ORLY",
+  "config": {
+   "cap": 0.85,
+   "days": 63,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "fixed"
+  },
+  "family": "stock",
+  "index": 19,
+  "rank": 3,
+  "uid": "S003"
+ },
+ {
+  "asset": "LUV",
+  "config": {
+   "cap": 0.9,
+   "days": 63,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "guard"
+  },
+  "family": "stock",
+  "index": 16,
+  "rank": 4,
+  "uid": "S004"
+ },
+ {
+  "asset": "KR",
+  "config": {
+   "cap": 0.95,
+   "days": 126,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "budget"
+  },
+  "family": "stock",
+  "index": 30,
+  "rank": 5,
+  "uid": "S005"
+ },
+ {
+  "asset": "NOC",
+  "config": {
+   "cap": 0.95,
+   "days": 126,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "budget"
+  },
+  "family": "stock",
+  "index": 30,
+  "rank": 6,
+  "uid": "S006"
+ },
+ {
+  "asset": "MNST",
+  "config": {
+   "cap": 0.85,
+   "days": 21,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.21,
+   "signal": "fixed",
+   "style": "fixed"
+  },
+  "family": "stock",
+  "index": 14,
+  "rank": 7,
+  "uid": "S007"
+ },
+ {
+  "asset": "FISV",
+  "config": {
+   "cap": 0.95,
+   "days": 63,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "budget"
+  },
+  "family": "stock",
+  "index": 15,
+  "rank": 8,
+  "uid": "S008"
+ },
+ {
+  "asset": "HD",
+  "config": {
+   "cap": 0.95,
+   "days": 126,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "budget"
+  },
+  "family": "stock",
+  "index": 30,
+  "rank": 9,
+  "uid": "S009"
+ },
+ {
+  "asset": "LMT",
+  "config": {
+   "cap": 0.95,
+   "days": 21,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "budget"
+  },
+  "family": "stock",
+  "index": 0,
+  "rank": 10,
+  "uid": "S010"
+ },
+ {
+  "asset": "CVS",
+  "config": {
+   "cap": 0.95,
+   "days": 63,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "budget"
+  },
+  "family": "stock",
+  "index": 15,
+  "rank": 11,
+  "uid": "S011"
+ },
+ {
+  "asset": "HRL",
+  "config": {
+   "cap": 0.9,
+   "days": 21,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "guard"
+  },
+  "family": "stock",
+  "index": 1,
+  "rank": 12,
+  "uid": "S012"
+ },
+ {
+  "asset": "EFX",
+  "config": {
+   "cap": 0.95,
+   "days": 63,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "budget"
+  },
+  "family": "stock",
+  "index": 15,
+  "rank": 13,
+  "uid": "S013"
+ },
+ {
+  "asset": "CI",
+  "config": {
+   "cap": 0.95,
+   "days": 63,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "budget"
+  },
+  "family": "stock",
+  "index": 15,
+  "rank": 14,
+  "uid": "S014"
+ },
+ {
+  "asset": "SNA",
+  "config": {
+   "cap": 0.9,
+   "days": 126,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "guard"
+  },
+  "family": "stock",
+  "index": 31,
+  "rank": 15,
+  "uid": "S015"
+ },
+ {
+  "asset": "COST",
+  "config": {
+   "cap": 0.95,
+   "days": 63,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.19,
+   "signal": "fixed",
+   "style": "budget"
+  },
+  "family": "stock",
+  "index": 20,
+  "rank": 16,
+  "uid": "S016"
+ },
+ {
+  "asset": "CHD",
+  "config": {
+   "cap": 0.95,
+   "days": 63,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "budget"
+  },
+  "family": "stock",
+  "index": 15,
+  "rank": 17,
+  "uid": "S017"
+ },
+ {
+  "asset": "ESS",
+  "config": {
+   "cap": 0.95,
+   "days": 63,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.19,
+   "signal": "fixed",
+   "style": "budget"
+  },
+  "family": "stock",
+  "index": 20,
+  "rank": 18,
+  "uid": "S018"
+ },
+ {
+  "asset": "DIS",
+  "config": {
+   "cap": 0.9,
+   "days": 126,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "guard"
+  },
+  "family": "stock",
+  "index": 31,
+  "rank": 19,
+  "uid": "S019"
+ },
+ {
+  "asset": "BDX",
+  "config": {
+   "cap": 0.95,
+   "days": 126,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "budget"
+  },
+  "family": "stock",
+  "index": 30,
+  "rank": 20,
+  "uid": "S020"
+ },
+ {
+  "asset": "PSA",
+  "config": {
+   "cap": 0.95,
+   "days": 126,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "budget"
+  },
+  "family": "stock",
+  "index": 30,
+  "rank": 21,
+  "uid": "S021"
+ },
+ {
+  "asset": "MO",
+  "config": {
+   "cap": 0.95,
+   "days": 21,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "budget"
+  },
+  "family": "stock",
+  "index": 0,
+  "rank": 22,
+  "uid": "S022"
+ },
+ {
+  "asset": "LOW",
+  "config": {
+   "cap": 0.85,
+   "days": 126,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "fixed"
+  },
+  "family": "stock",
+  "index": 34,
+  "rank": 23,
+  "uid": "S023"
+ },
+ {
+  "asset": "SHW",
+  "config": {
+   "cap": 0.9,
+   "days": 126,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "guard"
+  },
+  "family": "stock",
+  "index": 31,
+  "rank": 24,
+  "uid": "S024"
+ },
+ {
+  "asset": "CTAS",
+  "config": {
+   "cap": 0.95,
+   "days": 21,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "budget"
+  },
+  "family": "stock",
+  "index": 0,
+  "rank": 25,
+  "uid": "S025"
+ },
+ {
+  "asset": "CLX",
+  "config": {
+   "cap": 0.95,
+   "days": 126,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "budget"
+  },
+  "family": "stock",
+  "index": 30,
+  "rank": 26,
+  "uid": "S026"
+ },
+ {
+  "asset": "ADBE",
+  "config": {
+   "cap": 0.85,
+   "days": 21,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "fixed"
+  },
+  "family": "stock",
+  "index": 4,
+  "rank": 27,
+  "uid": "S027"
+ },
+ {
+  "asset": "SWKS",
+  "config": {
+   "cap": 0.85,
+   "days": 126,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "fixed"
+  },
+  "family": "stock",
+  "index": 34,
+  "rank": 28,
+  "uid": "S028"
+ },
+ {
+  "asset": "BIIB",
+  "config": {
+   "cap": 0.85,
+   "days": 126,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "fixed"
+  },
+  "family": "stock",
+  "index": 34,
+  "rank": 29,
+  "uid": "S029"
+ },
+ {
+  "asset": "TJX",
+  "config": {
+   "cap": 0.85,
+   "days": 21,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.19,
+   "signal": "fixed",
+   "style": "fixed"
+  },
+  "family": "stock",
+  "index": 9,
+  "rank": 30,
+  "uid": "S030"
+ },
+ {
+  "asset": "VLO",
+  "config": {
+   "cap": 0.85,
+   "days": 63,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "fixed"
+  },
+  "family": "stock",
+  "index": 19,
+  "rank": 31,
+  "uid": "S031"
+ },
+ {
+  "asset": "MCK",
+  "config": {
+   "cap": 0.95,
+   "days": 126,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "budget"
+  },
+  "family": "stock",
+  "index": 30,
+  "rank": 32,
+  "uid": "S032"
+ },
+ {
+  "asset": "SPG",
+  "config": {
+   "cap": 0.95,
+   "days": 63,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "budget"
+  },
+  "family": "stock",
+  "index": 15,
+  "rank": 33,
+  "uid": "S033"
+ },
+ {
+  "asset": "AZO",
+  "config": {
+   "cap": 0.85,
+   "days": 21,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "fixed"
+  },
+  "family": "stock",
+  "index": 4,
+  "rank": 34,
+  "uid": "S034"
+ },
+ {
+  "asset": "SBUX",
+  "config": {
+   "cap": 0.95,
+   "days": 63,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "budget"
+  },
+  "family": "stock",
+  "index": 15,
+  "rank": 35,
+  "uid": "S035"
+ },
+ {
+  "asset": "BBWI",
+  "config": {
+   "cap": 0.85,
+   "days": 63,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "fixed"
+  },
+  "family": "stock",
+  "index": 19,
+  "rank": 36,
+  "uid": "S036"
+ },
+ {
+  "asset": "NKE",
+  "config": {
+   "cap": 0.85,
+   "days": 126,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "fixed"
+  },
+  "family": "stock",
+  "index": 34,
+  "rank": 37,
+  "uid": "S037"
+ },
+ {
+  "asset": "RCL",
+  "config": {
+   "cap": 0.85,
+   "days": 63,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "fixed"
+  },
+  "family": "stock",
+  "index": 19,
+  "rank": 38,
+  "uid": "S038"
+ },
+ {
+  "asset": "AMGN",
+  "config": {
+   "cap": 0.9,
+   "days": 63,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.19,
+   "signal": "fixed",
+   "style": "guard"
+  },
+  "family": "stock",
+  "index": 21,
+  "rank": 39,
+  "uid": "S039"
+ },
+ {
+  "asset": "ECL",
+  "config": {
+   "cap": 0.95,
+   "days": 126,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "budget"
+  },
+  "family": "stock",
+  "index": 30,
+  "rank": 40,
+  "uid": "S040"
+ },
+ {
+  "asset": "GD",
+  "config": {
+   "cap": 0.95,
+   "days": 126,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "budget"
+  },
+  "family": "stock",
+  "index": 30,
+  "rank": 41,
+  "uid": "S041"
+ },
+ {
+  "asset": "UHS",
+  "config": {
+   "cap": 0.85,
+   "days": 126,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "fixed"
+  },
+  "family": "stock",
+  "index": 34,
+  "rank": 42,
+  "uid": "S042"
+ },
+ {
+  "asset": "WFC",
+  "config": {
+   "cap": 0.95,
+   "days": 126,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "budget"
+  },
+  "family": "stock",
+  "index": 30,
+  "rank": 43,
+  "uid": "S043"
+ },
+ {
+  "asset": "CMCSA",
+  "config": {
+   "cap": 0.9,
+   "days": 21,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "guard"
+  },
+  "family": "stock",
+  "index": 1,
+  "rank": 44,
+  "uid": "S044"
+ },
+ {
+  "asset": "NWL",
+  "config": {
+   "cap": 0.95,
+   "days": 126,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "budget"
+  },
+  "family": "stock",
+  "index": 30,
+  "rank": 45,
+  "uid": "S045"
+ },
+ {
+  "asset": "TAP",
+  "config": {
+   "cap": 0.85,
+   "days": 126,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "fixed"
+  },
+  "family": "stock",
+  "index": 34,
+  "rank": 46,
+  "uid": "S046"
+ },
+ {
+  "asset": "SCHW",
+  "config": {
+   "cap": 0.9,
+   "days": 126,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.19,
+   "signal": "fixed",
+   "style": "guard"
+  },
+  "family": "stock",
+  "index": 36,
+  "rank": 47,
+  "uid": "S047"
+ },
+ {
+  "asset": "APH",
+  "config": {
+   "cap": 0.9,
+   "days": 63,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.19,
+   "signal": "fixed",
+   "style": "guard"
+  },
+  "family": "stock",
+  "index": 21,
+  "rank": 48,
+  "uid": "S048"
+ },
+ {
+  "asset": "MCO",
+  "config": {
+   "cap": 0.9,
+   "days": 21,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "guard"
+  },
+  "family": "stock",
+  "index": 1,
+  "rank": 49,
+  "uid": "S049"
+ },
+ {
+  "asset": "ROP",
+  "config": {
+   "cap": 0.85,
+   "days": 126,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "fixed"
+  },
+  "family": "stock",
+  "index": 34,
+  "rank": 50,
+  "uid": "S050"
+ },
+ {
+  "asset": "BALL",
+  "config": {
+   "cap": 0.95,
+   "days": 63,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "budget"
+  },
+  "family": "stock",
+  "index": 15,
+  "rank": 51,
+  "uid": "S051"
+ },
+ {
+  "asset": "DHR",
+  "config": {
+   "cap": 0.95,
+   "days": 63,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "budget"
+  },
+  "family": "stock",
+  "index": 15,
+  "rank": 52,
+  "uid": "S052"
+ },
+ {
+  "asset": "BMY",
+  "config": {
+   "cap": 0.95,
+   "days": 63,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "budget"
+  },
+  "family": "stock",
+  "index": 15,
+  "rank": 53,
+  "uid": "S053"
+ },
+ {
+  "asset": "ROST",
+  "config": {
+   "cap": 0.9,
+   "days": 21,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.19,
+   "signal": "fixed",
+   "style": "guard"
+  },
+  "family": "stock",
+  "index": 6,
+  "rank": 54,
+  "uid": "S054"
+ },
+ {
+  "asset": "TMO",
+  "config": {
+   "cap": 0.85,
+   "days": 126,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "fixed"
+  },
+  "family": "stock",
+  "index": 34,
+  "rank": 55,
+  "uid": "S055"
+ },
+ {
+  "asset": "SYK",
+  "config": {
+   "cap": 0.95,
+   "days": 63,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "budget"
+  },
+  "family": "stock",
+  "index": 15,
+  "rank": 56,
+  "uid": "S056"
+ },
+ {
+  "asset": "ALL",
+  "config": {
+   "cap": 0.95,
+   "days": 63,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "budget"
+  },
+  "family": "stock",
+  "index": 15,
+  "rank": 57,
+  "uid": "S057"
+ },
+ {
+  "asset": "BF-B",
+  "config": {
+   "cap": 0.95,
+   "days": 21,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "budget"
+  },
+  "family": "stock",
+  "index": 0,
+  "rank": 58,
+  "uid": "S058"
+ },
+ {
+  "asset": "SIG",
+  "config": {
+   "cap": 0.95,
+   "days": 21,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "budget"
+  },
+  "family": "stock",
+  "index": 0,
+  "rank": 59,
+  "uid": "S059"
+ },
+ {
+  "asset": "O",
+  "config": {
+   "cap": 0.95,
+   "days": 63,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.21,
+   "signal": "fixed",
+   "style": "budget"
+  },
+  "family": "stock",
+  "index": 25,
+  "rank": 60,
+  "uid": "S060"
+ },
+ {
+  "asset": "NI",
+  "config": {
+   "cap": 0.95,
+   "days": 21,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "budget"
+  },
+  "family": "stock",
+  "index": 0,
+  "rank": 61,
+  "uid": "S061"
+ },
+ {
+  "asset": "CINF",
+  "config": {
+   "cap": 0.95,
+   "days": 126,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "budget"
+  },
+  "family": "stock",
+  "index": 30,
+  "rank": 62,
+  "uid": "S062"
+ },
+ {
+  "asset": "LHX",
+  "config": {
+   "cap": 0.85,
+   "days": 126,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "fixed"
+  },
+  "family": "stock",
+  "index": 34,
+  "rank": 63,
+  "uid": "S063"
+ },
+ {
+  "asset": "KMB",
+  "config": {
+   "cap": 0.95,
+   "days": 63,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "budget"
+  },
+  "family": "stock",
+  "index": 15,
+  "rank": 64,
+  "uid": "S064"
+ },
+ {
+  "asset": "PPG",
+  "config": {
+   "cap": 0.9,
+   "days": 126,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "guard"
+  },
+  "family": "stock",
+  "index": 31,
+  "rank": 65,
+  "uid": "S065"
+ },
+ {
+  "asset": "KIM",
+  "config": {
+   "cap": 0.95,
+   "days": 63,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "budget"
+  },
+  "family": "stock",
+  "index": 15,
+  "rank": 66,
+  "uid": "S066"
+ },
+ {
+  "asset": "TSCO",
+  "config": {
+   "cap": 0.85,
+   "days": 126,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "fixed"
+  },
+  "family": "stock",
+  "index": 34,
+  "rank": 67,
+  "uid": "S067"
+ },
+ {
+  "asset": "AAPL",
+  "config": {
+   "cap": 0.85,
+   "days": 126,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.19,
+   "signal": "fixed",
+   "style": "fixed"
+  },
+  "family": "stock",
+  "index": 39,
+  "rank": 68,
+  "uid": "S068"
+ },
+ {
+  "asset": "TRV",
+  "config": {
+   "cap": 0.95,
+   "days": 126,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "budget"
+  },
+  "family": "stock",
+  "index": 30,
+  "rank": 69,
+  "uid": "S069"
+ },
+ {
+  "asset": "MKC",
+  "config": {
+   "cap": 0.95,
+   "days": 63,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "budget"
+  },
+  "family": "stock",
+  "index": 15,
+  "rank": 70,
+  "uid": "S070"
+ },
+ {
+  "asset": "MHK",
+  "config": {
+   "cap": 0.85,
+   "days": 63,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "fixed"
+  },
+  "family": "stock",
+  "index": 19,
+  "rank": 71,
+  "uid": "S071"
+ },
+ {
+  "asset": "HAS",
+  "config": {
+   "cap": 0.85,
+   "days": 63,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "fixed"
+  },
+  "family": "stock",
+  "index": 19,
+  "rank": 72,
+  "uid": "S072"
+ },
+ {
+  "asset": "ADP",
+  "config": {
+   "cap": 0.95,
+   "days": 126,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "budget"
+  },
+  "family": "stock",
+  "index": 30,
+  "rank": 73,
+  "uid": "S073"
+ },
+ {
+  "asset": "MMM",
+  "config": {
+   "cap": 0.95,
+   "days": 63,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "budget"
+  },
+  "family": "stock",
+  "index": 15,
+  "rank": 74,
+  "uid": "S074"
+ },
+ {
+  "asset": "AIV",
+  "config": {
+   "cap": 0.95,
+   "days": 21,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.19,
+   "signal": "fixed",
+   "style": "budget"
+  },
+  "family": "stock",
+  "index": 5,
+  "rank": 75,
+  "uid": "S075"
+ },
+ {
+  "asset": "CB",
+  "config": {
+   "cap": 0.95,
+   "days": 126,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "budget"
+  },
+  "family": "stock",
+  "index": 30,
+  "rank": 76,
+  "uid": "S076"
+ },
+ {
+  "asset": "PAYX",
+  "config": {
+   "cap": 0.95,
+   "days": 63,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "budget"
+  },
+  "family": "stock",
+  "index": 15,
+  "rank": 77,
+  "uid": "S077"
+ },
+ {
+  "asset": "MSFT",
+  "config": {
+   "cap": 0.85,
+   "days": 126,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "fixed"
+  },
+  "family": "stock",
+  "index": 34,
+  "rank": 78,
+  "uid": "S078"
+ },
+ {
+  "asset": "UNH",
+  "config": {
+   "cap": 0.85,
+   "days": 63,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "fixed"
+  },
+  "family": "stock",
+  "index": 19,
+  "rank": 79,
+  "uid": "S079"
+ },
+ {
+  "asset": "USB",
+  "config": {
+   "cap": 0.95,
+   "days": 126,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "budget"
+  },
+  "family": "stock",
+  "index": 30,
+  "rank": 80,
+  "uid": "S080"
+ },
+ {
+  "asset": "VFC",
+  "config": {
+   "cap": 0.95,
+   "days": 126,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "budget"
+  },
+  "family": "stock",
+  "index": 30,
+  "rank": 81,
+  "uid": "S081"
+ },
+ {
+  "asset": "HON",
+  "config": {
+   "cap": 0.95,
+   "days": 63,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "budget"
+  },
+  "family": "stock",
+  "index": 15,
+  "rank": 82,
+  "uid": "S082"
+ },
+ {
+  "asset": "AME",
+  "config": {
+   "cap": 0.95,
+   "days": 21,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "budget"
+  },
+  "family": "stock",
+  "index": 0,
+  "rank": 83,
+  "uid": "S083"
+ },
+ {
+  "asset": "GL",
+  "config": {
+   "cap": 0.95,
+   "days": 63,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "budget"
+  },
+  "family": "stock",
+  "index": 15,
+  "rank": 84,
+  "uid": "S084"
+ },
+ {
+  "asset": "AON",
+  "config": {
+   "cap": 0.95,
+   "days": 63,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "budget"
+  },
+  "family": "stock",
+  "index": 15,
+  "rank": 85,
+  "uid": "S085"
+ },
+ {
+  "asset": "ABT",
+  "config": {
+   "cap": 0.85,
+   "days": 21,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.21,
+   "signal": "fixed",
+   "style": "fixed"
+  },
+  "family": "stock",
+  "index": 14,
+  "rank": 86,
+  "uid": "S086"
+ },
+ {
+  "asset": "MDT",
+  "config": {
+   "cap": 0.95,
+   "days": 63,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "budget"
+  },
+  "family": "stock",
+  "index": 15,
+  "rank": 87,
+  "uid": "S087"
+ },
+ {
+  "asset": "NEE",
+  "config": {
+   "cap": 0.95,
+   "days": 21,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "budget"
+  },
+  "family": "stock",
+  "index": 0,
+  "rank": 88,
+  "uid": "S088"
+ },
+ {
+  "asset": "LLY",
+  "config": {
+   "cap": 0.9,
+   "days": 63,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "guard"
+  },
+  "family": "stock",
+  "index": 16,
+  "rank": 89,
+  "uid": "S089"
+ },
+ {
+  "asset": "HRB",
+  "config": {
+   "cap": 0.85,
+   "days": 126,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "fixed"
+  },
+  "family": "stock",
+  "index": 34,
+  "rank": 90,
+  "uid": "S090"
+ },
+ {
+  "asset": "SPGI",
+  "config": {
+   "cap": 0.85,
+   "days": 21,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "fixed"
+  },
+  "family": "stock",
+  "index": 4,
+  "rank": 91,
+  "uid": "S091"
+ },
+ {
+  "asset": "VMC",
+  "config": {
+   "cap": 0.95,
+   "days": 126,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "budget"
+  },
+  "family": "stock",
+  "index": 30,
+  "rank": 92,
+  "uid": "S092"
+ },
+ {
+  "asset": "MAC",
+  "config": {
+   "cap": 0.95,
+   "days": 21,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "budget"
+  },
+  "family": "stock",
+  "index": 0,
+  "rank": 93,
+  "uid": "S093"
+ },
+ {
+  "asset": "GIS",
+  "config": {
+   "cap": 0.95,
+   "days": 126,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.19,
+   "signal": "fixed",
+   "style": "budget"
+  },
+  "family": "stock",
+  "index": 35,
+  "rank": 94,
+  "uid": "S094"
+ },
+ {
+  "asset": "AVY",
+  "config": {
+   "cap": 0.95,
+   "days": 63,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "budget"
+  },
+  "family": "stock",
+  "index": 15,
+  "rank": 95,
+  "uid": "S095"
+ },
+ {
+  "asset": "VNO",
+  "config": {
+   "cap": 0.95,
+   "days": 126,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "budget"
+  },
+  "family": "stock",
+  "index": 30,
+  "rank": 96,
+  "uid": "S096"
+ },
+ {
+  "asset": "JNJ",
+  "config": {
+   "cap": 0.95,
+   "days": 63,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "budget"
+  },
+  "family": "stock",
+  "index": 15,
+  "rank": 97,
+  "uid": "S097"
+ },
+ {
+  "asset": "CL",
+  "config": {
+   "cap": 0.95,
+   "days": 126,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.21,
+   "signal": "fixed",
+   "style": "budget"
+  },
+  "family": "stock",
+  "index": 40,
+  "rank": 98,
+  "uid": "S098"
+ },
+ {
+  "asset": "CAH",
+  "config": {
+   "cap": 0.9,
+   "days": 21,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.19,
+   "signal": "fixed",
+   "style": "guard"
+  },
+  "family": "stock",
+  "index": 6,
+  "rank": 99,
+  "uid": "S099"
+ },
+ {
+  "asset": "TGT",
+  "config": {
+   "cap": 0.95,
+   "days": 63,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.19,
+   "signal": "fixed",
+   "style": "budget"
+  },
+  "family": "stock",
+  "index": 20,
+  "rank": 100,
+  "uid": "S100"
+ },
+ {
+  "asset": "IFF",
+  "config": {
+   "cap": 0.95,
+   "days": 126,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "budget"
+  },
+  "family": "stock",
+  "index": 30,
+  "rank": 101,
+  "uid": "S101"
+ },
+ {
+  "asset": "PEP",
+  "config": {
+   "cap": 0.95,
+   "days": 21,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "budget"
+  },
+  "family": "stock",
+  "index": 0,
+  "rank": 102,
+  "uid": "S102"
+ },
+ {
+  "asset": "DTE",
+  "config": {
+   "cap": 0.95,
+   "days": 126,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.19,
+   "signal": "fixed",
+   "style": "budget"
+  },
+  "family": "stock",
+  "index": 35,
+  "rank": 103,
+  "uid": "S103"
+ },
+ {
+  "asset": "ITW",
+  "config": {
+   "cap": 0.95,
+   "days": 21,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "budget"
+  },
+  "family": "stock",
+  "index": 0,
+  "rank": 104,
+  "uid": "S104"
+ },
+ {
+  "asset": "TSN",
+  "config": {
+   "cap": 0.9,
+   "days": 63,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "guard"
+  },
+  "family": "stock",
+  "index": 16,
+  "rank": 105,
+  "uid": "S105"
+ },
+ {
+  "asset": "SYY",
+  "config": {
+   "cap": 0.95,
+   "days": 126,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "budget"
+  },
+  "family": "stock",
+  "index": 30,
+  "rank": 106,
+  "uid": "S106"
+ },
+ {
+  "asset": "HUM",
+  "config": {
+   "cap": 0.85,
+   "days": 126,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "fixed"
+  },
+  "family": "stock",
+  "index": 34,
+  "rank": 107,
+  "uid": "S107"
+ },
+ {
+  "asset": "WM",
+  "config": {
+   "cap": 0.95,
+   "days": 126,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "budget"
+  },
+  "family": "stock",
+  "index": 30,
+  "rank": 108,
+  "uid": "S108"
+ },
+ {
+  "asset": "D",
+  "config": {
+   "cap": 0.95,
+   "days": 63,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "budget"
+  },
+  "family": "stock",
+  "index": 15,
+  "rank": 109,
+  "uid": "S109"
+ },
+ {
+  "asset": "JBHT",
+  "config": {
+   "cap": 0.85,
+   "days": 21,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "fixed"
+  },
+  "family": "stock",
+  "index": 4,
+  "rank": 110,
+  "uid": "S110"
+ },
+ {
+  "asset": "JPM",
+  "config": {
+   "cap": 0.95,
+   "days": 126,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "budget"
+  },
+  "family": "stock",
+  "index": 30,
+  "rank": 111,
+  "uid": "S111"
+ },
+ {
+  "asset": "UNP",
+  "config": {
+   "cap": 0.9,
+   "days": 126,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.19,
+   "signal": "fixed",
+   "style": "guard"
+  },
+  "family": "stock",
+  "index": 36,
+  "rank": 112,
+  "uid": "S112"
+ },
+ {
+  "asset": "INTU",
+  "config": {
+   "cap": 0.85,
+   "days": 21,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "fixed"
+  },
+  "family": "stock",
+  "index": 4,
+  "rank": 113,
+  "uid": "S113"
+ },
+ {
+  "asset": "XRAY",
+  "config": {
+   "cap": 0.95,
+   "days": 63,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "budget"
+  },
+  "family": "stock",
+  "index": 15,
+  "rank": 114,
+  "uid": "S114"
+ },
+ {
+  "asset": "WELL",
+  "config": {
+   "cap": 0.95,
+   "days": 63,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "budget"
+  },
+  "family": "stock",
+  "index": 15,
+  "rank": 115,
+  "uid": "S115"
+ },
+ {
+  "asset": "PNC",
+  "config": {
+   "cap": 0.9,
+   "days": 63,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "guard"
+  },
+  "family": "stock",
+  "index": 16,
+  "rank": 116,
+  "uid": "S116"
+ },
+ {
+  "asset": "MTB",
+  "config": {
+   "cap": 0.85,
+   "days": 63,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "fixed"
+  },
+  "family": "stock",
+  "index": 19,
+  "rank": 117,
+  "uid": "S117"
+ },
+ {
+  "asset": "PGR",
+  "config": {
+   "cap": 0.95,
+   "days": 126,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "budget"
+  },
+  "family": "stock",
+  "index": 30,
+  "rank": 118,
+  "uid": "S118"
+ },
+ {
+  "asset": "EIX",
+  "config": {
+   "cap": 0.95,
+   "days": 63,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "budget"
+  },
+  "family": "stock",
+  "index": 15,
+  "rank": 119,
+  "uid": "S119"
+ },
+ {
+  "asset": "TXN",
+  "config": {
+   "cap": 0.9,
+   "days": 63,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "guard"
+  },
+  "family": "stock",
+  "index": 16,
+  "rank": 120,
+  "uid": "S120"
+ },
+ {
+  "asset": "WHR",
+  "config": {
+   "cap": 0.85,
+   "days": 63,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "fixed"
+  },
+  "family": "stock",
+  "index": 19,
+  "rank": 121,
+  "uid": "S121"
+ },
+ {
+  "asset": "MLM",
+  "config": {
+   "cap": 0.85,
+   "days": 126,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "fixed"
+  },
+  "family": "stock",
+  "index": 34,
+  "rank": 122,
+  "uid": "S122"
+ },
+ {
+  "asset": "HSY",
+  "config": {
+   "cap": 0.95,
+   "days": 126,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "budget"
+  },
+  "family": "stock",
+  "index": 30,
+  "rank": 123,
+  "uid": "S123"
+ },
+ {
+  "asset": "BA",
+  "config": {
+   "cap": 0.85,
+   "days": 63,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "fixed"
+  },
+  "family": "stock",
+  "index": 19,
+  "rank": 124,
+  "uid": "S124"
+ },
+ {
+  "asset": "NTRS",
+  "config": {
+   "cap": 0.95,
+   "days": 126,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "budget"
+  },
+  "family": "stock",
+  "index": 30,
+  "rank": 125,
+  "uid": "S125"
+ },
+ {
+  "asset": "OMC",
+  "config": {
+   "cap": 0.85,
+   "days": 21,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "fixed"
+  },
+  "family": "stock",
+  "index": 4,
+  "rank": 126,
+  "uid": "S126"
+ },
+ {
+  "asset": "GE",
+  "config": {
+   "cap": 0.95,
+   "days": 63,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "budget"
+  },
+  "family": "stock",
+  "index": 15,
+  "rank": 127,
+  "uid": "S127"
+ },
+ {
+  "asset": "SJM",
+  "config": {
+   "cap": 0.85,
+   "days": 126,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "fixed"
+  },
+  "family": "stock",
+  "index": 34,
+  "rank": 128,
+  "uid": "S128"
+ },
+ {
+  "asset": "RVTY",
+  "config": {
+   "cap": 0.85,
+   "days": 63,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "fixed"
+  },
+  "family": "stock",
+  "index": 19,
+  "rank": 129,
+  "uid": "S129"
+ },
+ {
+  "asset": "WEC",
+  "config": {
+   "cap": 0.95,
+   "days": 126,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "budget"
+  },
+  "family": "stock",
+  "index": 30,
+  "rank": 130,
+  "uid": "S130"
+ },
+ {
+  "asset": "APD",
+  "config": {
+   "cap": 0.9,
+   "days": 21,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.19,
+   "signal": "fixed",
+   "style": "guard"
+  },
+  "family": "stock",
+  "index": 6,
+  "rank": 131,
+  "uid": "S131"
+ },
+ {
+  "asset": "STT",
+  "config": {
+   "cap": 0.85,
+   "days": 63,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "fixed"
+  },
+  "family": "stock",
+  "index": 19,
+  "rank": 132,
+  "uid": "S132"
+ },
+ {
+  "asset": "HBAN",
+  "config": {
+   "cap": 0.9,
+   "days": 63,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "guard"
+  },
+  "family": "stock",
+  "index": 16,
+  "rank": 133,
+  "uid": "S133"
+ },
+ {
+  "asset": "COF",
+  "config": {
+   "cap": 0.95,
+   "days": 21,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "budget"
+  },
+  "family": "stock",
+  "index": 0,
+  "rank": 134,
+  "uid": "S134"
+ },
+ {
+  "asset": "BSX",
+  "config": {
+   "cap": 0.9,
+   "days": 21,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "guard"
+  },
+  "family": "stock",
+  "index": 1,
+  "rank": 135,
+  "uid": "S135"
+ },
+ {
+  "asset": "T",
+  "config": {
+   "cap": 0.95,
+   "days": 63,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "budget"
+  },
+  "family": "stock",
+  "index": 15,
+  "rank": 136,
+  "uid": "S136"
+ },
+ {
+  "asset": "CAG",
+  "config": {
+   "cap": 0.95,
+   "days": 126,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "budget"
+  },
+  "family": "stock",
+  "index": 30,
+  "rank": 137,
+  "uid": "S137"
+ },
+ {
+  "asset": "DHI",
+  "config": {
+   "cap": 0.9,
+   "days": 21,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "guard"
+  },
+  "family": "stock",
+  "index": 1,
+  "rank": 138,
+  "uid": "S138"
+ },
+ {
+  "asset": "PPL",
+  "config": {
+   "cap": 0.95,
+   "days": 63,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "budget"
+  },
+  "family": "stock",
+  "index": 15,
+  "rank": 139,
+  "uid": "S139"
+ },
+ {
+  "asset": "PFE",
+  "config": {
+   "cap": 0.9,
+   "days": 63,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.21,
+   "signal": "fixed",
+   "style": "guard"
+  },
+  "family": "stock",
+  "index": 26,
+  "rank": 140,
+  "uid": "S140"
+ },
+ {
+  "asset": "PRGO",
+  "config": {
+   "cap": 0.85,
+   "days": 126,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "fixed"
+  },
+  "family": "stock",
+  "index": 34,
+  "rank": 141,
+  "uid": "S141"
+ },
+ {
+  "asset": "TROW",
+  "config": {
+   "cap": 0.95,
+   "days": 126,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "budget"
+  },
+  "family": "stock",
+  "index": 30,
+  "rank": 142,
+  "uid": "S142"
+ },
+ {
+  "asset": "RHI",
+  "config": {
+   "cap": 0.9,
+   "days": 63,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "guard"
+  },
+  "family": "stock",
+  "index": 16,
+  "rank": 143,
+  "uid": "S143"
+ },
+ {
+  "asset": "MAS",
+  "config": {
+   "cap": 0.85,
+   "days": 63,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "fixed"
+  },
+  "family": "stock",
+  "index": 19,
+  "rank": 144,
+  "uid": "S144"
+ },
+ {
+  "asset": "GPC",
+  "config": {
+   "cap": 0.95,
+   "days": 126,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "budget"
+  },
+  "family": "stock",
+  "index": 30,
+  "rank": 145,
+  "uid": "S145"
+ },
+ {
+  "asset": "EXPD",
+  "config": {
+   "cap": 0.85,
+   "days": 21,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "fixed"
+  },
+  "family": "stock",
+  "index": 4,
+  "rank": 146,
+  "uid": "S146"
+ },
+ {
+  "asset": "PG",
+  "config": {
+   "cap": 0.95,
+   "days": 63,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "budget"
+  },
+  "family": "stock",
+  "index": 15,
+  "rank": 147,
+  "uid": "S147"
+ },
+ {
+  "asset": "ADI",
+  "config": {
+   "cap": 0.85,
+   "days": 126,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "fixed"
+  },
+  "family": "stock",
+  "index": 34,
+  "rank": 148,
+  "uid": "S148"
+ },
+ {
+  "asset": "FDX",
+  "config": {
+   "cap": 0.9,
+   "days": 21,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "guard"
+  },
+  "family": "stock",
+  "index": 1,
+  "rank": 149,
+  "uid": "S149"
+ },
+ {
+  "asset": "CPB",
+  "config": {
+   "cap": 0.9,
+   "days": 126,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "guard"
+  },
+  "family": "stock",
+  "index": 31,
+  "rank": 150,
+  "uid": "S150"
+ },
+ {
+  "asset": "ORCL",
+  "config": {
+   "cap": 0.85,
+   "days": 126,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "fixed"
+  },
+  "family": "stock",
+  "index": 34,
+  "rank": 151,
+  "uid": "S151"
+ },
+ {
+  "asset": "AEP",
+  "config": {
+   "cap": 0.95,
+   "days": 126,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "budget"
+  },
+  "family": "stock",
+  "index": 30,
+  "rank": 152,
+  "uid": "S152"
+ },
+ {
+  "asset": "TFC",
+  "config": {
+   "cap": 0.95,
+   "days": 63,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "budget"
+  },
+  "family": "stock",
+  "index": 15,
+  "rank": 153,
+  "uid": "S153"
+ },
+ {
+  "asset": "CCL",
+  "config": {
+   "cap": 0.85,
+   "days": 21,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "fixed"
+  },
+  "family": "stock",
+  "index": 4,
+  "rank": 154,
+  "uid": "S154"
+ },
+ {
+  "asset": "SO",
+  "config": {
+   "cap": 0.95,
+   "days": 126,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.19,
+   "signal": "fixed",
+   "style": "budget"
+  },
+  "family": "stock",
+  "index": 35,
+  "rank": 155,
+  "uid": "S155"
+ },
+ {
+  "asset": "MCHP",
+  "config": {
+   "cap": 0.9,
+   "days": 63,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "guard"
+  },
+  "family": "stock",
+  "index": 16,
+  "rank": 156,
+  "uid": "S156"
+ },
+ {
+  "asset": "PCAR",
+  "config": {
+   "cap": 0.85,
+   "days": 63,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "fixed"
+  },
+  "family": "stock",
+  "index": 19,
+  "rank": 157,
+  "uid": "S157"
+ },
+ {
+  "asset": "LNC",
+  "config": {
+   "cap": 0.85,
+   "days": 63,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "fixed"
+  },
+  "family": "stock",
+  "index": 19,
+  "rank": 158,
+  "uid": "S158"
+ },
+ {
+  "asset": "KLAC",
+  "config": {
+   "cap": 0.85,
+   "days": 126,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "fixed"
+  },
+  "family": "stock",
+  "index": 34,
+  "rank": 159,
+  "uid": "S159"
+ },
+ {
+  "asset": "WDC",
+  "config": {
+   "cap": 0.85,
+   "days": 126,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "fixed"
+  },
+  "family": "stock",
+  "index": 34,
+  "rank": 160,
+  "uid": "S160"
+ },
+ {
+  "asset": "AFL",
+  "config": {
+   "cap": 0.95,
+   "days": 63,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "budget"
+  },
+  "family": "stock",
+  "index": 15,
+  "rank": 161,
+  "uid": "S161"
+ },
+ {
+  "asset": "KEY",
+  "config": {
+   "cap": 0.9,
+   "days": 63,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "guard"
+  },
+  "family": "stock",
+  "index": 16,
+  "rank": 162,
+  "uid": "S162"
+ },
+ {
+  "asset": "INTC",
+  "config": {
+   "cap": 0.85,
+   "days": 126,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "fixed"
+  },
+  "family": "stock",
+  "index": 34,
+  "rank": 163,
+  "uid": "S163"
+ },
+ {
+  "asset": "RTX",
+  "config": {
+   "cap": 0.85,
+   "days": 126,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "fixed"
+  },
+  "family": "stock",
+  "index": 34,
+  "rank": 164,
+  "uid": "S164"
+ },
+ {
+  "asset": "AXP",
+  "config": {
+   "cap": 0.95,
+   "days": 126,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "budget"
+  },
+  "family": "stock",
+  "index": 30,
+  "rank": 165,
+  "uid": "S165"
+ },
+ {
+  "asset": "DUK",
+  "config": {
+   "cap": 0.95,
+   "days": 126,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "budget"
+  },
+  "family": "stock",
+  "index": 30,
+  "rank": 166,
+  "uid": "S166"
+ },
+ {
+  "asset": "WY",
+  "config": {
+   "cap": 0.95,
+   "days": 126,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "budget"
+  },
+  "family": "stock",
+  "index": 30,
+  "rank": 167,
+  "uid": "S167"
+ },
+ {
+  "asset": "PEG",
+  "config": {
+   "cap": 0.95,
+   "days": 63,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "budget"
+  },
+  "family": "stock",
+  "index": 15,
+  "rank": 168,
+  "uid": "S168"
+ },
+ {
+  "asset": "PNW",
+  "config": {
+   "cap": 0.95,
+   "days": 63,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "budget"
+  },
+  "family": "stock",
+  "index": 15,
+  "rank": 169,
+  "uid": "S169"
+ },
+ {
+  "asset": "LRCX",
+  "config": {
+   "cap": 0.85,
+   "days": 21,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "fixed"
+  },
+  "family": "stock",
+  "index": 4,
+  "rank": 170,
+  "uid": "S170"
+ },
+ {
+  "asset": "MCD",
+  "config": {
+   "cap": 0.95,
+   "days": 126,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "budget"
+  },
+  "family": "stock",
+  "index": 30,
+  "rank": 171,
+  "uid": "S171"
+ },
+ {
+  "asset": "CSCO",
+  "config": {
+   "cap": 0.9,
+   "days": 63,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "guard"
+  },
+  "family": "stock",
+  "index": 16,
+  "rank": 172,
+  "uid": "S172"
+ },
+ {
+  "asset": "ZION",
+  "config": {
+   "cap": 0.9,
+   "days": 21,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "guard"
+  },
+  "family": "stock",
+  "index": 1,
+  "rank": 173,
+  "uid": "S173"
+ },
+ {
+  "asset": "BAC",
+  "config": {
+   "cap": 0.85,
+   "days": 63,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "fixed"
+  },
+  "family": "stock",
+  "index": 19,
+  "rank": 174,
+  "uid": "S174"
+ },
+ {
+  "asset": "LEN",
+  "config": {
+   "cap": 0.85,
+   "days": 21,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "fixed"
+  },
+  "family": "stock",
+  "index": 4,
+  "rank": 175,
+  "uid": "S175"
+ },
+ {
+  "asset": "KO",
+  "config": {
+   "cap": 0.95,
+   "days": 126,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "budget"
+  },
+  "family": "stock",
+  "index": 30,
+  "rank": 176,
+  "uid": "S176"
+ },
+ {
+  "asset": "SWK",
+  "config": {
+   "cap": 0.95,
+   "days": 126,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "budget"
+  },
+  "family": "stock",
+  "index": 30,
+  "rank": 177,
+  "uid": "S177"
+ },
+ {
+  "asset": "ADSK",
+  "config": {
+   "cap": 0.85,
+   "days": 63,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "fixed"
+  },
+  "family": "stock",
+  "index": 19,
+  "rank": 178,
+  "uid": "S178"
+ },
+ {
+  "asset": "BAX",
+  "config": {
+   "cap": 0.95,
+   "days": 126,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "budget"
+  },
+  "family": "stock",
+  "index": 30,
+  "rank": 179,
+  "uid": "S179"
+ },
+ {
+  "asset": "AMAT",
+  "config": {
+   "cap": 0.9,
+   "days": 21,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "guard"
+  },
+  "family": "stock",
+  "index": 1,
+  "rank": 180,
+  "uid": "S180"
+ },
+ {
+  "asset": "PNR",
+  "config": {
+   "cap": 0.85,
+   "days": 63,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "fixed"
+  },
+  "family": "stock",
+  "index": 19,
+  "rank": 181,
+  "uid": "S181"
+ },
+ {
+  "asset": "ES",
+  "config": {
+   "cap": 0.85,
+   "days": 63,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "fixed"
+  },
+  "family": "stock",
+  "index": 19,
+  "rank": 182,
+  "uid": "S182"
+ },
+ {
+  "asset": "DOC",
+  "config": {
+   "cap": 0.95,
+   "days": 63,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "budget"
+  },
+  "family": "stock",
+  "index": 15,
+  "rank": 183,
+  "uid": "S183"
+ },
+ {
+  "asset": "VZ",
+  "config": {
+   "cap": 0.85,
+   "days": 63,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "fixed"
+  },
+  "family": "stock",
+  "index": 19,
+  "rank": 184,
+  "uid": "S184"
+ },
+ {
+  "asset": "ROK",
+  "config": {
+   "cap": 0.9,
+   "days": 63,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "guard"
+  },
+  "family": "stock",
+  "index": 16,
+  "rank": 185,
+  "uid": "S185"
+ },
+ {
+  "asset": "PCG",
+  "config": {
+   "cap": 0.85,
+   "days": 63,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "fixed"
+  },
+  "family": "stock",
+  "index": 19,
+  "rank": 186,
+  "uid": "S186"
+ },
+ {
+  "asset": "CMS",
+  "config": {
+   "cap": 0.95,
+   "days": 21,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "budget"
+  },
+  "family": "stock",
+  "index": 0,
+  "rank": 187,
+  "uid": "S187"
+ },
+ {
+  "asset": "XEL",
+  "config": {
+   "cap": 0.85,
+   "days": 21,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "fixed"
+  },
+  "family": "stock",
+  "index": 4,
+  "rank": 188,
+  "uid": "S188"
+ },
+ {
+  "asset": "GWW",
+  "config": {
+   "cap": 0.85,
+   "days": 63,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "fixed"
+  },
+  "family": "stock",
+  "index": 19,
+  "rank": 189,
+  "uid": "S189"
+ },
+ {
+  "asset": "MRK",
+  "config": {
+   "cap": 0.95,
+   "days": 126,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "budget"
+  },
+  "family": "stock",
+  "index": 30,
+  "rank": 190,
+  "uid": "S190"
+ },
+ {
+  "asset": "RF",
+  "config": {
+   "cap": 0.9,
+   "days": 126,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "guard"
+  },
+  "family": "stock",
+  "index": 31,
+  "rank": 191,
+  "uid": "S191"
+ },
+ {
+  "asset": "GEN",
+  "config": {
+   "cap": 0.95,
+   "days": 63,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "budget"
+  },
+  "family": "stock",
+  "index": 15,
+  "rank": 192,
+  "uid": "S192"
+ },
+ {
+  "asset": "GT",
+  "config": {
+   "cap": 0.85,
+   "days": 126,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "fixed"
+  },
+  "family": "stock",
+  "index": 34,
+  "rank": 193,
+  "uid": "S193"
+ },
+ {
+  "asset": "PH",
+  "config": {
+   "cap": 0.85,
+   "days": 126,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "fixed"
+  },
+  "family": "stock",
+  "index": 34,
+  "rank": 194,
+  "uid": "S194"
+ },
+ {
+  "asset": "MSI",
+  "config": {
+   "cap": 0.95,
+   "days": 63,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "budget"
+  },
+  "family": "stock",
+  "index": 15,
+  "rank": 195,
+  "uid": "S195"
+ },
+ {
+  "asset": "ED",
+  "config": {
+   "cap": 0.95,
+   "days": 126,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "budget"
+  },
+  "family": "stock",
+  "index": 30,
+  "rank": 196,
+  "uid": "S196"
+ },
+ {
+  "asset": "ADM",
+  "config": {
+   "cap": 0.9,
+   "days": 126,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "guard"
+  },
+  "family": "stock",
+  "index": 31,
+  "rank": 197,
+  "uid": "S197"
+ },
+ {
+  "asset": "UNM",
+  "config": {
+   "cap": 0.9,
+   "days": 126,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "guard"
+  },
+  "family": "stock",
+  "index": 31,
+  "rank": 198,
+  "uid": "S198"
+ },
+ {
+  "asset": "DOV",
+  "config": {
+   "cap": 0.9,
+   "days": 63,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "guard"
+  },
+  "family": "stock",
+  "index": 16,
+  "rank": 199,
+  "uid": "S199"
+ },
+ {
+  "asset": "C",
+  "config": {
+   "cap": 0.9,
+   "days": 63,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "guard"
+  },
+  "family": "stock",
+  "index": 16,
+  "rank": 200,
+  "uid": "S200"
+ },
+ {
+  "asset": "TXT",
+  "config": {
+   "cap": 0.9,
+   "days": 21,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "guard"
+  },
+  "family": "stock",
+  "index": 1,
+  "rank": 201,
+  "uid": "S201"
+ },
+ {
+  "asset": "PHM",
+  "config": {
+   "cap": 0.7,
+   "days": 21,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "fixed"
+  },
+  "family": "stock",
+  "index": 3,
+  "rank": 202,
+  "uid": "S202"
+ },
+ {
+  "asset": "MU",
+  "config": {
+   "cap": 0.9,
+   "days": 126,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "guard"
+  },
+  "family": "stock",
+  "index": 31,
+  "rank": 203,
+  "uid": "S203"
+ },
+ {
+  "asset": "CSX",
+  "config": {
+   "cap": 0.85,
+   "days": 126,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "fixed"
+  },
+  "family": "stock",
+  "index": 34,
+  "rank": 204,
+  "uid": "S204"
+ },
+ {
+  "asset": "WMT",
+  "config": {
+   "cap": 0.85,
+   "days": 63,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.21,
+   "signal": "fixed",
+   "style": "fixed"
+  },
+  "family": "stock",
+  "index": 29,
+  "rank": 205,
+  "uid": "S205"
+ },
+ {
+  "asset": "HP",
+  "config": {
+   "cap": 0.9,
+   "days": 63,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "guard"
+  },
+  "family": "stock",
+  "index": 16,
+  "rank": 206,
+  "uid": "S206"
+ },
+ {
+  "asset": "EMN",
+  "config": {
+   "cap": 0.85,
+   "days": 126,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "fixed"
+  },
+  "family": "stock",
+  "index": 34,
+  "rank": 207,
+  "uid": "S207"
+ },
+ {
+  "asset": "LH",
+  "config": {
+   "cap": 0.85,
+   "days": 63,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "fixed"
+  },
+  "family": "stock",
+  "index": 19,
+  "rank": 208,
+  "uid": "S208"
+ },
+ {
+  "asset": "DE",
+  "config": {
+   "cap": 0.95,
+   "days": 126,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "budget"
+  },
+  "family": "stock",
+  "index": 30,
+  "rank": 209,
+  "uid": "S209"
+ },
+ {
+  "asset": "XOM",
+  "config": {
+   "cap": 0.95,
+   "days": 126,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "budget"
+  },
+  "family": "stock",
+  "index": 30,
+  "rank": 210,
+  "uid": "S210"
+ },
+ {
+  "asset": "ETR",
+  "config": {
+   "cap": 0.95,
+   "days": 126,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "budget"
+  },
+  "family": "stock",
+  "index": 30,
+  "rank": 211,
+  "uid": "S211"
+ },
+ {
+  "asset": "PVH",
+  "config": {
+   "cap": 0.85,
+   "days": 21,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "fixed"
+  },
+  "family": "stock",
+  "index": 4,
+  "rank": 212,
+  "uid": "S212"
+ },
+ {
+  "asset": "QCOM",
+  "config": {
+   "cap": 0.55,
+   "days": 63,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.19,
+   "signal": "fixed",
+   "style": "fixed"
+  },
+  "family": "stock",
+  "index": 22,
+  "rank": 213,
+  "uid": "S213"
+ },
+ {
+  "asset": "EOG",
+  "config": {
+   "cap": 0.85,
+   "days": 63,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "fixed"
+  },
+  "family": "stock",
+  "index": 19,
+  "rank": 214,
+  "uid": "S214"
+ },
+ {
+  "asset": "HOG",
+  "config": {
+   "cap": 0.9,
+   "days": 21,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "guard"
+  },
+  "family": "stock",
+  "index": 1,
+  "rank": 215,
+  "uid": "S215"
+ },
+ {
+  "asset": "BEN",
+  "config": {
+   "cap": 0.85,
+   "days": 21,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "fixed"
+  },
+  "family": "stock",
+  "index": 4,
+  "rank": 216,
+  "uid": "S216"
+ },
+ {
+  "asset": "NSC",
+  "config": {
+   "cap": 0.95,
+   "days": 126,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "budget"
+  },
+  "family": "stock",
+  "index": 30,
+  "rank": 217,
+  "uid": "S217"
+ },
+ {
+  "asset": "NUE",
+  "config": {
+   "cap": 0.85,
+   "days": 126,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "fixed"
+  },
+  "family": "stock",
+  "index": 34,
+  "rank": 218,
+  "uid": "S218"
+ },
+ {
+  "asset": "BWA",
+  "config": {
+   "cap": 0.9,
+   "days": 21,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "guard"
+  },
+  "family": "stock",
+  "index": 1,
+  "rank": 219,
+  "uid": "S219"
+ },
+ {
+  "asset": "GLW",
+  "config": {
+   "cap": 0.9,
+   "days": 126,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "guard"
+  },
+  "family": "stock",
+  "index": 31,
+  "rank": 220,
+  "uid": "S220"
+ },
+ {
+  "asset": "ETN",
+  "config": {
+   "cap": 0.7,
+   "days": 126,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "fixed"
+  },
+  "family": "stock",
+  "index": 33,
+  "rank": 221,
+  "uid": "S221"
+ },
+ {
+  "asset": "FAST",
+  "config": {
+   "cap": 0.85,
+   "days": 126,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "fixed"
+  },
+  "family": "stock",
+  "index": 34,
+  "rank": 222,
+  "uid": "S222"
+ },
+ {
+  "asset": "BBY",
+  "config": {
+   "cap": 0.55,
+   "days": 63,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "fixed"
+  },
+  "family": "stock",
+  "index": 17,
+  "rank": 223,
+  "uid": "S223"
+ },
+ {
+  "asset": "COP",
+  "config": {
+   "cap": 0.9,
+   "days": 63,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "guard"
+  },
+  "family": "stock",
+  "index": 16,
+  "rank": 224,
+  "uid": "S224"
+ },
+ {
+  "asset": "SLB",
+  "config": {
+   "cap": 0.9,
+   "days": 63,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "guard"
+  },
+  "family": "stock",
+  "index": 16,
+  "rank": 225,
+  "uid": "S225"
+ },
+ {
+  "asset": "JCI",
+  "config": {
+   "cap": 0.9,
+   "days": 21,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "guard"
+  },
+  "family": "stock",
+  "index": 1,
+  "rank": 226,
+  "uid": "S226"
+ },
+ {
+  "asset": "IP",
+  "config": {
+   "cap": 0.85,
+   "days": 21,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "fixed"
+  },
+  "family": "stock",
+  "index": 4,
+  "rank": 227,
+  "uid": "S227"
+ },
+ {
+  "asset": "XRX",
+  "config": {
+   "cap": 0.9,
+   "days": 63,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "guard"
+  },
+  "family": "stock",
+  "index": 16,
+  "rank": 228,
+  "uid": "S228"
+ },
+ {
+  "asset": "KSS",
+  "config": {
+   "cap": 0.55,
+   "days": 63,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "fixed"
+  },
+  "family": "stock",
+  "index": 17,
+  "rank": 229,
+  "uid": "S229"
+ },
+ {
+  "asset": "M",
+  "config": {
+   "cap": 0.9,
+   "days": 21,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "guard"
+  },
+  "family": "stock",
+  "index": 1,
+  "rank": 230,
+  "uid": "S230"
+ },
+ {
+  "asset": "R",
+  "config": {
+   "cap": 0.9,
+   "days": 126,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "guard"
+  },
+  "family": "stock",
+  "index": 31,
+  "rank": 231,
+  "uid": "S231"
+ },
+ {
+  "asset": "EMR",
+  "config": {
+   "cap": 0.85,
+   "days": 63,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "fixed"
+  },
+  "family": "stock",
+  "index": 19,
+  "rank": 232,
+  "uid": "S232"
+ },
+ {
+  "asset": "OXY",
+  "config": {
+   "cap": 0.95,
+   "days": 126,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "budget"
+  },
+  "family": "stock",
+  "index": 30,
+  "rank": 233,
+  "uid": "S233"
+ },
+ {
+  "asset": "PBI",
+  "config": {
+   "cap": 0.9,
+   "days": 126,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "guard"
+  },
+  "family": "stock",
+  "index": 31,
+  "rank": 234,
+  "uid": "S234"
+ },
+ {
+  "asset": "HST",
+  "config": {
+   "cap": 0.9,
+   "days": 21,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "guard"
+  },
+  "family": "stock",
+  "index": 1,
+  "rank": 235,
+  "uid": "S235"
+ },
+ {
+  "asset": "F",
+  "config": {
+   "cap": 0.95,
+   "days": 126,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "budget"
+  },
+  "family": "stock",
+  "index": 30,
+  "rank": 236,
+  "uid": "S236"
+ },
+ {
+  "asset": "CVX",
+  "config": {
+   "cap": 0.9,
+   "days": 63,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "guard"
+  },
+  "family": "stock",
+  "index": 16,
+  "rank": 237,
+  "uid": "S237"
+ },
+ {
+  "asset": "CMI",
+  "config": {
+   "cap": 0.85,
+   "days": 63,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "fixed"
+  },
+  "family": "stock",
+  "index": 19,
+  "rank": 238,
+  "uid": "S238"
+ },
+ {
+  "asset": "HAL",
+  "config": {
+   "cap": 0.9,
+   "days": 126,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "guard"
+  },
+  "family": "stock",
+  "index": 31,
+  "rank": 239,
+  "uid": "S239"
+ },
+ {
+  "asset": "HPQ",
+  "config": {
+   "cap": 0.9,
+   "days": 126,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "guard"
+  },
+  "family": "stock",
+  "index": 31,
+  "rank": 240,
+  "uid": "S240"
+ },
+ {
+  "asset": "FLS",
+  "config": {
+   "cap": 0.9,
+   "days": 63,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "guard"
+  },
+  "family": "stock",
+  "index": 16,
+  "rank": 241,
+  "uid": "S241"
+ },
+ {
+  "asset": "J",
+  "config": {
+   "cap": 0.55,
+   "days": 21,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "fixed"
+  },
+  "family": "stock",
+  "index": 2,
+  "rank": 242,
+  "uid": "S242"
+ },
+ {
+  "asset": "L",
+  "config": {
+   "cap": 0.9,
+   "days": 21,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "guard"
+  },
+  "family": "stock",
+  "index": 1,
+  "rank": 243,
+  "uid": "S243"
+ },
+ {
+  "asset": "OKE",
+  "config": {
+   "cap": 0.95,
+   "days": 63,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "budget"
+  },
+  "family": "stock",
+  "index": 15,
+  "rank": 244,
+  "uid": "S244"
+ },
+ {
+  "asset": "LUMN",
+  "config": {
+   "cap": 0.85,
+   "days": 126,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "fixed"
+  },
+  "family": "stock",
+  "index": 34,
+  "rank": 245,
+  "uid": "S245"
+ },
+ {
+  "asset": "EQT",
+  "config": {
+   "cap": 0.95,
+   "days": 126,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "budget"
+  },
+  "family": "stock",
+  "index": 30,
+  "rank": 246,
+  "uid": "S246"
+ },
+ {
+  "asset": "CAT",
+  "config": {
+   "cap": 0.95,
+   "days": 63,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "budget"
+  },
+  "family": "stock",
+  "index": 15,
+  "rank": 247,
+  "uid": "S247"
+ },
+ {
+  "asset": "IBM",
+  "config": {
+   "cap": 0.7,
+   "days": 63,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "fixed"
+  },
+  "family": "stock",
+  "index": 18,
+  "rank": 248,
+  "uid": "S248"
+ },
+ {
+  "asset": "EXC",
+  "config": {
+   "cap": 0.7,
+   "days": 21,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "fixed"
+  },
+  "family": "stock",
+  "index": 3,
+  "rank": 249,
+  "uid": "S249"
+ },
+ {
+  "asset": "MAT",
+  "config": {
+   "cap": 0.9,
+   "days": 126,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "guard"
+  },
+  "family": "stock",
+  "index": 31,
+  "rank": 250,
+  "uid": "S250"
+ },
+ {
+  "asset": "URBN",
+  "config": {
+   "cap": 0.55,
+   "days": 21,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "fixed"
+  },
+  "family": "stock",
+  "index": 2,
+  "rank": 251,
+  "uid": "S251"
+ },
+ {
+  "asset": "JEF",
+  "config": {
+   "cap": 0.95,
+   "days": 63,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "budget"
+  },
+  "family": "stock",
+  "index": 15,
+  "rank": 252,
+  "uid": "S252"
+ },
+ {
+  "asset": "FMC",
+  "config": {
+   "cap": 0.55,
+   "days": 21,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "fixed"
+  },
+  "family": "stock",
+  "index": 2,
+  "rank": 253,
+  "uid": "S253"
+ },
+ {
+  "asset": "THC",
+  "config": {
+   "cap": 0.9,
+   "days": 126,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "guard"
+  },
+  "family": "stock",
+  "index": 31,
+  "rank": 254,
+  "uid": "S254"
+ },
+ {
+  "asset": "DVN",
+  "config": {
+   "cap": 0.9,
+   "days": 126,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "guard"
+  },
+  "family": "stock",
+  "index": 31,
+  "rank": 255,
+  "uid": "S255"
+ },
+ {
+  "asset": "MUR",
+  "config": {
+   "cap": 0.95,
+   "days": 126,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "budget"
+  },
+  "family": "stock",
+  "index": 30,
+  "rank": 256,
+  "uid": "S256"
+ },
+ {
+  "asset": "OI",
+  "config": {
+   "cap": 0.9,
+   "days": 126,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "guard"
+  },
+  "family": "stock",
+  "index": 31,
+  "rank": 257,
+  "uid": "S257"
+ },
+ {
+  "asset": "APA",
+  "config": {
+   "cap": 0.85,
+   "days": 126,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "fixed"
+  },
+  "family": "stock",
+  "index": 34,
+  "rank": 258,
+  "uid": "S258"
+ },
+ {
+  "asset": "RIG",
+  "config": {
+   "cap": 0.9,
+   "days": 63,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "guard"
+  },
+  "family": "stock",
+  "index": 16,
+  "rank": 259,
+  "uid": "S259"
+ },
+ {
+  "asset": "FOSL",
+  "config": {
+   "cap": 0.55,
+   "days": 126,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "fixed"
+  },
+  "family": "stock",
+  "index": 32,
+  "rank": 260,
+  "uid": "S260"
+ },
+ {
+  "asset": "RRC",
+  "config": {
+   "cap": 0.85,
+   "days": 126,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "fixed"
+  },
+  "family": "stock",
+  "index": 34,
+  "rank": 261,
+  "uid": "S261"
+ },
+ {
+  "asset": "MOS",
+  "config": {
+   "cap": 0.9,
+   "days": 126,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "guard"
+  },
+  "family": "stock",
+  "index": 31,
+  "rank": 262,
+  "uid": "S262"
+ },
+ {
+  "asset": "NEM",
+  "config": {
+   "cap": 0.85,
+   "days": 126,
+   "picks": 1,
+   "reb": "M",
+   "risk": 0.17,
+   "signal": "fixed",
+   "style": "fixed"
+  },
+  "family": "stock",
+  "index": 34,
+  "rank": 263,
+  "uid": "S263"
+ }
+]

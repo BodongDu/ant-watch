@@ -1,0 +1,43 @@
+{
+ "date": "2026-12-24T04:31:49.474288+00:00",
+ "primary": {
+  "asset": "four",
+  "family": "main",
+  "parts": [
+   "R001",
+   "T001",
+   "E001",
+   "S001"
+  ],
+  "split": 0.25,
+  "uid": "P000"
+ },
+ "sha256": {
+  "account.py": "0b5c3d8e8175da8239efefd3aa6322903cc49920ab980e2ab66fdaf13b580858",
+  "audit.py": "19ffac4f020384d0f5dff92942359e988ece82d643e1c09bccbbbbbe6aa23d8d",
+  "data/closed.json": "a884b93a1e8b38e6f16ea71b3c60013a765617d405f01cdd3831b5a3501cacc0",
+  "data/early.csv": "c5fd9cc4187b71f51f7dce21d9ce75fb3c29c2b5d81a77d53c2913dabc9cd1d1",
+  "data/eligibility.csv": "ef9d2f2f89170f8a04c1c89c8d3d84df29b51baeb0c43c955c1ea01c1f7ece54",
+  "data/proxies.csv": "3630c80554089100f330d4d5a9df0484402120f0736230b7f371f2c5eb68c4a1",
+  "data/stocks.npz": "1e1c93ab1dfc5c02bdff3e686dce1f67075562b92ca4094872549f9c6012e6c4",
+  "data/train.csv": "e2cb622008d4b0fdf819da65cf6cd6d23453496c9bc0d90a2a32770af9022fb8",
+  "data/validation.csv": "649b4210a2afb24b2ca1913bdb47baebb27fc238fbe5b52dc638fcc5680dd64d",
+  "dev/models.json": "62e2f003b53819c2aed58854db39b4b7a7bf7ea6a29e557cf975c782d2328bad",
+  "dev/primary.json": "03ced23cd68f4af53ac7df08c016e7d6e26cdbcfc85c4d8d1fa405f6054aac33",
+  "dev/training.csv": "3127bd69b133530dd76469e9b980028a8609cd00109ddc2491598ca311ee3ce2",
+  "dev/validation.csv": "c2a78fe48c6d487fb3470f3349d0fcc25b0f1bbe72832c450c9f35e954f4ddcb",
+  "develop.py": "fdf0d59d8cd1fb2a1a74caeb3de37e0f6fa0a2797960ff94c59473a2625735cd",
+  "engine.py": "facdad563d4cf635a422942634ede91f089f609fafd327a551263ac2312d5963",
+  "evaluate.py": "98d1a1442fcf2941017ae3ae8b9f77dc9167c48de0107f9b011967edee29d64d",
+  "isolation.py": "c55ff35a81f9b7e19d2fd2119ae98de82c3e731dbfa721f46d3a7aa70112b73c",
+  "lock.py": "b77300a1e1d1b5a97565d949e5a32feb407fe60e45c7cb9ff7d216a4f4ac96e6",
+  "original.md": "c01059d1d534f425d943a0e6bc8e29b319cc07ba92754f17c78e40513f75d572",
+  "prior.json": "259d8e2fa325996c4d0c2abff111cf64c3decb565654c9f5fbc1f5ad914ef76d",
+  "protocol.md": "c73a3feb0aa72f1f8086ced8c3b12af5a0cc473b29c25c6b35e76f48bbdd5b95"
+ },
+ "windows": [
+  "1996/2011",
+  "2012/2015",
+  "2016-01-04/2026-11-30"
+ ]
+}
