@@ -1,0 +1,395 @@
+{
+ "controls": [
+  {
+   "kind": "exit",
+   "limit": 0.4,
+   "look": 200,
+   "period": "M",
+   "signal": "QQQ",
+   "stock": "lead",
+   "uid": "R01",
+   "vol": 0
+  },
+  {
+   "kind": "half",
+   "limit": 0.4,
+   "look": 200,
+   "period": "M",
+   "signal": "QQQ",
+   "stock": "lead",
+   "uid": "R02",
+   "vol": 0
+  },
+  {
+   "kind": "flat",
+   "limit": 0.4,
+   "look": 200,
+   "period": "M",
+   "signal": "QQQ",
+   "stock": "lead",
+   "uid": "R03",
+   "vol": 0
+  },
+  {
+   "kind": "exit",
+   "limit": 0.4,
+   "look": 200,
+   "period": "M",
+   "signal": "SPY",
+   "stock": "lead",
+   "uid": "R04",
+   "vol": 0
+  },
+  {
+   "kind": "half",
+   "limit": 0.4,
+   "look": 200,
+   "period": "M",
+   "signal": "SPY",
+   "stock": "lead",
+   "uid": "R05",
+   "vol": 0
+  },
+  {
+   "kind": "flat",
+   "limit": 0.4,
+   "look": 200,
+   "period": "M",
+   "signal": "SPY",
+   "stock": "lead",
+   "uid": "R06",
+   "vol": 0
+  },
+  {
+   "kind": "exit",
+   "limit": 0.4,
+   "look": 200,
+   "period": "M",
+   "signal": "vote",
+   "stock": "lead",
+   "uid": "R07",
+   "vol": 0
+  },
+  {
+   "kind": "half",
+   "limit": 0.4,
+   "look": 200,
+   "period": "M",
+   "signal": "vote",
+   "stock": "lead",
+   "uid": "R08",
+   "vol": 0
+  },
+  {
+   "kind": "flat",
+   "limit": 0.4,
+   "look": 200,
+   "period": "M",
+   "signal": "vote",
+   "stock": "lead",
+   "uid": "R09",
+   "vol": 0
+  },
+  {
+   "kind": "exit",
+   "limit": 0.5,
+   "look": 200,
+   "period": "M",
+   "signal": "QQQ",
+   "stock": "tilt",
+   "uid": "R10",
+   "vol": 0
+  },
+  {
+   "kind": "half",
+   "limit": 0.5,
+   "look": 200,
+   "period": "M",
+   "signal": "QQQ",
+   "stock": "tilt",
+   "uid": "R11",
+   "vol": 0
+  },
+  {
+   "kind": "flat",
+   "limit": 0.5,
+   "look": 200,
+   "period": "M",
+   "signal": "QQQ",
+   "stock": "tilt",
+   "uid": "R12",
+   "vol": 0
+  },
+  {
+   "kind": "exit",
+   "limit": 0.5,
+   "look": 200,
+   "period": "M",
+   "signal": "SPY",
+   "stock": "tilt",
+   "uid": "R13",
+   "vol": 0
+  },
+  {
+   "kind": "half",
+   "limit": 0.5,
+   "look": 200,
+   "period": "M",
+   "signal": "SPY",
+   "stock": "tilt",
+   "uid": "R14",
+   "vol": 0
+  },
+  {
+   "kind": "flat",
+   "limit": 0.5,
+   "look": 200,
+   "period": "M",
+   "signal": "SPY",
+   "stock": "tilt",
+   "uid": "R15",
+   "vol": 0
+  },
+  {
+   "kind": "exit",
+   "limit": 0.5,
+   "look": 200,
+   "period": "M",
+   "signal": "vote",
+   "stock": "tilt",
+   "uid": "R16",
+   "vol": 0
+  },
+  {
+   "kind": "half",
+   "limit": 0.5,
+   "look": 200,
+   "period": "M",
+   "signal": "vote",
+   "stock": "tilt",
+   "uid": "R17",
+   "vol": 0
+  },
+  {
+   "kind": "flat",
+   "limit": 0.5,
+   "look": 200,
+   "period": "M",
+   "signal": "vote",
+   "stock": "tilt",
+   "uid": "R18",
+   "vol": 0
+  }
+ ],
+ "nominees": [
+  {
+   "grid": 299,
+   "kind": "flat",
+   "limit": 0.6,
+   "look": 200,
+   "period": "M",
+   "signal": "SPY",
+   "stock": "lead",
+   "uid": "B01",
+   "vol": 0
+  },
+  {
+   "grid": 191,
+   "kind": "exit",
+   "limit": 0.6,
+   "look": 200,
+   "period": "M",
+   "signal": "SPY",
+   "stock": "lead",
+   "uid": "B02",
+   "vol": 0
+  },
+  {
+   "grid": 353,
+   "kind": "exit",
+   "limit": 0.6,
+   "look": 200,
+   "period": "M",
+   "signal": "vote",
+   "stock": "lead",
+   "uid": "B03",
+   "vol": 0
+  },
+  {
+   "grid": 611,
+   "kind": "flat",
+   "limit": 0.6,
+   "look": 126,
+   "period": "Q",
+   "signal": "QQQ",
+   "stock": "tilt",
+   "uid": "B04",
+   "vol": 0
+  },
+  {
+   "grid": 934,
+   "kind": "flat",
+   "limit": 0.55,
+   "look": 126,
+   "period": "Q",
+   "signal": "vote",
+   "stock": "tilt",
+   "uid": "B05",
+   "vol": 0
+  },
+  {
+   "grid": 460,
+   "kind": "flat",
+   "limit": 0.55,
+   "look": 200,
+   "period": "M",
+   "signal": "vote",
+   "stock": "lead",
+   "uid": "B06",
+   "vol": 0
+  },
+  {
+   "grid": 35,
+   "kind": "exit",
+   "limit": 0.6,
+   "look": 200,
+   "period": "Q",
+   "signal": "QQQ",
+   "stock": "lead",
+   "uid": "B07",
+   "vol": 0
+  },
+  {
+   "grid": 503,
+   "kind": "exit",
+   "limit": 0.6,
+   "look": 126,
+   "period": "Q",
+   "signal": "QQQ",
+   "stock": "tilt",
+   "uid": "B08",
+   "vol": 0
+  },
+  {
+   "grid": 785,
+   "kind": "flat",
+   "limit": 0.6,
+   "look": 200,
+   "period": "M",
+   "signal": "SPY",
+   "stock": "tilt",
+   "uid": "B09",
+   "vol": 0
+  },
+  {
+   "grid": 827,
+   "kind": "exit",
+   "limit": 0.6,
+   "look": 126,
+   "period": "Q",
+   "signal": "vote",
+   "stock": "tilt",
+   "uid": "B10",
+   "vol": 0
+  },
+  {
+   "grid": 677,
+   "kind": "exit",
+   "limit": 0.6,
+   "look": 200,
+   "period": "M",
+   "signal": "SPY",
+   "stock": "tilt",
+   "uid": "B11",
+   "vol": 0
+  },
+  {
+   "grid": 142,
+   "kind": "flat",
+   "limit": 0.55,
+   "look": 200,
+   "period": "Q",
+   "signal": "QQQ",
+   "stock": "lead",
+   "uid": "B12",
+   "vol": 0
+  },
+  {
+   "grid": 555,
+   "kind": "half",
+   "limit": 0.5,
+   "look": 126,
+   "period": "Q",
+   "signal": "QQQ",
+   "stock": "tilt",
+   "uid": "B13",
+   "vol": 0
+  },
+  {
+   "grid": 241,
+   "kind": "half",
+   "limit": 0.4,
+   "look": 200,
+   "period": "M",
+   "signal": "SPY",
+   "stock": "lead",
+   "uid": "B14",
+   "vol": 0
+  },
+  {
+   "grid": 415,
+   "kind": "half",
+   "limit": 0.4,
+   "look": 252,
+   "period": "W-FRI",
+   "signal": "vote",
+   "stock": "lead",
+   "uid": "B15",
+   "vol": 0
+  },
+  {
+   "grid": 91,
+   "kind": "half",
+   "limit": 0.4,
+   "look": 252,
+   "period": "W-FRI",
+   "signal": "QQQ",
+   "stock": "lead",
+   "uid": "B16",
+   "vol": 0
+  },
+  {
+   "grid": 877,
+   "kind": "half",
+   "limit": 0.4,
+   "look": 126,
+   "period": "Q",
+   "signal": "vote",
+   "stock": "tilt",
+   "uid": "B17",
+   "vol": 0
+  },
+  {
+   "grid": 727,
+   "kind": "half",
+   "limit": 0.4,
+   "look": 200,
+   "period": "M",
+   "signal": "SPY",
+   "stock": "tilt",
+   "uid": "B18",
+   "vol": 0
+  }
+ ],
+ "primary": {
+  "grid": 299,
+  "kind": "flat",
+  "limit": 0.6,
+  "look": 200,
+  "period": "M",
+  "signal": "SPY",
+  "stock": "lead",
+  "uid": "B01",
+  "vol": 0
+ }
+}
