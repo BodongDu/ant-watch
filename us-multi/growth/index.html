@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-Hans"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>年化 30%–40% 的代价 · 美股研究室</title>
+<link rel="icon" href="../../nasdaq/mark.svg"><link rel="stylesheet" href="../screen.css"><link rel="stylesheet" href="../leaders/compare.css"><link rel="stylesheet" href="growth.css">
+<script defer src="data.js"></script><script defer src="growth.js"></script>
+</head><body>
+<header><div class="wrap top"><a href="../" class="brand"><img src="../../nasdaq/mark.svg" width="33" height="33" alt="">美股研究室</a>
+<nav><a href="#intro">总览</a><a href="#results">成绩</a><a href="#desk">曲线</a><a href="#risk">风险</a><a href="#evidence">复核</a></nav>
+<div class="out"><a href="../leaders/">上轮研究 ↗</a><a href="../../">盯盘 ↗</a></div></div></header>
+<main class="wrap" id="intro">
+<div class="intro"><div><h1>年化 30%–40% 需要多少风险？</h1><p class="subtitle">2016.01.04 – 2026.11.30　·　2,743 个交易日　·　美元税前，已扣费</p></div><a href="summary.csv" download>下载结果 ↓</a></div>
+<section id="banner"><div><b id="ratio"></b><span>严格达标</span></div><div><h2 id="conclusion"></h2><p id="takeaway"></p></div><button id="go">查看风险 ↓</button></section>
+<div class="caption"><h2>年化达到 30% 且五项优于 QQQ</h2><span>按复验年化排序</span></div><div id="cards"></div>
+<p class="explain">上面三组按已知历史业绩筛选，均未通过两项风险上限。五项指累计收益、复合年化、最大回撤、年化波动和夏普。B15 与 B16 均依赖 NVDA，差别在于参考哪个大盘信号。</p><div class="quick"><button data-id="G01">首轮主方案 G01</button><button data-id="B01">补充主方案 B01</button><button data-id="G06">高收益高回撤 G06</button></div>
+<section class="box" id="results"><div class="heading"><h2>收益与风险逐项比较</h2><div class="switch" id="group"><button data-group="G" class="active">首轮 12</button><button data-group="B">趋势 18</button><button data-group="C">固定对照</button><button data-group="R">趋势对照</button></div></div>
+<p class="muted" id="sortInfo"></p>
+<div class="scroll" id="summary"></div><p class="fine" id="tableNote"></p></section>
+<section id="desk" class="split"><div class="box">
+<div class="heading"><h2 id="title"></h2><div class="switch plotModes"><button data-mode="gain" class="active">累计收益</button><button data-mode="fall">回撤</button><button data-mode="rolling">三年超额</button></div></div>
+<div id="legend"></div><div id="plot" tabindex="0" aria-label="用方向键或手指查看每日变化"><svg id="curve" width="100%" height="100%"></svg><div id="tooltip" hidden></div></div>
+<div class="chartNote"><span id="range"></span><button id="save">下载每日净值 ↓</button></div><div id="metrics"></div><div id="hint" class="fine"></div></div>
+<div class="box"><div class="heading"><h2>七项联合门槛</h2><span id="score"></span></div><div id="tests"></div><p class="explain" id="scoreline"></p><p class="fine">严格按未舍入数据判断。年化 30% 是达标线，40% 是进取目标。另要求五项相对指标更好，后续订单延迟及延迟叠加双倍成本后均保持正超额。</p></div></section>
+<section class="box" id="risk"><div class="heading"><h2>持仓、集中度与稳定性</h2><span class="pill" id="planLabel"></span></div>
+<p id="logic"></p><div id="bar"></div><div id="weights"></div><p class="fine">横条表示测试期间的日终平均权重，四舍五入后合计可能略有偏差。SHY 为短期美债 ETF。</p>
+<div class="stats" id="stressCards"></div><div class="footnote" id="sensitivity"></div>
+<h3>逐年表现 · 2026 年截至 11 月底</h3><div class="scroll" id="years"></div><p class="fine" id="yearsHelp"></p></section>
+<section class="box"><div class="heading"><h2>价格波动和成交成本</h2><a href="scenarios.csv" download>导出压力测试 ↓</a></div>
+<div class="scroll" id="scenarios"></div><p class="fine">单边成本 0.10%，翻倍时为 0.20%。延后一日时锁定原信号的卖出数量与买入预算，首次建仓不延迟。超额按同成本的 QQQ 累计收益率之差计算。</p></section>
+<section class="box" id="evidence"><div class="heading"><h2>研究设计和证据</h2><a href="study.zip" download>审计包 ↓</a></div>
+<p>1995 年预热，1996–2011 年训练 4,030 日，2012–2015 年验证 1,006 日。只用截至 2015 年的数据重跑筛选，名单和参数一致。公开登记后才按新参数复验。测试期已在过去多轮研究中查看，存在事后选择、重复比较和幸存者偏差。历史业绩不能用来承诺未来回报。</p>
+<details><summary>三只股票怎么选出</summary><p>复用上轮股票排名。训练期波动最高的行业为半导体。先扣除 SPY 的共同影响，取与行业收益残差相关性最高的 12 只股票，再选过去 250 个交易日涨幅最高的三只。每个阶段开始时确定名单，段内不换股。</p>
+<div class="scroll"><table><thead><tr><th>阶段</th><th>第 1 名</th><th>第 2 名</th><th>第 3 名</th></tr></thead><tbody><tr><td>训练</td><td>CSCO</td><td>AMAT</td><td>MU</td></tr><tr><td>验证</td><td>KLAC</td><td>INTC</td><td>QCOM</td></tr><tr><td>复验</td><td>NVDA</td><td>AVGO</td><td>MCHP</td></tr></tbody></table></div>
+<p>原始资产池受历史成分及存档可用性限制。只持第一名时，全部股票风险集中于英伟达。持仓集中会放大特定公司或行业的冲击，详见 <a href="https://www.finra.org/investors/insights/concentration-risk">FINRA 集中度风险说明</a>。</p></details>
+<details><summary>参数选择、成交和复算</summary><p>三种持股比例与四种风控方法组合，训练 1,998 项。每种配置、方法与频率保留三项，共 108 项进入验证。按训练稳健分 40% 和验证分 60% 排序，固定每种持股比例与方法的首名。G01 为唯一预先选定的主方案，另列 12 个固定对照。显示收益最高的结果仅用于解释风险差异。</p>
+<p>不借款、不使用杠杆、不做空，按十万美元及分数份额启动。分红复权，闲资零息。前收盘决定指令，开盘按现金和实际份额成交。2005 年以前沿用原有收盘模拟和上市前代理。遇黄金缺价顺延，2001 年 9 月 10 日的延迟指令与下一周重叠，先发的订单优先。测试段使用真实复权行情。年化按 252 日，夏普扣除前一交易日的 13 周国库券年率除以 252。</p></details>
+<details><summary>补充实验 · 大盘趋势减仓</summary>
+<p>看到首轮回撤后提出。按 QQQ、SPY 或两个指数投票，在每周、每月或每季首个交易日检查前收盘是否高于 126、200 或 252 日均线。若低于或等于均线，按约定减少股票或黄金配置。两指数投票时一强一弱，取强弱组合的均值。原交易和成本假设不变。</p>
+<p>训练 972 组，162 组验证，预先锁定 18 组。B01 是这一轮主方案。R 组是固定 200 日均线的月度对照。G01 和 B01 都未通过全部要求。两轮冻结候选共 30 组，另有 30 个对照标签，部分配置重合。三组重点观察对象按复验结果选出，不能据此推断独立样本中的胜率。</p>
+<p><a id="bDesign">补充设计 ↗</a>　<a id="bSeal">补充名单 ↗</a></p></details>
+<div class="links"><a id="design">事前研究设计 ↗</a><a id="registration">测试前锁定名单 ↗</a><a href="annual.csv" download>年度收益 ↓</a><a href="starts.csv" download>建仓月份检验 ↓</a><a href="summary.csv" download>完整测试表 ↓</a><a href="../leaders/">上一轮季度版 ↗</a></div>
+<p class="fine">审计包包含代码、参数、测试账本和复算记录，不含原始行情。表格内收益以小数保存。首轮固定对照中与入选配置相同的记录在汇总表 aliases 列标明。所有结果用于研究，不构成投资建议。</p></section>
+<footer><span>美股研究室 · 30% 年化复验</span><a href="#intro">返回顶部 ↑</a></footer></main></body></html>
