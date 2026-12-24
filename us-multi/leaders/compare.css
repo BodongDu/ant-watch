@@ -1,0 +1,14 @@
+.overview{margin-top:16px}.heading a,.intro>a{font-size:13px}#formula,#logic{font-size:14px;color:#415b70}#slots,.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:13px 0}
+#slots button,.stats>div{border-radius:10px;padding:13px 15px;text-align:left;color:#425b73;background:#f3f7fa;border:1px solid transparent}
+#slots .active{border-color:#087367;background:#e9f6f1;color:#006859}
+#slots small,.stats small{display:block;font-size:12px}#slots b,.stats b{display:block;font-size:21px;margin:2px 0}
+#slots span{font-size:12px}#summary tr.selected td{background:#eff8f5;color:#066454;font-weight:650}
+#summary tbody tr:not(:last-child){cursor:pointer}#summary td button{text-decoration:underline;text-underline-offset:3px}
+#summary tbody tr:hover td{background:#eff5f8}
+#tooltip{width:178px}#title{font-size:16px}#trades{max-height:330px}#weightNote{margin:8px 0 12px}#bar{margin-top:17px}
+#starts{margin-top:14px}#mosaic{display:grid;grid-template-columns:repeat(19,1fr);gap:4px;margin:12px 0}
+#mosaic button{padding:0;height:18px;border-radius:3px}#mosaic button.sel{outline:2px solid var(--navy);outline-offset:1px}
+.good,.bad{display:inline-block;width:10px;height:10px;border-radius:2px}.good{background:#23937e}.bad{background:#dd8655}#launchInfo{font-weight:600;color:#274b64;font-size:13px}
+#years{margin-top:12px}.pair>a,.pair span{font-size:12px}#trades th{position:sticky;top:0;z-index:1}#trades th:first-child{z-index:2}#trades td:nth-child(3),#trades td:nth-child(4){text-align:right}#hint{border-top:1px solid var(--rule);padding-top:10px}
+@media(max-width:740px){.intro>a{display:none}.heading a{font-size:11px}#slots,.stats{gap:5px}#slots button,.stats>div{padding:9px 7px}#slots small,.stats small{font-size:10px}#slots b,.stats b{font-size:17px}#slots span{font-size:10px}.overview .heading{display:block}.overview .switch{width:fit-content;margin-top:8px}#formula,#logic{font-size:13px}.overview th,.overview td{padding:8px;font-size:12px}#mosaic{grid-template-columns:repeat(12,1fr);gap:5px}#mosaic button{height:19px}#range{max-width:65%}#trades{max-height:265px}.pair span,.pair>a{font-size:11px}#risk .stats small{line-height:1.45}.footnote{font-size:12px}#score{font-size:11px}.chartNote #range{font-size:10px}#legend{margin-top:10px}#plot{height:255px}#summary td:first-child,#summary th:first-child{padding-left:3px}#banner h2{font-size:15px}h1{font-size:22px}}
+@media(max-width:355px){#slots b,.stats b{font-size:15px}#slots button,.stats>div{padding:8px 5px}#mosaic{gap:4px}#banner>div:first-child span{font-size:10px}}

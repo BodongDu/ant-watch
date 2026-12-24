@@ -1,0 +1,34 @@
+<!doctype html><html lang="zh-Hans"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>能否全面跑赢 QQQ · 美股研究室</title>
+<link rel="icon" href="../../nasdaq/mark.svg"><link rel="stylesheet" href="../screen.css"><link rel="stylesheet" href="compare.css">
+<script defer src="report.js"></script><script defer src="compare.js"></script></head>
+<body>
+<header><div class="wrap top"><a class="brand" href="../"><img src="../../nasdaq/mark.svg" width="33" height="33" alt="">美股研究室</a>
+<nav><a href="#intro">总览</a><a href="#desk">曲线</a><a href="#risk">稳定性</a><a href="#ledger">调仓</a><a href="#evidence">复核</a></nav>
+<div class="out"><a href="../adaptive/">上轮研究 ↗</a><a href="../../">盯盘 ↗</a></div></div></header>
+<main id="intro" class="wrap"><div class="intro"><div><h1>六个方案能否全面跑赢 QQQ？</h1><p class="subtitle">2016.01.04 – 2026.11.30　·　2,743 个交易日　·　美元税前，已扣费</p></div><a href="summary.csv" download>下载测试结果 ↓</a></div>
+<section id="banner"><div><b>1 / 6</b><span>通过全部七项</span></div><div><h2>季度检查、偏离 6 个百分点时再平衡</h2><p>流动性策略的三个版本在全期收益、年化、回撤、波动和夏普上均优于 QQQ。仅季度版满足七项要求。六个方案都存在跑输的年份和三年窗口。</p></div><button id="go">看薄弱期 ↓</button></section>
+<section class="box overview"><div class="heading"><h2>同一测试期，两个研究方向</h2><div class="switch"><button data-family="L" class="active">成交额选股</button><button data-family="V">半导体</button></div></div>
+<p id="formula"></p><div id="slots"></div><div id="summary" class="scroll"></div><p class="fine" id="joint"></p></section>
+<section class="split" id="desk"><div class="box">
+<div class="heading"><h2 id="title"></h2><div class="switch plotModes"><button data-mode="gain" class="active">累计收益</button><button data-mode="fall">回撤</button><button data-mode="rolling">三年超额</button></div></div><div id="legend"></div>
+<div id="plot" tabindex="0" aria-label="每日净值变化。按方向键逐日查看。"><svg id="curve" width="100%" height="100%"></svg><div id="tooltip" hidden></div></div><div class="chartNote"><span id="range"></span><button id="save">下载每日净值 ↓</button></div>
+<div id="metrics"></div><div class="fine" id="hint"></div></div>
+<div class="box"><div class="heading"><h2>同一套七项验收标准</h2><span id="score"></span></div><div id="tests"></div><p class="fine">年化按 252 个交易日计算。夏普扣前一交易日 13 周美债利率。严格按未舍入数值判断。</p></div></section>
+<section id="risk" class="box"><div class="heading"><h2>什么时候会跑输</h2><a href="annual.csv" download>下载逐年对照 ↓</a></div>
+<div class="stats" id="blind"></div><div class="scroll" id="years"></div>
+<div class="footnote" id="weak"></div>
+<div id="starts"><h3>推迟建仓，还能保留多少优势？</h3><div id="mosaic" aria-label="95 个建仓月份的年化收益率差"></div><div class="pair"><span><i class="good"></i> 跑赢　<i class="bad"></i> 落后　点按方块查看建仓日期</span><a href="launches.csv" download>下载 ↓</a></div><p id="launchInfo"></p><p class="fine">保持 2015 年末确定的股票篮子，分别从每月首个交易日重新建仓，持有至同一测试终点，最短 756 个交易日。各样本高度重叠，只用于诊断入场时机。</p></div></section>
+<section class="box"><div class="heading"><h2>成本与下单延迟</h2><a href="stress.csv" download>下载情景表 ↓</a></div><div id="scenarios" class="scroll"></div><p class="fine">常规单边 0.10%，翻倍后单边 0.20%，基准同步收费。延迟组只推迟后续调仓，初次建仓不延迟。超额单位为百分点。</p></section>
+<section class="box" id="ledger"><div class="heading"><h2>调仓记录与实际仓位</h2><a id="checks" href="calendar.csv" download>下载检查日历 ↓</a></div>
+<p id="logic"></p><div id="bar"></div><div id="weights"></div><p class="fine" id="weightNote"></p><div class="scroll" id="trades"></div></section>
+<section id="evidence" class="box"><div class="heading"><h2>研究设计和局限</h2><a href="audit.zip" download>代码与账本 ↓</a></div>
+<p>1995 年预热，1996–2011 年训练，2012–2015 年验证，2016 年初至 2026 年 11 月底统一复验。训练期部分 ETF 上市前使用指数、同类基金或金价代理。测试期用真实复权行情，从 10 万美元启动，前一收盘决定订单，次日开盘按可用现金成交。无借款和做空，允许分数份额。</p>
+<p>此前研究已查看同一测试期和苹果组合的成绩。两轮规则在各自拟合前公布，六套名单及参数在各自测试前锁定。季度版来自已知历史下的多次研究，仍需未来独立数据验证。各初始股票池受 2015 年底成分和报价可得性限制，有存续偏差。历史模拟不构成投资建议。</p>
+<details><summary>第一轮 · 为什么是三只半导体相关股</summary><p>从原有 12 个行业 ETF 中选出训练期波动最高的 SOXX。每个阶段先扣除 SPY 的共同影响，在与 SOXX 的收益残差相关性最高的 12 只股票里，选此前 250 日收益最高的三只。它们是统计筛选结果。训练比较 378 种设置，27 种进入验证，按风险预算各取首名。</p><div id="peers" class="scroll"></div></details>
+<details><summary>第二轮 · 谁的成交额最高</summary><p>以每阶段开始前 252 日收盘价乘成交量的中位数排序，在可核验的合格证券中取第一名。训练期是 INTC，验证和测试期均为 AAPL。每段股票固定。30% 股票、30% QQQ、40% 黄金是事先规定的结构。训练只选调仓阈值，27 种设置中 9 种进入验证，每个频率各取首名。两轮最终得分均按训练 40%、验证 60% 确定。</p><div class="scroll" id="liquid"></div></details>
+<details><summary>登记、复算与独立核账</summary><p>仅用截至 2015 年的行情重建两轮名单与参数，输出逐文件相同。分别用现金、美元市值和实际份额核对每日净值，修改成交日收盘价确认发单不变。第二轮修正过核验函数的检查频率传参和延迟卖出金额换算，原始策略和交易引擎未改。修复前已生成的月度基础账本与最终账本完全一致。</p>
+<div class="links"><a href="https://github.com/BodongDu/ant-watch/commit/237fe707c321c8b014069e75392c93eb4b665c86">半导体研究设计 ↗</a><a href="https://github.com/BodongDu/ant-watch/commit/e7f12bd166424da3464898f35a6ae21ad583b75f">第一轮冻结 ↗</a><a href="https://github.com/BodongDu/ant-watch/commit/79bbf4e8cd561fb665994ec51039d3ba60c151e8">流动性研究设计 ↗</a><a href="https://github.com/BodongDu/ant-watch/commit/b1f5761024df68c9f3baeddebfa5397b1e60d7f3">第二轮冻结 ↗</a><a href="https://github.com/BodongDu/ant-watch/commit/f2b791214f8b27388bebd02046c52686d0f64508">核账修正一 ↗</a><a href="https://github.com/BodongDu/ant-watch/commit/53720e8c0de4b677ad65055846e8f1062e7a6e83">核账修正二 ↗</a></div></details>
+<p class="fine">审计包包含代码、选择记录及逐日账本，不含原始行情。成交金额使用美元，收益率按小数保存。</p></section>
+<footer><span>美股研究室 · 历史检验</span><a href="#intro">返回顶部 ↑</a></footer></main></body></html>
