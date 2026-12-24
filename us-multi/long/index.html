@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-Hans"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>训练期扩大到 16 年 · 美股研究室</title>
+<link rel="icon" href="../../nasdaq/mark.svg"><link rel="stylesheet" href="../screen.css"><link rel="stylesheet" href="long.css">
+<script defer src="scores.js"></script><script defer src="long.js"></script></head>
+<body>
+<header><div class="wrap top"><a class="brand" href="../"><img src="../../nasdaq/mark.svg" width="33" height="33" alt="">美股研究室</a>
+<nav><a href="#design">时间划分</a><a href="#detail">测试对照</a><a href="#stock">个股候选</a><a href="#evidence">复核</a></nav>
+<div class="out"><a href="../">原版筛选 ↗</a><a href="../../">盯盘 ↗</a></div></div></header>
+<main class="wrap">
+<div class="intro"><div><h1>训练期从 6 年扩大到 16 年</h1><div class="subtitle">测试期固定为 2016.01.04 – 2026.11.30 · 2,743 个交易日 · 美元税前已扣费</div></div></div>
+<section id="banner"><div><b>0 / 33</b><span>长窗口七项通过</span></div><div><h2>19 组 ETF 年化提高，仍没有组合跑赢 QQQ</h2><p>30 组 ETF 的测试期年化中位数从 5.19% 升到 5.35%，最大回撤幅度中位数从 24.53% 降到 23.58%。年化波动率中位数从 10.67% 降到 10.63%。同期持有 QQQ 年化收益 18.73%。</p></div><button id="jump">看配对结果 ↓</button></section>
+<section id="design" class="box"><div class="heading"><h2>扩大训练集，保留验证与测试期</h2><span class="muted">测试前固定名单和次序</span></div>
+<div class="rail"><div><span>训练 · 1996–2011</span><b>4,030 日</b><small>原 1,511 日，新增 2,519 日</small></div><div><span>验证 · 2012–2015</span><b>1,006 日</b><small>维持原区间</small></div><div><span>测试 · 2016–2026</span><b>2,743 日</b><small>只对比这一段表现</small></div></div>
+<p class="fine">1995 年预热。向前补入 1996–2005 年，覆盖互联网泡沫及其破裂，保留原有的 2008 年金融危机样本。早期部分 ETF 尚未上市，训练时使用价格指数、同类基金或黄金定价等代理。验证和测试均使用真实行情。前轮已看过同一测试期，结果属于历史复验。</p></section>
+<section class="box" id="detail">
+<div class="heading"><h2>相同测试期，两种训练窗口</h2><div class="switch"><button data-tab="etf" class="active">ETF 配对</button><button data-tab="stock">个股前三</button></div></div>
+<div class="ctrl"><label for="plan" id="chooseCaption">按同一资产与方法配对</label><select id="plan"></select></div>
+<div id="duo"></div>
+<div class="heading"><div id="legend"></div><div class="switch plotModes"><button data-mode="gain" class="active">累计收益</button><button data-mode="fall">回撤</button></div></div>
+<div id="plot" tabindex="0" aria-label="测试期曲线，可左右移动查看日期"><svg id="curve" width="100%" height="100%"></svg><div id="tooltip" hidden></div></div>
+<div class="scroll" id="scores"></div><div class="fine">超额为两组累计净收益率之差，单位为百分点。夏普比率扣除短债利率。三年胜率为 1,988 个重叠的 756 交易日窗口中，累计收益严格高于 QQQ 的比例。</div>
+</section>
+<section id="pairs" class="box"><div class="heading"><h2>30 组 ETF 一一对照</h2><a href="pairs.csv" download>下载配对表 ↓</a></div>
+<div id="summary"></div><p class="fine">按 16 年训练的验证次序排列。每行比较同一资产或轮动方法。点击行查看对应曲线。两套训练共用相同的参数网格，25 组的最终参数发生变化。</p>
+<div class="scroll" id="matched"></div><button id="expand">展开全部 30 组 ↓</button></section>
+<section id="stock" class="box"><div class="heading"><h2>用测试前选出的个股复验</h2><span class="pill">263 只股票 · 每只 5 种规则</span></div><div class="scroll" id="stocks"></div>
+<p class="fine">这里按各自验证排名比较。两组同一名次可能是不同股票，不能把业绩差全归因于训练期。两个窗口均从同一批完整历史股票出发，每类在训练期留 20 只，结合验证得分，按股票去重后预选前三。</p>
+<div class="footnote"><b>为什么上轮的 5 个组合没有出现在这里？</b><br>上轮在已知测试结果后展示了达标组合。本轮先锁定名单。礼来未进长窗口验证候选，苹果未进最终前三。PWR 从 1998 年才有报价，缺少长窗口早期历史。旧组合的历史账本保留在<a href="../">原版研究</a>中。</div></section>
+<section id="evidence" class="box"><div class="heading"><h2>核验与下载</h2><a id="reg">查看本轮事前登记 ↗</a></div>
+<p>每组起点 10 万美元，信号使用前收盘数据，测试期按次日开盘成交。分数份额，分红复权，未用现金零息，买卖各收 0.10%，双倍成本情景每边 0.20%。主基准始终是含分红并同步收费的 QQQ。</p>
+<details><summary>七项门槛与筛选范围</summary><p>同时要求超额至少 10 个百分点、年化至少 18%、最大回撤幅度不超过 25%、波动不超过 QQQ 的 90%、夏普至少 1、三年胜率至少 60%、双倍成本仍有正超额。每个窗口的 30 项 ETF 方案来自相同的 12,798 组参数。上轮 105 项无需训练的固定搭配未重复计入。</p><p>从 2015 年末历史成分出发，要求自 1995 年起具有连续记录。新旧窗口共用 263 只股票，存在存续和历史成分选择偏差。所有候选都按原次序披露，结果不构成未来收益保证。</p></details>
+<details id="early"><summary>查看上市前代理和成交假设</summary><p>1995–2004 年以次日收盘或基金净值模拟成交。上市前的 QQQ 用 <a href="https://indexes.nasdaq.com/Index/Overview/NDX">NDX 价格指数</a>，不含股息。GLD 用<a href="https://www.forecasts.org/data/data/GOLDPMGBD228NLBM.htm">伦敦下午金价</a>，每年模拟扣除 0.40% 持有成本。缺报价只估值，不以旧价成交。训练段内涉及黄金的交易遇到缺价会顺延。工业板块以运输基金近似，通胀债早期以中期国债基金近似，均存在偏差。行情来自 Yahoo Finance 与标注的黄金历史资料，代理不能视作真实 ETF 业绩。</p><div class="scroll" id="proxy"></div></details>
+<div class="links"><a href="comparison.csv" download>全部测试结果 ↓</a><a href="rules.json" download>入选规则 ↓</a><a href="proxies.csv" download>代理清单 ↓</a><a href="universe.csv" download>股票覆盖 ↓</a><a href="audit.zip" download>代码与测试账本 ↓</a></div>
+</section>
+<footer><span>美股研究室 · 历史复验</span><a href="../">返回原版策略 ↗</a></footer>
+</main></body></html>
