@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>A 股 ETF 筛选台 · 量价观察</title>
+<meta name="theme-color" content="#f4f6f8"><link rel="icon" type="image/svg+xml" href="mark.svg">
+<link rel="stylesheet" href="style.css"><script defer src="../config.js"></script><script defer src="app.js"></script>
+</head><body>
+<svg class="defs" aria-hidden="true"><defs>
+<symbol id="refreshIcon" viewBox="0 0 24 24"><path d="M20 11a8 8 0 1 0-2 6M20 4v7h-7"/></symbol>
+<symbol id="searchIcon" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></symbol>
+<symbol id="star" viewBox="0 0 24 24"><path d="m12 2 3 6.5 7 1-5 5 1.1 7L12 18l-6.1 3.5 1.1-7-5-5 7-1Z"/></symbol>
+<symbol id="down" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></symbol>
+<symbol id="check" viewBox="0 0 24 24"><path d="m5 12 5 5L20 6"/></symbol>
+</defs></svg>
+<header><div class="wrap top"><a class="brand" href="./"><img src="mark.svg" width="32" height="32" alt="">ETF 筛选台</a>
+<nav><a href="../">美股盯盘 ↗</a><a href="../dividend/">红利研究 ↗</a></nav>
+<button id="explain">筛选规则</button><button class="outline" id="save"><svg><use href="#down"/></svg>导出 CSV</button></div></header>
+<main class="wrap">
+<section class="intro"><div><h1>A 股 ETF 量价筛选</h1>
+<div class="asof"><span id="tag">正在读取</span><span id="status" role="status">正在加载交易日数据…</span></div></div>
+<div class="datebar"><div class="seg"><button id="prev" aria-label="前一交易日">‹</button><select id="dates" aria-label="查看交易日"></select><button id="next" aria-label="后一交易日">›</button></div><button class="outline" id="latest">最新</button><button id="reload" class="outline" aria-label="刷新数据"><svg><use href="#refreshIcon"/></svg></button></div>
+</section>
+<div id="notice" hidden></div>
+<div id="loading"><div class="loader"></div>读取最近交易日和量价指标</div>
+<div id="content" hidden>
+<section id="cards" aria-label="信号分组"></section>
+<section class="toolbar">
+<div class="field"><label for="ma">均线</label><select id="ma"><option value="cross">上穿 MA20</option><option value="above">站上 MA20</option></select></div>
+<div class="field"><label for="hist">MACD</label><select id="hist"><option value="flip">当日翻红</option><option value="red">红柱持续或新翻红</option></select></div>
+<div class="field"><label for="period">放量基准</label><select id="period"><option value="5">前 5 日均量</option><option value="10">前 10 日均量</option><option value="1">上日成交量</option></select></div>
+<div class="field"><label for="mult">倍数</label><select id="mult"><option value="1">＞ 1.0 倍</option><option value="1.2" selected>≥ 1.2 倍</option><option value="1.5">≥ 1.5 倍</option><option value="2">≥ 2.0 倍</option></select></div>
+<div class="field"><label for="amount">成交额</label><select id="amount"><option value="0">不设下限</option><option value="500">≥ 500 万</option><option value="1000">≥ 1000 万</option><option value="3000">≥ 3000 万</option><option value="5000">≥ 5000 万</option><option value="10000">≥ 1 亿</option><option value="30000">≥ 3 亿</option></select></div>
+<button id="reset">恢复默认</button></section>
+<div class="grid">
+<section class="panel results">
+<div class="row tools"><label class="search"><svg><use href="#searchIcon"/></svg><input type="search" placeholder="搜索代码或名称" id="search" autocomplete="off" maxlength="45" aria-label="搜索代码或名称"></label>
+<button id="favorites" class="outline" aria-pressed="false"><svg><use href="#star"/></svg><span>自选</span></button>
+<select id="sort" aria-label="结果排序"><option value="money">成交额优先</option><option value="ratio">放量倍数优先</option><option value="up">涨幅从高到低</option><option value="dn">涨幅从低到高</option><option value="score">命中数优先</option></select>
+</div>
+<div class="subhead"><b id="title"></b><span id="count"></span></div>
+<div id="list"></div><div id="pager" class="row"></div>
+</section>
+<aside class="panel detail" id="detail" aria-label="ETF 详情"></aside>
+</div>
+<div class="foot"><div id="source"></div><button id="more">查看指标口径与限制 ↗</button></div>
+</div>
+</main>
+<dialog id="sheet" aria-label="ETF 详情"><div id="sheetBody"></div></dialog>
+<dialog id="rules" aria-labelledby="rulesHeading"><div class="popup"><div class="row"><h2 id="rulesHeading">这三项如何判断</h2><button class="close" aria-label="关闭规则" data-close>×</button></div>
+<p>参考 <a href="https://www.bilibili.com/video/BV13G2Tz3EDy/?t=20" target="_blank" rel="noopener">ETF数据侠《煤炭ETF反弹结束，下一个是谁？》↗</a>。视频前段讲站上均线、MACD 收红，后段演示的是同一天上穿、放量和翻红。默认采用后者。</p>
+<ol><li><b>上穿 MA20</b>　上一交易日收盘价不高于当日 20 日均线，今天收盘价高于今天的 20 日均线。切换“站上”只判断当前价格。</li>
+<li><b>成交量放大</b>　今天的成交份额除以之前 5 个交易日的平均成交份额，默认至少 1.2 倍。视频未指定基准和倍数，这两项可以调整。成交额用于排序和流动性过滤。</li>
+<li><b>MACD 翻红</b>　柱值由上日 ≤ 0 变为今日 ＞ 0。DIF 为 12 日与 26 日 EMA 之差，DEA 为 DIF 的 9 日 EMA，柱值为 2 × (DIF − DEA)。按收盘序列首值初始化 EMA，至少需要 35 根有效日线。</li></ol>
+<p>三项全中与恰好两项分开统计。“两项观察”会标出缺少的条件，空榜时不会自动降低门槛。搜索和自选仅筛选当前列表，点击全部可跨组查找。自选仅保存在当前浏览器。</p>
+<h3>怎样理解转弱观察</h3>
+<p>作者提到多次冲高未破和随后缩量。这里采用自定量化口径。以最近 5 日之前 20 个交易日的最高价为参考，近 5 日至少两次触及其 99% 且收盘未越过，期间没有收盘突破，最新收盘仍低于该高点。若最近两天连续缩量且最新价低于前收，再标注“连续缩量”。这组独立统计，可能与其他组重合。</p>
+<h3>行情范围与更新</h3>
+<p>同花顺金融数据 API 提供沪深 ETF 目录、前复权日线、成交量额和盘中快照。按 <a href="https://fund.eastmoney.com/ETFN_jzzzl.html" target="_blank" rel="noopener">天天基金</a> 产品分类、基金名称和代码段筛除非股票、海外和已识别的港股及跨市场品种。按产品口径识别，未穿透所有持仓。上市时间短、停牌、缺报或无成交时可能不纳入。回看使用当前基金池。</p>
+<p>沪深交易日盘中约每 10 分钟获取一次快照。预览使用当时累计量，和此前完整交易日比较，不预测收盘量。盘后重新读取日线。出现延迟时只显示已取得的有效日期，未完成的交易日不计作收盘信号。成交、分红复权、样本范围和指标初始化差异都可能影响结果。</p>
+<p>按本页默认参数回看 2026 年 12 月 25 日，158076 当日约为前五日均量的 1.209 倍，三项全中。视频展示零命中，原工具的放量阈值和样本限制未披露。</p>
+<p>本工具用于筛查历史与盘中信号，不代表买卖建议，也不承诺收益。</p></div></dialog>
+</body></html>
